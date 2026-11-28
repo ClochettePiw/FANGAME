@@ -2708,7 +2708,7 @@ Pokemon = COFAGRIGUS,45
 [ESKIMO,Aleksei]
 LoseText = Après tout, tu n'es pas une montagne.
 Pokemon = GOGOAT,46
-Pokemon = PALOSWINE,46
+Pokemon = PILOSWINE,46
 #-------------------------------
 [MEDIUM,Diana]
 LoseText = Moi qui étais sûre de l'emporter !
@@ -3059,7 +3059,7 @@ Pokemon = MEDICHAM,49
 [ACETRAINERWM,Arthus]
 LoseText = En tout cas, tu as l'art de me mettre dans l'embarras…
 Pokemon = DRACOZOLT,48
-Pokemon = PALOSWINE,49
+Pokemon = PILOSWINE,49
 Pokemon = CLAWITZER,49
 #-------------------------------
 [ACETRAINERWF,Paola]
