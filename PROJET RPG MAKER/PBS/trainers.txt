@@ -1000,7 +1000,7 @@ Pokemon = TEDDIURSA,13
 [SKIIER,Simon]
 LoseText = Aïe… C'est la chute !
 Pokemon = SNORUNT,13
-Pokemon = SPHEAL,14
+Pokemon = SWINUB,14
 #-------------------------------
 [BACKPACKERM,Colin]
 LoseText = Cette défaite allège mon fardeau !
@@ -1029,7 +1029,7 @@ Pokemon = WHIMSICOTT,52
 [ESKIMO,Briac]
 LoseText = Tu es un obstacle insurmontable pour moi...
 Pokemon = STANTLER,22
-Pokemon = SNORUNT,22
+Pokemon = SWINUB,22
 #-------------------------------
 [CAMPER,Jérémy]
 LoseText = Pas question que je te montre le chemin ! C'est secret !
@@ -1870,7 +1870,7 @@ Pokemon = FLOETTE,35
 LoseText = Mon équipe semble défectueuse…
 Pokemon = CETODDLE,35
 Pokemon = CETODDLE,35
-Pokemon = SEALEO,36
+Pokemon = PILOSWINE,36
 #-------------------------------
 [HIKER,Grégory]
 LoseText = J'ai fait mon temps, on dirait.
@@ -2452,7 +2452,7 @@ Pokemon = APPLIN,13
 [ESKIMO,Nashoba]
 LoseText = Aurais-je visé trop haut ?
 Pokemon = STANTLER,32
-Pokemon = BERGMITE,32
+Pokemon = SWINUB,32
 Pokemon = WYRDEER,33
 #-------------------------------
 [ACETRAINERCM,Serge]
@@ -2525,8 +2525,8 @@ Pokemon = VANILLUXE,50
 Pokemon = GOGOAT,48
 #-------------------------------
 [SWIMMERM,Elior]
-LoseText = J'ai croisé un charmant jeune homme… C'était un dresseur !
-Pokemon = BERGMITE,41
+LoseText = Pas aussi intimidant que nager à tes côtés…
+Pokemon = GYARADOS,41
 Pokemon = JELLICENT,43
     Gender = male
 #-------------------------------
@@ -2708,7 +2708,7 @@ Pokemon = COFAGRIGUS,45
 [ESKIMO,Aleksei]
 LoseText = Après tout, tu n'es pas une montagne.
 Pokemon = GOGOAT,46
-Pokemon = URSARING,46
+Pokemon = PALOSWINE,46
 #-------------------------------
 [MEDIUM,Diana]
 LoseText = Moi qui étais sûre de l'emporter !
@@ -3059,7 +3059,7 @@ Pokemon = MEDICHAM,49
 [ACETRAINERWM,Arthus]
 LoseText = En tout cas, tu as l'art de me mettre dans l'embarras…
 Pokemon = DRACOZOLT,48
-Pokemon = SCOLIPEDE,49
+Pokemon = PALOSWINE,49
 Pokemon = CLAWITZER,49
 #-------------------------------
 [ACETRAINERWF,Paola]
@@ -3169,7 +3169,7 @@ Pokemon = SERPERIOR,52
 #-------------------------------
 [ACETRAINERWF,Debra]
 LoseText = Tu sembles en état de poursuivre.
-Pokemon = AVALUGG,54
+Pokemon = MAMOSWINE,54
 Pokemon = GLISCOR,54
 #-------------------------------
 [SWIMMERM,Charles]
@@ -3828,8 +3828,8 @@ Pokemon = KOMMOO,61
     Item = SHELLBELL
     Gender = male
     IV = 31,31,31,31,31,31
-Pokemon = AVALUGG,62
-    Moves = AVALANCHE,BODYPRESS,CURSE,RECOVER
+Pokemon = MAMOSWINE,62
+    Moves = AVALANCHE,BODYPRESS,CURSE,SUBSTITUTE
     AbilityIndex = 1
     Item = ASSAULTVEST
     Gender = female

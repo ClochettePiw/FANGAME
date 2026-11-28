@@ -1703,3 +1703,21 @@ BackSprite = 0,35
 FrontSprite = 8,16
 ShadowX = 0
 ShadowSize = 3
+#-------------------------------
+[PILOSWINE]
+BackSprite = 0,30
+FrontSprite = -4,27
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[MAMOSWINE]
+BackSprite = 0,30
+FrontSprite = -3,16
+ShadowX = 0
+ShadowSize = 3
+#-------------------------------
+[SWINUB]
+BackSprite = 0,54
+FrontSprite = -1,35
+ShadowX = 0
+ShadowSize = 1
