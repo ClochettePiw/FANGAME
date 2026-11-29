@@ -1865,7 +1865,7 @@ LoseText = Si jamais tu le trouves, laisse-moi au moins le photographier !
 Pokemon = VIKAVOLT,36
 #-------------------------------
 [AROMALADY,Marjorie]
-LoseText = Tout ceci a une odeur de défaite…
+LoseText = Tout ceci a un parfum de défaite…
 Pokemon = FLOETTE,35
     Form = 2
 Pokemon = FLOETTE,35
