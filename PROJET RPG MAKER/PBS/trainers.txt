@@ -252,10 +252,15 @@ Pokemon = MANKEY,10
 Pokemon = MANKEY,10
 Pokemon = PANCHAM,11
 #-------------------------------
-[LUMBERJACK,Luke]
+[LUMBERJACK,Luke,1]
 LoseText = Je n'avais plus aucune branche à laquelle m'accrocher.
 Pokemon = SHROOMISH,12
 Pokemon = PANCHAM,12
+#-------------------------------
+[LUMBERJACK,Luke,2]
+LoseText = Je n'avais plus aucune branche à laquelle m'accrocher.
+Pokemon = BRELOOM,53
+Pokemon = PANGORO,53
 #-------------------------------
 [MEDIUM,Liz]
 LoseText = Je l'avais prédite...
@@ -1882,9 +1887,9 @@ Pokemon = GOLDUCK,38
 Pokemon = HELIOLISK,38
 Pokemon = BLAZIKEN,38
 #-------------------------------
-[CHEF,Jérémiah]
-LoseText = Ce combat m'a mis en appétit !
-Pokemon = DACHSBUN,36
+[SCHOOLKIDF,Misty]
+LoseText = J'ai faim !
+Pokemon = MARILL,35
 Pokemon = VANILLISH,37
 #-------------------------------
 [SURFER,Lorenzo]

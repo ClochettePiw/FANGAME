@@ -512,8 +512,8 @@ Flags = Fling_30
 Description = Un fragment de gemme qui brille d'un éclat rouge. Peut être vendue à bon prix en magasin.
 #-------------------------------
 [COMETSHARD]
-Name = Comet Shard
-NamePlural = Comet Shards
+Name = Morceau Comète
+NamePlural = Morceaux Comète
 Pocket = 1
 Price = 25000
 Flags = Fling_30
