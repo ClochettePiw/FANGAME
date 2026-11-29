@@ -1510,3 +1510,14 @@ WildCaptureME = Pkmn get
 Name = ???
 ShowArea = true
 BattleBack = darkworld
+#-------------------------------
+[191]   # Îles Enigma
+Name = Îles Enigma
+ShowArea = true
+MapPosition = 0,27,8
+BattleBack = riyu
+WildBattleBGM = Battle wild
+TrainerBattleBGM = Battle trainers
+WildVictoryBGM = VIC-Wild
+TrainerVictoryBGM = VIC-Trainer
+WildCaptureME = Pkmn get

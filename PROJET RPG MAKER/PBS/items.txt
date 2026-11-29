@@ -4253,6 +4253,17 @@ Flags = Fling_10
 Move = PETALBLIZZARD
 Description = Déclenche une violente tempête de fleurs qui inflige des dégâts à tous les Pokémon alentour.
 #-------------------------------
+[TM90]
+Name = CT90
+NamePlural = CT90s
+Pocket = 4
+Price = 1500
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_10
+Move = ACIDSPRAY
+Description = Projette un liquide acide qui fait fondre l'ennemi. Sa Défense Spéciale diminue beaucoup.
+#-------------------------------
 [HM01]
 Name = CS01
 NamePlural = CS01s

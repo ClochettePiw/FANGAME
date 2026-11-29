@@ -1892,6 +1892,25 @@ LoseText = J'ai faim !
 Pokemon = MARILL,35
 Pokemon = VANILLISH,37
 #-------------------------------
+[ACETRAINERWF,Bianca]
+LoseText = ***
+Pokemon = LARVESTA,40
+#-------------------------------
+[DRAGONTAMER,Séverine]
+LoseText = ***
+Pokemon = HAKAMOO,37
+Pokemon = DRACOVISH,38
+#-------------------------------
+[ESKIMO,Amaruk]
+LoseText = ***
+Pokemon = STANTLER,35
+Pokemon = MAMOSWINE,39
+#-------------------------------
+[PIRATEM,Radoslav]
+LoseText = ***
+Pokemon = EXEGGUTOR,37
+Pokemon = CHATOT,37
+#-------------------------------
 [SURFER,Lorenzo]
 LoseText = C'est la dégringolade !
 Pokemon = FINIZEN,32
