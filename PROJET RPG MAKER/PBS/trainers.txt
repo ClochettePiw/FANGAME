@@ -1893,21 +1893,21 @@ Pokemon = MARILL,35
 Pokemon = VANILLISH,37
 #-------------------------------
 [ACETRAINERWF,Bianca]
-LoseText = ***
+LoseText = Misère de misère.
 Pokemon = LARVESTA,40
 #-------------------------------
 [DRAGONTAMER,Séverine]
-LoseText = ***
+LoseText = Je devrais leur enseigner comment éviter les dresseurs dans ton genre.
 Pokemon = HAKAMOO,37
 Pokemon = DRACOVISH,38
 #-------------------------------
 [ESKIMO,Amaruk]
-LoseText = ***
+LoseText = Rien qu'à penser au retour, j'ai le mal de mer.
 Pokemon = STANTLER,35
 Pokemon = MAMOSWINE,39
 #-------------------------------
 [PIRATEM,Radoslav]
-LoseText = ***
+LoseText = Battu par un môme…
 Pokemon = EXEGGUTOR,37
 Pokemon = CHATOT,37
 #-------------------------------
