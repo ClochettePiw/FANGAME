@@ -1873,43 +1873,43 @@ Pokemon = FLOETTE,35
 #-------------------------------
 [SKIIER,Lisandro]
 LoseText = Mon équipe semble défectueuse…
-Pokemon = CETODDLE,35
-Pokemon = CETODDLE,35
-Pokemon = PILOSWINE,36
+Pokemon = CETODDLE,37
+Pokemon = CETODDLE,37
+Pokemon = PILOSWINE,38
 #-------------------------------
 [HIKER,Grégory]
 LoseText = J'ai fait mon temps, on dirait.
-Pokemon = COALOSSAL,38
+Pokemon = COALOSSAL,40
 #-------------------------------
 [ACETRAINERCM,Nelson]
 LoseText = Alors, je ne suis pas le meilleur…
-Pokemon = GOLDUCK,38
-Pokemon = HELIOLISK,38
-Pokemon = BLAZIKEN,38
+Pokemon = GOLDUCK,40
+Pokemon = HELIOLISK,40
+Pokemon = BLAZIKEN,40
 #-------------------------------
 [SCHOOLKIDF,Misty]
 LoseText = J'ai faim !
-Pokemon = MARILL,35
-Pokemon = VANILLISH,37
+Pokemon = MARILL,36
+Pokemon = VANILLISH,39
 #-------------------------------
 [ACETRAINERWF,Bianca]
 LoseText = Misère de misère.
-Pokemon = LARVESTA,40
+Pokemon = LARVESTA,48
 #-------------------------------
 [DRAGONTAMER,Séverine]
 LoseText = Je devrais leur enseigner comment éviter les dresseurs dans ton genre.
-Pokemon = HAKAMOO,37
-Pokemon = DRACOVISH,38
+Pokemon = HAKAMOO,44
+Pokemon = DRACOVISH,44
 #-------------------------------
 [ESKIMO,Amaruk]
 LoseText = Rien qu'à penser au retour, j'ai le mal de mer.
-Pokemon = STANTLER,35
-Pokemon = MAMOSWINE,39
+Pokemon = STANTLER,42
+Pokemon = MAMOSWINE,45
 #-------------------------------
 [PIRATEM,Radoslav]
 LoseText = Battu par un môme…
-Pokemon = EXEGGUTOR,37
-Pokemon = CHATOT,37
+Pokemon = EXEGGUTOR,43
+Pokemon = CHATOT,45
 #-------------------------------
 [SURFER,Lorenzo]
 LoseText = C'est la dégringolade !

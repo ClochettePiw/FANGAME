@@ -965,6 +965,26 @@ LandNight,10
     15,CETODDLE,34,36
     15,EISCUE,35
 #-------------------------------
+[191] # Îles Enigma
+LandMorning,10
+    25,URSARING,39,42
+    20,GRAPPLOCT,39,42
+    20,COMFEY,39
+    10,LARVESTA,38,40
+    25,MEDICHAM,39,42
+LandDay,10
+    25,URSARING,39,42
+    20,GRAPPLOCT,39,42
+    20,COMFEY,39
+    10,LARVESTA,38,40
+    25,MEDICHAM,39,42
+LandNight,10
+    25,URSARING,39,42
+    20,GRAPPLOCT,39,42
+    20,COMFEY,39
+    10,LARVESTA,38,40
+    25,MEDICHAM,39,42
+#-------------------------------
 [103] # Route 17
 LandMorning,10
     20,SNORUNT,10,12
