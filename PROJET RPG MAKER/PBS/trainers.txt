@@ -1900,15 +1900,16 @@ Pokemon = LARVESTA,48
 LoseText = Je devrais leur enseigner comment éviter les dresseurs dans ton genre.
 Pokemon = HAKAMOO,44
 Pokemon = DRACOVISH,44
+Pokemon = DEINO,43
 #-------------------------------
 [ESKIMO,Amaruk]
 LoseText = Rien qu'à penser au retour, j'ai le mal de mer.
-Pokemon = STANTLER,42
-Pokemon = MAMOSWINE,45
+Pokemon = STANTLER,43
+Pokemon = MAMOSWINE,46
 #-------------------------------
 [PIRATEM,Radoslav]
 LoseText = Battu par un môme…
-Pokemon = EXEGGUTOR,43
+Pokemon = EXEGGUTOR,45
 Pokemon = CHATOT,45
 #-------------------------------
 [SURFER,Lorenzo]
