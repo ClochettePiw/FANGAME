@@ -334,7 +334,7 @@ LoseText = Ça ne m'a, hélas, pas rendu meilleur en combat.
 Pokemon = GLIGAR,15
 Pokemon = GLIGAR,15
 #-------------------------------
-[GYMLEADER2,Orion]
+[GYMLEADER2,Orion,1]
 Items = SUPERPOTION
 LastStandText = Que la tempête se déchaîne !
 LoseText = … Le vent a arrêté de souffler.
@@ -517,7 +517,7 @@ LoseText = Elle saura le défendre mieux que moi, moussaillon !
 Pokemon = WIMPOD,19
 Pokemon = DEWPIDER,21
 #-------------------------------
-[GYMLEADER3,Lagertha]
+[GYMLEADER3,Lagertha,1]
 Items = SUPERPOTION
 LastStandText = Là, ça devient intéressant !
 LoseText = On dirait bien que je t'ai sous-estimé, l'ami.
@@ -773,7 +773,7 @@ Pokemon = BOLDORE,25
 LoseText = Terminus !
 Pokemon = CARKOL,27
 #-------------------------------
-[GYMLEADER4,Rhode]
+[GYMLEADER4,Rhode,1]
 Items = SUPERPOTION,SUPERPOTION
 LastStandText = Voyons si tu sauras passer cette muraille !
 LoseText = Tu joues dans la cour des grands, on dirait !
@@ -1621,7 +1621,7 @@ LoseText = … Ou bien est-ce simplement mon ventre qui gargouille ?
 Pokemon = TYNAMO,36
 Pokemon = EELEKTRIK,37
 #-------------------------------
-[GYMLEADER6,Ohmère]
+[GYMLEADER6,Ohmère,1]
 Items = MAXPOTION,MAXPOTION,FULLHEAL
 LastStandText = C'est maintenant que le véritable combat commence !
 LoseText = Je comprends mieux, à présent…
@@ -1800,7 +1800,7 @@ Pokemon = CAPSAKID,31
 Pokemon = EXEGGCUTE,33
 Pokemon = EXEGGCUTE,33
 #-------------------------------
-[GYMLEADER5,Pacha]
+[GYMLEADER5,Pacha,1]
 Items = HYPERPOTION,HYPERPOTION
 LastStandText = Je compte sur toi, mon ange… Donne à ce dresseur du fil à retordre.
 LoseText = Même les plus belles fleurs sont vouées à faner…
@@ -2576,7 +2576,7 @@ LoseText = Tu saurais me dire si nous sommes loin de la rive ?
 Pokemon = JELLICENT,44
     Gender = female
 #-------------------------------
-[GYMLEADER7,Émilie]
+[GYMLEADER7,Émilie,1]
 Items = FULLRESTORE,FULLRESTORE
 LastStandText = Je suis sûre que tu peux me vaincre… Mais ne compte pas sur moi pour retenir mes coups !
 LoseText = Tu es vraiment devenu un prodige…
@@ -4026,10 +4026,158 @@ Pokemon = STEELIX,70
 [GYMLEADER1,Connor,3]
 LastStandText = ***
 LoseText = ***
-Pokemon = URSARING,60
-    Moves = TACKLE
+Pokemon = URSARING,59
+    Moves = FACADE,PLAYROUGH,HAMMERARM,AVALANCHE
     AbilityIndex = 0
-    Item = EVIOLITE
+    Item = FLAMEORB
     Gender = male
     IV = 31,31,31,31,31,31
-
+Pokemon = STOUTLAND,61
+    Moves = RETALIATE,LASTRESORT,SUPERPOWER,FIREFANG
+    AbilityIndex = 0
+    Item = WHITEHERB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = GRAFAIAI,61
+    Moves = SUPERFANG,VENOSHOCK,SWITCHEROO,PROTECT
+    AbilityIndex = 0
+    Item = TOXICORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = BRAVIARY,62
+    Moves = RETALIATE,BRAVEBIRD,SHADOWCLAW,DOUBLETEAM
+    AbilityIndex = 1
+    Item = LIFEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = DRAMPA,62
+    Moves = DRAGONPULSE,TRIATTACK,ICEBEAM,CALMMIND
+    AbilityIndex = 1
+    Item = SILKSCARF
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = WYRDEER,63
+    Moves = PSYSHIELDBASH,MEGAHORN,STOREDPOWER,CALMMIND
+    AbilityIndex = 0
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[GYMLEADER2,Orion,2]
+LastStandText = ***
+LoseText = ***
+Pokemon = DRIFBLIM,59
+    Moves = SHADOWBALL,AIRSLASH,SWAGGER,STRENGTHSAP
+    AbilityIndex = 2
+    Item = FLAMEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = EMOLGA,60
+    Moves = NUZZLE,THUNDER,UTURN,ROOST
+    AbilityIndex = 0
+    Item = ROCKYHELMET
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = HONCHKROW,62
+    Moves = SKYATTACK,ACROBATICS,STEELWING,DARKPULSE
+    AbilityIndex = 2
+    Item = POWERHERB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = SKARMORY,62
+    Moves = DRILLPECK,DRILLRUN,BODYPRESS,SWORDSDANCE
+    AbilityIndex = 0
+    Item = LIFEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = NOIVERN,63
+    Moves = LEECHLIFE,HURRICANE,BOOMBURST,FLAMETHROWER
+    AbilityIndex = 1
+    Item = BIGROOT
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = GLISCOR,64
+    Moves = EARTHQUAKE,STONEEDGE,FACADE,ROOST
+    AbilityIndex = 2
+    Item = TOXICORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[GYMLEADER3,Lagertha,2]
+LastStandText = ***
+LoseText = ***
+Pokemon = CLAWITZER,60
+    Moves = WATERPULSE,DARKPULSE,AURASPHERE,RAINDANCE
+    AbilityIndex = 0
+    Item = DAMPROCK
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = PELIPPER,60
+    Moves = HURRICANE,ICEBEAM,RAINDANCE,AQUARING
+    AbilityIndex = 1
+    Item = LEFTOVERS
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = ARAQUANID,61
+    Moves = LIQUIDATION,LEECHLIFE,STICKYWEB,WIDEGUARD
+    AbilityIndex = 0
+    Item = MYSTICWATER
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = DRACOVISH,62
+    Moves = FISHIOUSREND,ICEFANG,CRUNCH,ROCKSLIDE
+    AbilityIndex = 1
+    Item = SHELLBELL
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = OCTILLERY,63
+    Moves = HYDROPUMP,FIREBLAST,ENERGYBALL,CHARGEBEAM
+    AbilityIndex = 1
+    Item = LIFEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = GYARADOS,65
+    Moves = WATERFALL,EARTHQUAKE,POWERWHIP,DRAGONDANCE
+    AbilityIndex = 0
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[GYMLEADER4,Rhode,2]
+LastStandText = ***
+LoseText = ***
+Pokemon = CARBINK,62
+    Moves = MOONBLAST,STEALTHROCK,SANDSTORM,TRICKROOM
+    AbilityIndex = 0
+    Item = SMOOTHROCK
+    IV = 31,31,31,31,31,31
+Pokemon = RHYPERIOR,63
+    Moves = EARTHQUAKE,DOUBLEEDGE,THUNDERPUNCH,FIREPUNCH
+    AbilityIndex = 2
+    Item = ASSAULTVEST
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = COALOSSAL,63
+    Moves = STONEEDGE,HEATCRASH,BODYPRESS,CURSE
+    AbilityIndex = 1
+    Item = IRONBALL
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = CRUSTLE,64
+    Moves = XSCISSOR,STONEEDGE,CRUNCH,ROCKSLIDE
+    AbilityIndex = 1
+    Item = TOXICORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = TYRANITAR,65
+    Moves = ROCKSLIDE,OUTRAGE,AVALANCHE,DOUBLETEAM
+    AbilityIndex = 0
+    Item = LUMBERRY
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = GIGALITH,66
+    Moves = STONEEDGE,HEAVYSLAM,BODYPRESS,IRONDEFENSE
+    AbilityIndex = 2
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
