@@ -1527,6 +1527,7 @@ Name = Aire de combat
 Outdoor = true
 ShowArea = true
 HealingSpot = 193,33,21
+MapPosition = 0,18,17
 #-------------------------------
 [194]   # Aire de combat - bâtiments
 Name = Aire de combat
