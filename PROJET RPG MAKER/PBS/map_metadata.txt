@@ -1534,6 +1534,12 @@ Name = Aire de combat
 #-------------------------------
 [195]   # Aire de comat - arène
 Name = Aire de combat
+BattleBack = BattleResort
+WildBattleBGM = Battle wild
+TrainerBattleBGM = Battle trainers
+WildVictoryBGM = VIC-Wild
+TrainerVictoryBGM = VIC-Trainer
+WildCaptureME = Pkmn get
 #-------------------------------
 [196]   # Aire de combat - club de combat
 Name = Aire de combat
