@@ -942,7 +942,7 @@ Name = Bandeau Choix
 NamePlural = Bandeau Choix
 Pocket = 1
 Price = 4000
-BPPrice = 25
+BPPrice = 48
 Flags = Fling_10
 Description = Objet à tenir. Ce bandeau augmente l'Attaque, mais ne permet d'utiliser qu'une seule capacité.
 #-------------------------------
@@ -953,7 +953,7 @@ PortionName = paire de Lunettes Choix
 PortionNamePlural = paires de Lunettes Choix
 Pocket = 1
 Price = 4000
-BPPrice = 25
+BPPrice = 48
 Flags = Fling_10
 Description = Objet à tenir. Augmente l'Attaque Spéciale, mais ne permet d'utiliser qu'une seule capacité.
 #-------------------------------
@@ -962,7 +962,7 @@ Name = Mouchoir Choix
 NamePlural = Mouchoirs Choix
 Pocket = 1
 Price = 4000
-BPPrice = 25
+BPPrice = 48
 Flags = Fling_10
 Description = Objet à tenir. Augmente la Vitesse, mais ne permet d'utiliser qu'une seule capacité.
 #-------------------------------
@@ -1096,7 +1096,7 @@ Name = Herbe Blanche
 NamePlural = Herbes Blanches
 Pocket = 1
 Price = 4000
-BPPrice = 15
+BPPrice = 32
 Flags = Fling_10
 Description = Objet à tenir. Restaure les stats qui ont subi une baisse. Ne peut être utilisé qu'une fois.
 #-------------------------------
@@ -1105,7 +1105,7 @@ Name = Herbe Pouvoir
 NamePlural = Herbes Pouvoir
 Pocket = 1
 Price = 4000
-BPPrice = 15
+BPPrice = 32
 Flags = Fling_10
 Description = Objet à tenir et à usage unique. Permet d'utiliser immédiatement une capacité qui devrait se charger au premier tour.
 #-------------------------------
@@ -1417,7 +1417,7 @@ NamePlural = Ceintures Force
 Pocket = 1
 Price = 3000
 SellPrice = 2000
-BPPrice = 15
+BPPrice = 48
 Flags = Fling_10
 Description = Objet à tenir. S'il a encore tous ses PV, le porteur pourra éviter d'être mis K.O. en un coup. Il ne conservera alors qu'un seul PV.
 #-------------------------------
@@ -1472,63 +1472,63 @@ Name = Macho Brace
 NamePlural = Macho Braces
 Pocket = 1
 Price = 3000
-BPPrice = 10
+BPPrice = 16
 Flags = Fling_60
 Description = An item to be held by a Pokémon. It is a stiff, heavy brace that promotes strong growth but lowers Speed.
 #-------------------------------
 [POWERWEIGHT]
-Name = Power Weight
-NamePlural = Power Weights
+Name = Poids Pouvoir
+NamePlural = Poids Pouvoir
 Pocket = 1
 Price = 3000
-BPPrice = 10
+BPPrice = 16
 Flags = Fling_70
-Description = A Pokémon held item that promotes HP gain on leveling, but reduces the Speed stat.
+Description = Objet à tenir augmentant les PV lors des montées de niveau mais réduisant la stat Vitesse pendant le combat.
 #-------------------------------
 [POWERBRACER]
-Name = Power Bracer
-NamePlural = Power Bracers
+Name = Poignet Pouvoir
+NamePlural = Poignets Pouvoir
 Pocket = 1
 Price = 3000
-BPPrice = 10
+BPPrice = 16
 Flags = Fling_70
-Description = A Pokémon held item that promotes Attack gain on leveling, but reduces the Speed stat.
+Description = Objet à tenir augmentant l'Attaque lors des montées de niveau, mais réduisant la stat Vitesse pendant le combat.
 #-------------------------------
 [POWERBELT]
-Name = Power Belt
-NamePlural = Power Belts
+Name = Ceinture Pouvoir
+NamePlural = Ceintures Pouvoir
 Pocket = 1
 Price = 3000
-BPPrice = 10
+BPPrice = 16
 Flags = Fling_70
-Description = A Pokémon held item that promotes Defense gain on leveling, but reduces the Speed stat.
+Description = Objet à tenir augmentant la Défense lors des montées de niveau, mais réduisant la stat Vitesse pendant le combat.
 #-------------------------------
 [POWERLENS]
-Name = Power Lens
-NamePlural = Power Lenses
+Name = Lentille Pouvoir
+NamePlural = Lentilles Pouvoir
 Pocket = 1
 Price = 3000
-BPPrice = 10
+BPPrice = 16
 Flags = Fling_70
-Description = A Pokémon held item that promotes Sp. Atk gain on leveling, but reduces the Speed stat.
+Description = Objet à tenir augmentant l'Atq. Spé. lors des montées de niveau, mais réduisant la stat Vitesse pendant le combat.
 #-------------------------------
 [POWERBAND]
-Name = Power Band
-NamePlural = Power Bands
+Name = Bandeau Pouvoir
+NamePlural = Bandeaux Pouvoir
 Pocket = 1
 Price = 3000
-BPPrice = 10
+BPPrice = 16
 Flags = Fling_70
-Description = A Pokémon held item that promotes Sp. Def gain on leveling, but reduces the Speed stat.
+Description = Objet à tenir augmentant la Déf. Spé. lors des montées de niveau, mais réduisant la stat Vitesse pendant le combat.
 #-------------------------------
 [POWERANKLET]
-Name = Power Anklet
-NamePlural = Power Anklets
+Name = Chaîne Pouvoir
+NamePlural = Chaînes Pouvoir
 Pocket = 1
 Price = 3000
-BPPrice = 10
+BPPrice = 16
 Flags = Fling_70
-Description = A Pokémon held item that promotes Speed gain on leveling, but reduces the Speed stat.
+Description = Objet à tenir augmentant la Vitesse lors des montées de niveau mais réduisant la stat Vitesse pendant le combat.
 #-------------------------------
 [LAXINCENSE]
 Name = Lax Incense
@@ -2578,7 +2578,6 @@ PortionName = flacon de PP Plus
 PortionNamePlural = flacons de PP Plus
 Pocket = 2
 Price = 9800
-BPPrice = 10
 FieldUse = OnPokemon
 Flags = Fling_30
 Description = Augmente un peu les PP max d'une capacité sélectionnée.
@@ -3034,7 +3033,7 @@ Name = Super Bonbon
 NamePlural = Super Bonbons
 Pocket = 2
 Price = 9800
-BPPrice = 20
+BPPrice = 48
 FieldUse = OnPokemon
 Flags = Fling_30
 Description = Un bonbon plein d'énergie. Il permet à un Pokémon de monter d'un niveau.
