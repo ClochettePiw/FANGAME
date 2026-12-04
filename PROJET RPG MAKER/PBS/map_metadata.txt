@@ -1521,3 +1521,18 @@ TrainerBattleBGM = Battle trainers
 WildVictoryBGM = VIC-Wild
 TrainerVictoryBGM = VIC-Trainer
 WildCaptureME = Pkmn get
+#-------------------------------
+[193]   # Aire de combat
+Name = Aire de combat
+Outdoor = true
+ShowArea = true
+HealingSpot = 193,33,21
+#-------------------------------
+[194]   # Aire de combat - bâtiments
+Name = Aire de combat
+#-------------------------------
+[195]   # Aire de comat - arène
+Name = Aire de combat
+#-------------------------------
+[196]   # Aire de combat - club de combat
+Name = Aire de combat
