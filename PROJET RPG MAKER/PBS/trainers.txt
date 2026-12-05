@@ -1,6 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [ROBBER,???]
+LastStandText = 
 LoseText = Fichu nabot…
 Pokemon = NYMBLE,4
     Moves = LEER,TACKLE
@@ -9,24 +10,29 @@ Pokemon = NYMBLE,4
     IV = 0,0,0,0,0,0
 #-------------------------------
 [YOUNGSTERH,Ruben]
+LastStandText = 
 LoseText = Il est trop cool, ton Pokémon !
 Pokemon = LILLIPUP,5
 #-------------------------------
 [PICNICKER,Cassie]
+LastStandText = 
 LoseText = Tu es plutôt doué, on dirait.
 Pokemon = NYMBLE,3
 Pokemon = NYMBLE,4
 #-------------------------------
 [LASSW,Brenda]
+LastStandText = 
 LoseText = Désolé ! J'étais dans les nuages...
 Pokemon = FLETCHLING,5
 #-------------------------------
 [HIKER,Hubert]
+LastStandText = 
 LoseText = Plus on s'élève et plus dure sera la chute...
 Pokemon = SANDSHREW,4
 Pokemon = LILLIPUP,4
 #-------------------------------
 [EMILIE,Émilie,1]
+LastStandText = 
 LoseText = Ça alors !...
 Pokemon = SNORUNT,6
     Moves = LEER,HEADBUTT
@@ -34,6 +40,7 @@ Pokemon = SNORUNT,6
     Gender = female
 #-------------------------------
 [ISAAC,Isaac,1]
+LastStandText = 
 LoseText = Je n'ai pas été à la hauteur...
 Pokemon = LILLIPUP,6
     AbilityIndex = 0
@@ -61,6 +68,7 @@ Pokemon = PIPLUP,7
 #-------------------------------
 [MILOY,Milo,3]
 LastStandText = Ce n'est pas fini ! Vas-y, Vipélierre !
+LoseText = ...
 Pokemon = SANDSHREW,6
     Gender = male
 Pokemon = SNIVY,7
@@ -68,76 +76,90 @@ Pokemon = SNIVY,7
     Gender = male
 #-------------------------------
 [CAMPER,Basile,1]
+LastStandText = 
 LoseText = Tu as gâché ma journée…
 Pokemon = NYMBLE,4
 Pokemon = TEDDIURSA,5
 #-------------------------------
 [CAMPER,Basile,2]
+LastStandText = 
 LoseText = Tu as gâché ma journée…
 Pokemon = LOKIX,52
 Pokemon = URSALUNA,53
 Pokemon = BRELOOM,53
 #-------------------------------
 [BIRDWATCHER,Gus]
+LastStandText = 
 LoseText = Mais… Tu n'es pas un oiseau !
 Pokemon = FLETCHLING,6
 #-------------------------------
 [YOUNGSTERH,Cillian]
+LastStandText = 
 LoseText = Mon équipe est encore plus stylée, pas vrai ?
 Pokemon = LILLIPUP,4
 Pokemon = FLETCHLING,4
 Pokemon = PANCHAM,4
 #-------------------------------
 [PICNICKER,Nina]
+LastStandText = 
 LoseText = Et maintenant, un dresseur vient de me battre...
 Pokemon = NYMBLE,5
 Pokemon = PETILIL,5
 #-------------------------------
 [LASSW,Camille]
+LastStandText = 
 LoseText = L'heure est à la reconsidération...
 Pokemon = SANDSHREW,7
 #-------------------------------
 [HIKER,Bernard]
+LastStandText = 
 LoseText = Ah… Tu vas trop vite… Pour moi...
 Pokemon = ROGGENROLA,6
 Pokemon = ROGGENROLA,7
 #-------------------------------
 [LUMBERJACK,Jasper]
+LastStandText = 
 LoseText = Ça alors... Quelle puissance !
 Pokemon = PETILIL,6
 Pokemon = COTTONEE,6
 #-------------------------------
 [BLACKBELT,Kurt]
+LastStandText = 
 LoseText = Ton équipe est plus solide qu'un roc, ma parole !
 Pokemon = PANCHAM,8
 #-------------------------------
 [HIKER,Gaston]
+LastStandText = 
 LoseText = L'heure de rentrer au centre Pokémon, hein ?
 Pokemon = TEDDIURSA,8
 #-------------------------------
 [BACKPACKERF,Amel]
+LastStandText = 
 LoseText = Et déjà, voilà que nos chemins se séparent...
 Pokemon = DWEBBLE,6
 Pokemon = DWEBBLE,6
 #-------------------------------
 [HIKER,Klaus]
+LastStandText = 
 LoseText = Tu es toi-même un véritable trésor !
 Pokemon = ROGGENROLA,5
 Pokemon = SANDSHREW,7
 #-------------------------------
 [PKMNRANGERF,Nelma]
+LastStandText = 
 LoseText = C'est très encourageant...
 Pokemon = LILLIPUP,8
 Pokemon = LILLIPUP,9
 #-------------------------------
 [PKMNRANGERM,Castor]
+LastStandText = 
 LoseText = Et pourtant, j'ai failli...
 Pokemon = TEDDIURSA,10
 #-------------------------------
 [GYMLEADER1,Connor,1]
 Items = POTION
-LastStandText = Un champion ne baisse pas les bras, même dans ces circonstances !
-LoseText = C'est bien plus que j'en espérais !
+LastStandText = 
+LoseText = ...
 Pokemon = TEDDIURSA,10
     Moves = LICK,BABYDOLLEYES,SCRATCH,SWIFT
     AbilityIndex = 1
@@ -151,118 +173,142 @@ Pokemon = STANTLER,13
     AbilityIndex = 1
     Item = ORANBERRY
     Gender = male
+    Ball = PREMIERBALL
 #-------------------------------
 [BACKPACKERF,Anouk]
+LastStandText = 
 LoseText = En tout cas, elle semble semée d'embûches...
 Pokemon = SKIDDO,11
 #-------------------------------
 [BIRDKEEPER,Cody]
+LastStandText = 
 LoseText = Tu m'as volé dans les plumes...
 Pokemon = FLETCHLING,10
 Pokemon = EMOLGA,11
 #-------------------------------
 [FISHERMANC,Igor]
+LastStandText = 
 LoseText = C'était une mauvaise prise, faut croire...
 Pokemon = MAGIKARP,12
 Pokemon = MAGIKARP,12
     Moves = SPLASH,BOUNCE
 #-------------------------------
 [SCHOOLKIDF,Clara,1]
+LastStandText = 
 LoseText = Il a encore des progrès à faire.
 Pokemon = AZURILL,12
 #-------------------------------
 [SCHOOLKIDF,Clara,2]
+LastStandText = 
 LoseText = Il a encore des progrès à faire.
 Pokemon = MARILL,18
 #-------------------------------
 [SCHOOLKIDF,Clara,3]
+LastStandText = 
 LoseText = Il a encore des progrès à faire.
 Pokemon = DACHSBUN,52
 Pokemon = AZUMARILL,52
 #-------------------------------
 [LASSC,Fantine]
+LastStandText = 
 LoseText = Oscar, tu vas bien ?
 Pokemon = FLETCHLING,11
 Pokemon = SNORUNT,11
 #-------------------------------
 [YOUNGSTERC,Oscar]
+LastStandText = 
 LoseText = Lâche-moi la grappe, Fantine !
 Pokemon = LILLIPUP,11
 Pokemon = PANCHAM,11
 #-------------------------------
 [CLOWN,Pietro]
+LastStandText = 
 LoseText = J'espère que la prestation était bonne !
 Pokemon = SPHEAL,12
 #-------------------------------
 [BUGCATCHER,Louise]
+LastStandText = 
 LoseText = D'habitude, les gens ont peur quand mes Pokémons surgissent...
 Pokemon = NYMBLE,10
 Pokemon = NYMBLE,10
 Pokemon = GRUBBIN,11
 #-------------------------------
 [LASSC,Léonie,1]
+LastStandText = 
 LoseText = De toute façon, je n'étais même pas intéressée !
 Pokemon = TEDDIURSA,11
 Pokemon = SNORUNT,12
 #-------------------------------
 [LASSC,Léonie,2]
+LastStandText = 
 LoseText = De toute façon, je n'étais même pas intéressée !
 Pokemon = TEDDIURSA,16
 Pokemon = SNORUNT,19
 #-------------------------------
 [LASSC,Léonie,3]
+LastStandText = 
 LoseText = De toute façon, je n'étais même pas intéressée !
 Pokemon = URSARING,50
 Pokemon = GLALIE,51
 Pokemon = FROSLASS,53
 #-------------------------------
 [BIRDKEEPER,Pavel]
+LastStandText = 
 LoseText = J'en ai le souffle coupé !
 Pokemon = FLETCHLING,13
 #-------------------------------
 [CAMPER,Liam]
+LastStandText = 
 LoseText = N'en parle à personne, OK ?
 Pokemon = SKIDDO,11
 Pokemon = SHROODLE,11
 #-------------------------------
 [LASSC,Sasha]
+LastStandText = 
 LoseText = Compris, je vais me débrouiller seule !
 Pokemon = TEDDIURSA,11
 Pokemon = COTTONEE,11
 #-------------------------------
 [RANCHER,Tina,1]
+LastStandText = 
 LoseText = Mieux vaut s'en faire un ami, pas vrai ?
 Pokemon = VULPIX,13
 #-------------------------------
 [RANCHER,Tina,2]
+LastStandText = 
 LoseText = Mieux vaut s'en faire un ami, pas vrai ?
 Pokemon = VULPIX,16
 Pokemon = TORCHIC,16
 Pokemon = PSYDUCK,16
 #-------------------------------
 [RANCHER,Tina,3]
+LastStandText = 
 LoseText = Mieux vaut s'en faire un ami, pas vrai ?
 Pokemon = NINETALES,51
 Pokemon = BLAZIKEN,52
 Pokemon = GOLDUCK,51
 #-------------------------------
 [BATTLEGIRL,Inaya]
+LastStandText = 
 LoseText = Ce combat n'était qu'un échauffement !
 Pokemon = MANKEY,10
 Pokemon = MANKEY,10
 Pokemon = PANCHAM,11
 #-------------------------------
 [LUMBERJACK,Luke,1]
+LastStandText = 
 LoseText = Je n'avais plus aucune branche à laquelle m'accrocher.
 Pokemon = SHROOMISH,12
 Pokemon = PANCHAM,12
 #-------------------------------
 [LUMBERJACK,Luke,2]
+LastStandText = 
 LoseText = Je n'avais plus aucune branche à laquelle m'accrocher.
 Pokemon = BRELOOM,53
 Pokemon = PANGORO,53
 #-------------------------------
 [MEDIUM,Liz]
+LastStandText = 
 LoseText = Je l'avais prédite...
 Pokemon = DRIFLOON,13
 #-------------------------------
@@ -315,29 +361,33 @@ Pokemon = SERVINE,17
     Gender = male
 #-------------------------------
 [SKYTRAINERM,Melvin]
+LastStandText = 
 LoseText = Tu sembles solide sur tes appuis !
 Pokemon = FLETCHLING,14
 Pokemon = GLIGAR,14
 #-------------------------------
 [SKYTRAINERF,Alice]
+LastStandText = 
 LoseText = Et voilà que les rôles s'inversent...
 Pokemon = EMOLGA,16
 #-------------------------------
 [SKYTRAINERF,Inès]
+LastStandText = 
 LoseText = Aïe ! Mon dos !
 Pokemon = WINGULL,14
 Pokemon = WINGULL,14
 Pokemon = EMOLGA,15
 #-------------------------------
 [SKYTRAINERM,Oliver]
+LastStandText = 
 LoseText = Ça ne m'a, hélas, pas rendu meilleur en combat.
 Pokemon = GLIGAR,15
 Pokemon = GLIGAR,15
 #-------------------------------
 [GYMLEADER2,Orion,1]
 Items = SUPERPOTION
-LastStandText = Que la tempête se déchaîne !
-LoseText = … Le vent a arrêté de souffler.
+LastStandText = 
+LoseText = ...
 Pokemon = DRIFLOON,16
     Moves = GUST,PAYBACK,ACROBATICS,TRICK
     AbilityIndex = 1
@@ -352,17 +402,21 @@ Pokemon = GLISCOR,18
     AbilityIndex = 0
     Item = ORANBERRY
     Gender = male
+    Ball = PREMIERBALL
 #-------------------------------
 [REGALIAM,Régalia,1]
+LastStandText = 
 LoseText = Tu ne perds rien pour attendre !
 Pokemon = PANCHAM,16
 #-------------------------------
 [REGALIAF,Régalia,2]
+LastStandText = 
 LoseText = Argh… Comment est-ce possible ?
 Pokemon = NYMBLE,16
 Pokemon = MANKEY,17
 #-------------------------------
 [REGALIADUO,Régalia,3]
+LastStandText = 
 LoseText = Ça ne change rien ! Vous n'avez rien empêché !
 Pokemon = PANCHAM,17
 Pokemon = SNORUNT,17
@@ -370,6 +424,7 @@ Pokemon = HONEDGE,17
 Pokemon = HONEDGE,17
 #-------------------------------
 [MILOY,Milo,7]
+LastStandText = 
 LoseText = ...
 Pokemon = SANDSHREW,16
     Moves = FURYCUTTER,DEFENSECURL,ROLLOUT,HONECLAWS
@@ -385,6 +440,7 @@ Pokemon = COMBUSKEN,18
     Gender = male
 #-------------------------------
 [MILOY,Milo,8]
+LastStandText = 
 LoseText = ...
 Pokemon = SANDSHREW,16
     Moves = FURYCUTTER,DEFENSECURL,ROLLOUT,HONECLAWS
@@ -400,6 +456,7 @@ Pokemon = PRINPLUP,18
     Gender = male
 #-------------------------------
 [MILOY,Milo,9]
+LastStandText = 
 LoseText = ...
 Pokemon = SANDSHREW,16
     Moves = FURYCUTTER,DEFENSECURL,ROLLOUT,HONECLAWS
@@ -415,68 +472,82 @@ Pokemon = SERVINE,18
     Gender = male
 #-------------------------------
 [SOCIALITE,Noëlle]
+LastStandText = 
 LoseText = Après mûre réflexion, ce Pokémon sera du plus bel effet dans le séjour.
 Pokemon = FIDOUGH,13
 #-------------------------------
 [MONKM,Jonas]
+LastStandText = 
 LoseText = Tu n'aurais pas une paire de bottes à me passer ?
 Pokemon = MANKEY,12
 Pokemon = MUNNA,13
 #-------------------------------
 [LASSC,Candice]
+LastStandText = 
 LoseText = Cette défaite me laisse de glace.
 Pokemon = STANTLER,14
 #-------------------------------
 [FISHERMANC,Sven]
+LastStandText = 
 LoseText = J'ai mordu à l'hameçon...
 Pokemon = ARROKUDA,13
 Pokemon = ARROKUDA,13
 #-------------------------------
 [FISHERMANC,Laurin]
+LastStandText = 
 LoseText = Fais-moi le plaisir de t'éloigner !
 Pokemon = MAGIKARP,12
 Pokemon = PSYDUCK,14
 #-------------------------------
 [BUGCATCHER,Thaïs,1]
+LastStandText = 
 LoseText = Ils sont mignons, pas vrai ?
 Pokemon = DWEBBLE,12
 Pokemon = SNOM,12
 #-------------------------------
 [BUGCATCHER,Thaïs,2]
+LastStandText = 
 LoseText = Ils sont mignons, pas vrai ?
 Pokemon = DWEBBLE,18
 Pokemon = SNOM,17
 #-------------------------------
 [BUGCATCHER,Thaïs,3]
+LastStandText = 
 LoseText = Ils sont mignons, pas vrai ?
 Pokemon = CRUSTLE,53
 Pokemon = FROSMOTH,50
 #-------------------------------
 [RANCHER,Rachel]
+LastStandText = 
 LoseText = Il faudrait songer à changer de régime...
 Pokemon = SKIDDO,13
 Pokemon = PSYDUCK,13
 #-------------------------------
 [AROMALADY,Grace]
+LastStandText = 
 LoseText = Et voilà venu le parfum de la défaite...
 Pokemon = SNIVY,17
 Pokemon = PETILIL,17
 #-------------------------------
 [PARASOL,Ashley]
+LastStandText = 
 LoseText = Je suis rincée !
 Pokemon = WINGULL,18
 #-------------------------------
 [BIRDWATCHER,Brandon]
+LastStandText = 
 LoseText = Tu dois sûrement être un dresseur à part.
 Pokemon = FLETCHLING,16
 Pokemon = FLETCHINDER,17
 #-------------------------------
 [CAMPER,Fabien]
+LastStandText = 
 LoseText = C'est noté !
 Pokemon = PSYDUCK,16
 Pokemon = HERDIER,16
 #-------------------------------
 [AROMALADY,Florence,1]
+LastStandText = 
 LoseText = Les jeunes ne savent plus apprécier les jolies choses, de nos jours...
 Pokemon = FLABEBE,16
 Pokemon = FLABEBE,16
@@ -485,6 +556,7 @@ Pokemon = FLABEBE,16
     Form = 3
 #-------------------------------
 [AROMALADY,Florence,2]
+LastStandText = 
 LoseText = Les jeunes ne savent plus apprécier les jolies choses, de nos jours...
 Pokemon = FLORGES,50
 Pokemon = FLORGES,50
@@ -497,30 +569,34 @@ Pokemon = FLORGES,50
     Form = 4
 #-------------------------------
 [PIRATEM,Omar]
+LastStandText = 
 LoseText = Tu as l'air d'avoir ce qu'il faut dans le ventre !
 Pokemon = DEWPIDER,19
 Pokemon = REMORAID,20
 #-------------------------------
 [PIRATEF,Irène]
+LastStandText = 
 LoseText = Dressez le drapeau blanc !
 Pokemon = PSYDUCK,18
 Pokemon = PSYDUCK,18
 Pokemon = PIPLUP,19
 #-------------------------------
 [PIRATEM,Tiago]
+LastStandText = 
 LoseText = Quoi ? C'est déjà fini ?
 Pokemon = REMORAID,20
 Pokemon = ARROKUDA,20
 #-------------------------------
 [PIRATEF,Malek]
+LastStandText = 
 LoseText = Elle saura le défendre mieux que moi, moussaillon !
 Pokemon = WIMPOD,19
 Pokemon = DEWPIDER,21
 #-------------------------------
 [GYMLEADER3,Lagertha,1]
 Items = SUPERPOTION
-LastStandText = Là, ça devient intéressant !
-LoseText = On dirait bien que je t'ai sous-estimé, l'ami.
+LastStandText = 
+LoseText = ...
 Pokemon = CLAUNCHER,22
     Moves = AQUAJET,ICYWIND,VISEGRIP,RAINDANCE
     AbilityIndex = 0
@@ -539,13 +615,16 @@ Pokemon = OCTILLERY,25
     AbilityIndex = 1
     Item = SITRUSBERRY
     Gender = female
+    Ball = PREMIERBALL
 #-------------------------------
 [REGALIADUO,Régalia,4]
+LastStandText = 
 LoseText = Nous étions pourtant en supériorité numérique !
 Pokemon = SANDILE,20
 Pokemon = SILICOBRA,20
 #-------------------------------
 [KEITHREGALIADUO,Régalia et Keith,5]
+LastStandText = 
 LoseText = … C'est vraiment impressionnant, petit.
 Pokemon = SCRAGGY,20
     Moves = PAYBACK,LOWKICK,FACADE,PROTECT
@@ -565,105 +644,125 @@ Pokemon = LOKIX,24
     Gender = male
 #-------------------------------
 [SCIENTISTM,Levi]
+LastStandText = 
 LoseText = Quelle espèce d'anomalie es-tu ?
 Pokemon = TYNAMO,19
 Pokemon = TYNAMO,19
 #-------------------------------
 [TUBERM,Ethan]
+LastStandText = 
 LoseText = C'est pas drôle...
 Pokemon = MARILL,19
 #-------------------------------
 [FISHERMANW,Noé]
+LastStandText = 
 LoseText = Comment ça, ils sont pas frais, mes poissons ?
 Pokemon = MAGIKARP,18
 Pokemon = REMORAID,19
 Pokemon = REMORAID,19
 #-------------------------------
 [BIRDKEEPER,Armand]
+LastStandText = 
 LoseText = Je dois m'avouer vaincu...
 Pokemon = WINGULL,19
 Pokemon = FLETCHINDER,19
 Pokemon = GLIGAR,20
 #-------------------------------
 [MONKM,Lior]
+LastStandText = 
 LoseText = Si je tremble ? C'est juste à cause du froid !
 Pokemon = INKAY,18
 Pokemon = COMBUSKEN,20
 #-------------------------------
 [MEDIUM,Sonia]
+LastStandText = 
 LoseText = Mais qui es-tu donc ?
 Pokemon = LITWICK,19
 Pokemon = LITWICK,19
 Pokemon = DRIFLOON,19
 #-------------------------------
 [HIKER,Guilhem]
+LastStandText = 
 LoseText = Aïe ! Je viens de trébucher !
 Pokemon = TEDDIURSA,19
 Pokemon = HERDIER,20
 #-------------------------------
 [KINDLER,Alba]
+LastStandText = 
 LoseText = J'aurais mieux fait de suivre mes propres conseils...
 Pokemon = VULPIX,19
 Pokemon = SKIDDO,20
 #-------------------------------
 [CLOWN,Bénicio]
+LastStandText = 
 LoseText = T'es un drôle de numéro, toi !
 Pokemon = FIDOUGH,19
 Pokemon = DRIFLOON,21
 #-------------------------------
 [BLACKBELT,Juan]
+LastStandText = 
 LoseText = L'effet de surprise n'a pas suffi...
 Pokemon = SCRAGGY,18
 Pokemon = PANCHAM,18
 Pokemon = MANKEY,20
 #-------------------------------
 [BEAUTY,Scarlet,1]
+LastStandText = 
 LoseText = En voilà des façons !
 Pokemon = MARILL,20
 Pokemon = VULPIX,21
 #-------------------------------
 [BEAUTY,Scarlet,2]
+LastStandText = 
 LoseText = En voilà des façons !
 Pokemon = AZUMARILL,48
 Pokemon = NINETALES,52
 Pokemon = LILLIGANT,51
 #-------------------------------
 [TOREADOR,Léopold]
+LastStandText = 
 LoseText = Tu as pris le taureau par les cornes...
 Pokemon = RHYHORN,23
 #-------------------------------
 [SWIMMERFF,Sunny]
+LastStandText = 
 LoseText = Si seulement je pouvais naviguer sur l'un de mes Pokémons...
 Pokemon = WINGULL,19
 Pokemon = WINGULL,19
 Pokemon = PSYDUCK,20
 #-------------------------------
 [BUGCATCHER,Angie]
+LastStandText = 
 LoseText = Encore faudrait-il qu'ils évoluent...
 Pokemon = VENIPEDE,20
 Pokemon = GRUBBIN,20
 #-------------------------------
 [YOUNGSTERH,Alessio]
+LastStandText = 
 LoseText = Nous avons encore du progrès à faire !
 Pokemon = SANDSLASH,22
 #-------------------------------
 [AROMALADY,Aglae]
+LastStandText = 
 LoseText = Tu m'as déconcentrée !
 Pokemon = PETILIL,19
 Pokemon = FLOETTE,21
 #-------------------------------
 [FISHERMANW,Paco]
+LastStandText = 
 LoseText = La victoire m'a glissé entre les doigts...
 Pokemon = ARROKUDA,19
 Pokemon = ARROKUDA,19
 Pokemon = REMORAID,20
 #-------------------------------
 [SWIMMERM,Malcolm,1]
+LastStandText = 
 LoseText = Il est temps de regagner la rive...
 Pokemon = BASCULIN,22
 Pokemon = SHELLDER,22
 #-------------------------------
 [SWIMMERM,Malcolm,2]
+LastStandText = 
 LoseText = Il est temps de regagner la rive...
 Pokemon = BASCULEGION,51
 Pokemon = BASCULEGION,51
@@ -671,6 +770,7 @@ Pokemon = BASCULEGION,51
 Pokemon = CLOYSTER,54
 #-------------------------------
 [SWIMMERM,Kyle]
+LastStandText = 
 LoseText = Tu es un autre genre de prise, j'en ai peur...
 Pokemon = BASCULIN,21
     Form = 1
@@ -678,105 +778,124 @@ Pokemon = CLAUNCHER,21
 Pokemon = PSYDUCK,21
 #-------------------------------
 [SWIMMERF,Sylvie]
+LastStandText = 
 LoseText = Me voilà submergée par la honte...
 Pokemon = SHELLDER,22
 Pokemon = SHELLDER,23
 #-------------------------------
 [SWIMMERM,Aimé]
+LastStandText = 
 LoseText = Ce n'est décidément pas mon jour.
 Pokemon = PRINPLUP,23
 #-------------------------------
 [CAMPER,Chris]
+LastStandText = 
 LoseText = Dis… Tu sais comment on rentre à Prudan ?
 Pokemon = CAPSAKID,22
 Pokemon = SHROODLE,21
 #-------------------------------
 [BUGCATCHER,Alix]
+LastStandText = 
 LoseText = J'en étais sûre !
 Pokemon = WIMPOD,21
 Pokemon = VENIPEDE,22
 #-------------------------------
 [MINERO,Dave]
+LastStandText = 
 LoseText = Je suis sûr d'être déjà passé par ici...
 Pokemon = DRILBUR,21
 Pokemon = PANCHAM,21
 #-------------------------------
 [BATTLEGIRL,Jeanne]
+LastStandText = 
 LoseText = Ah… C'est bien… Comme ça…
 Pokemon = BRELOOM,23
 #-------------------------------
 [MINERY,Robb]
+LastStandText = 
 LoseText = C'est l'heure de la pause...
 Pokemon = DRILBUR,22
 Pokemon = DRILBUR,22
 #-------------------------------
 [WORKER,Josef]
+LastStandText = 
 LoseText = C'est chaud bouillant, là...
 Pokemon = ROGGENROLA,21
 Pokemon = VULPIX,21
 Pokemon = ARON,22
 #-------------------------------
 [ACETRAINERWM,Sullivan]
+LastStandText = 
 LoseText = Tu as sûrement tes chances dans l'arène.
 Pokemon = GLIGAR,24
     Moves = FURYCUTTER,KNOCKOFF,POISONTAIL,FIREFANG
 Pokemon = SERVINE,24
 #-------------------------------
 [MINERO,Patrice]
+LastStandText = 
 LoseText = On dirait bien que tu es de taille.
 Pokemon = ROLYCOLY,22
 Pokemon = CARKOL,23
 #-------------------------------
 [MINERY,Marc]
+LastStandText = 
 LoseText = Je vais appeler à la grève générale...
 Pokemon = BOLDORE,24
 #-------------------------------
 [SCIENTISTM,Virgile]
+LastStandText = 
 LoseText = Je suis un vrai scientifique, promis !
 Pokemon = LITWICK,23
 Pokemon = TYNAMO,23
 #-------------------------------
 [MONKM,Alban]
+LastStandText = 
 LoseText = Si j'ai eu peur ? N-Non... Je plaisantais.
 Pokemon = FLITTLE,21
 Pokemon = FLITTLE,21
 Pokemon = MANKEY,23
 #-------------------------------
 [MINERO,Darius]
+LastStandText = 
 LoseText = Mauvaise pioche !
 Pokemon = ARON,21
 Pokemon = CARKOL,23
 #-------------------------------
 [WORKER,Emmett]
+LastStandText = 
 LoseText = Il y a une faille dans mes certitudes...
 Pokemon = ROLYCOLY,24
 Pokemon = BOLDORE,25
 Pokemon = CARKOL,25
 #-------------------------------
 [ENGINEER,Rayan]
+LastStandText = 
 LoseText = Avec toi dans les parages, c'est nous qui courons un risque !
 Pokemon = RHYHORN,24
 Pokemon = CARKOL,26
 #-------------------------------
 [WORKER,Yanis]
+LastStandText = 
 LoseText = J'ai été déstabilisé...
 Pokemon = ARON,25
 Pokemon = RHYHORN,26
 #-------------------------------
 [ENGINEER,Eliott]
+LastStandText = 
 LoseText = Notre couverture est découverte...
 Pokemon = DWEBBLE,24
 Pokemon = DWEBBLE,24
 Pokemon = BOLDORE,25
 #-------------------------------
 [ENGINEER,Gabin]
+LastStandText = 
 LoseText = Terminus !
 Pokemon = CARKOL,27
 #-------------------------------
 [GYMLEADER4,Rhode,1]
 Items = SUPERPOTION,SUPERPOTION
-LastStandText = Voyons si tu sauras passer cette muraille !
-LoseText = Tu joues dans la cour des grands, on dirait !
+LastStandText = 
+LoseText = ...
 Pokemon = CARBINK,27
     Moves = ANCIENTPOWER,STEALTHROCK,GYROBALL,PSYCHIC
     AbilityIndex = 0
@@ -799,8 +918,10 @@ Pokemon = GIGALITH,30
     Item = SITRUSBERRY
     Gender = male
     IV = 31,31,31,31,31,31
+    Ball = PREMIERBALL
 #-------------------------------
 [MILOY,Milo,10]
+LastStandText = 
 LoseText = ...
 Pokemon = SANDSLASH,26
     Moves = BULLDOZE,SWIFT,AERIALACE,BRICKBREAK
@@ -816,6 +937,7 @@ Pokemon = COMBUSKEN,28
     Gender = male
 #-------------------------------
 [MILOY,Milo,11]
+LastStandText = 
 LoseText = ...
 Pokemon = SANDSLASH,26
     Moves = BULLDOZE,SWIFT,AERIALACE,BRICKBREAK
@@ -831,6 +953,7 @@ Pokemon = PRINPLUP,28
     Gender = male
 #-------------------------------
 [MILOY,Milo,12]
+LastStandText = 
 LoseText = ...
 Pokemon = SANDSLASH,26
     Moves = BULLDOZE,SWIFT,AERIALACE,BRICKBREAK
@@ -846,6 +969,7 @@ Pokemon = SERVINE,28
     Gender = male
 #-------------------------------
 [REGALIADUO,Régalia,6]
+LastStandText = 
 LoseText = Je sens qu'on va ENCORE avoir des complications...
 Pokemon = SNORUNT,24
 Pokemon = PRIMEAPE,26
@@ -853,75 +977,90 @@ Pokemon = HONEDGE,25
 Pokemon = SANDILE,25
 #-------------------------------
 [REGALIAM,Régalia,7]
+LastStandText = 
 LoseText = Il faut avertir le commandement !
 Pokemon = PAWNIARD,27
 #-------------------------------
 [REGALIAM,Régalia,8]
+LastStandText = 
 LoseText = Allez jouer ailleurs, les mômes !
 Pokemon = HONEDGE,27
 #-------------------------------
 [REGALIAF,Régalia,9]
+LastStandText = 
 LoseText = A votre place, je retournerai d'où je suis venue.
 Pokemon = SILICOBRA,28
     AbilityIndex = 1
 #-------------------------------
 [REGALIAM,Régalia,10]
+LastStandText = 
 LoseText = Vous arrivez trop tard, une fois de plus.
 Pokemon = PAWNIARD,26
 Pokemon = INKAY,27
 #-------------------------------
 [REGALIAF,Régalia,11]
+LastStandText = 
 LoseText = J'espère qu'on me paiera des heures supplémentaires...
 Pokemon = NYMBLE,25
 Pokemon = LOKIX,27
 #-------------------------------
 [REGALIAF,Régalia,12]
+LastStandText = 
 LoseText = Vous allez vous attirer de gros ennuis.
 Pokemon = MANKEY,26
 Pokemon = SANDILE,26
 #-------------------------------
 [REGALIAM,Régalia,13]
+LastStandText = 
 LoseText = Ce n'est pas comme si vous risquiez d'aller bien loin.
 Pokemon = SALANDIT,26
 Pokemon = SNORUNT,27
 #-------------------------------
 [REGALIAM,Régalia,14]
+LastStandText = 
 LoseText = C'est déjà fini ?
 Pokemon = SANDILE,27
 Pokemon = LARVITAR,26
 #-------------------------------
 [REGALIAF,Régalia,15]
+LastStandText = 
 LoseText = Je n'en reviens pas !
 Pokemon = PAWNIARD,26
 Pokemon = SALANDIT,26
 Pokemon = HONEDGE,27
 #-------------------------------
 [REGALIAM,Régalia,16]
+LastStandText = 
 LoseText = Quelle insolence !
 Pokemon = KROKOROK,29
 #-------------------------------
 [REGALIAF,Régalia,17]
+LastStandText = 
 LoseText = J'ai failli à mon devoir...
 Pokemon = MURKROW,26
 Pokemon = PRIMEAPE,27
 #-------------------------------
 [REGALIAM,Régalia,18]
+LastStandText = 
 LoseText = Je comprends mieux pourquoi...
 Pokemon = SCRAGGY,25
 Pokemon = SNORUNT,27
 Pokemon = SALANDIT,28
 #-------------------------------
 [REGALIAF,Régalia,19]
+LastStandText = 
 LoseText = Ma vengeance sera terrible...
 Pokemon = PANCHAM,27
 Pokemon = SILICOBRA,27
 #-------------------------------
 [REGALIAF,Régalia,20]
+LastStandText = 
 LoseText = J'ai gagné, mais à quel prix ?...
 Pokemon = SCRAGGY,27
 Pokemon = INKAY,27
 #-------------------------------
 [REGALIAM,Régalia,21]
+LastStandText = 
 LoseText = Quoi ?!
 Pokemon = INKAY,24
 Pokemon = SCRAGGY,25
@@ -952,27 +1091,32 @@ Pokemon = DHELMISE,31
     IV = 31,31,31,31,31,31
 #-------------------------------
 [BLACKBELT,Yasin]
+LastStandText = 
 LoseText = J'ai vu trente-six chandelles...
 Pokemon = CLOBBOPUS,24
 Pokemon = CLOBBOPUS,25
 #-------------------------------
 [GUITARIST,Tessa]
+LastStandText = 
 LoseText = J'ai besoin d'écrire tout ça quelque part, avant que ça ne sorte de ma tête.
 Pokemon = HELIOPTILE,23
 Pokemon = EMOLGA,25
 #-------------------------------
 [SAILOR,Bob]
+LastStandText = 
 LoseText = Il faut croire que l'habit ne fait pas le moine...
 Pokemon = WINGULL,21
 Pokemon = FINIZEN,22
 Pokemon = CLOBBOPUS,24
 #-------------------------------
 [SWIMMERF,Océane]
+LastStandText = 
 LoseText = J'ai bu la tasse !
 Pokemon = FRILLISH,25
     Gender = female
 #-------------------------------
 [SWIMMERM,Luigi]
+LastStandText = 
 LoseText = Il faut parfois savoir s'avouer vaincu...
 Pokemon = CHINCHOU,23
 Pokemon = CHINCHOU,23
@@ -980,162 +1124,194 @@ Pokemon = FRILLISH,24
     Gender = male
 #-------------------------------
 [SWIMMERF,Maria]
+LastStandText = 
 LoseText = C'est fini ?
 Pokemon = STARYU,24
 Pokemon = CLOYSTER,25
 #-------------------------------
 [TUBERM,Loïc]
+LastStandText = 
 LoseText = Mon équipe s'est dégonflée...
 Pokemon = CHINCHOU,24
 #-------------------------------
 [TUBERF,Célia]
+LastStandText = 
 LoseText = Mes projets tombent tous à l'eau...
 Pokemon = SPHEAL,25
 #-------------------------------
 [ACETRAINERCF,Élisa]
+LastStandText = 
 LoseText = J'en ai eu pour mon argent...
 Pokemon = CARBINK,27
 Pokemon = NINETALES,28
 #-------------------------------
 [YOUNGSTERC,Flavien]
+LastStandText = 
 LoseText = Je me rends ! Je me rends !
 Pokemon = TEDDIURSA,13
 Pokemon = TEDDIURSA,13
 #-------------------------------
 [SKIIER,Simon]
+LastStandText = 
 LoseText = Aïe… C'est la chute !
 Pokemon = SNORUNT,13
 Pokemon = SWINUB,14
 #-------------------------------
 [BACKPACKERM,Colin]
+LastStandText = 
 LoseText = Cette défaite allège mon fardeau !
 Pokemon = DWEBBLE,14
 #-------------------------------
 [LUMBERJACK,Scott]
+LastStandText = 
 LoseText = Voilà qui est exceptionnel...
 Pokemon = PETILIL,11
 Pokemon = MANKEY,12
 Pokemon = SHROOMISH,12
 #-------------------------------
 [IDOLC,Bélinda,1]
+LastStandText = 
 LoseText = Quelle sotte ! J'ai cassé l'un de mes talons !
 Pokemon = VANILLITE,14
 #-------------------------------
 [IDOLC,Bélinda,2]
+LastStandText = 
 LoseText = Quelle sotte ! J'ai cassé l'un de mes talons !
 Pokemon = VANILLITE,19
 #-------------------------------
 [IDOLC,Bélinda,3]
+LastStandText = 
 LoseText = Quelle sotte ! J'ai cassé l'un de mes talons !
 Pokemon = VANILLUXE,51
 Pokemon = COMFEY,51
 Pokemon = WHIMSICOTT,52
 #-------------------------------
 [ESKIMO,Briac]
+LastStandText = 
 LoseText = Tu es un obstacle insurmontable pour moi...
 Pokemon = STANTLER,22
 Pokemon = SWINUB,22
 #-------------------------------
 [CAMPER,Jérémy]
+LastStandText = 
 LoseText = Pas question que je te montre le chemin ! C'est secret !
 Pokemon = CHARJABUG,22
 #-------------------------------
 [FISHERMANC,Vladimir]
+LastStandText = 
 LoseText = L'investissement n'est pas encore assez rentable !
 Pokemon = ARROKUDA,21
 Pokemon = ARROKUDA,21
 Pokemon = PSYDUCK,21
 #-------------------------------
 [BREEDERM,Néo]
+LastStandText = 
 LoseText = Merci, c'était chouette !
 Pokemon = NYMBLE,19
 Pokemon = MANKEY,19
 Pokemon = APPLIN,20
 #-------------------------------
 [BREEDERF,Rosalie]
+LastStandText = 
 LoseText = Allez ! La pause est terminée !
 Pokemon = VENIPEDE,19
 Pokemon = PANCHAM,19
 Pokemon = FIDOUGH,20
 #-------------------------------
 [ROUGHNECK,Ryan]
+LastStandText = 
 LoseText = Quoi ? C'était juste un compliment !
 Pokemon = SANDILE,25
 Pokemon = PANCHAM,26
 #-------------------------------
 [OFFICER,Marcus]
+LastStandText = 
 LoseText = Rien à déclarer...
 Pokemon = HERDIER,25
 Pokemon = FLETCHINDER,25
 #-------------------------------
 [ENGINEER,Eusèbe]
+LastStandText = 
 LoseText = Vous faites obstructions à mes plans !
 Pokemon = CUFANT,28
 #-------------------------------
 [BIKER,Gaspard]
+LastStandText = 
 LoseText = Quoi ? C'est pas comme ça que vous parlez, les jeunes ?
 Pokemon = SALANDIT,25
 Pokemon = WHIRLIPEDE,27
 #-------------------------------
 [WORKER,Niels]
+LastStandText = 
 LoseText = Au temps pour moi...
 Pokemon = BOLDORE,25
 Pokemon = CARKOL,25
 Pokemon = LARVITAR,24
 #-------------------------------
 [ENGINEER,Émilien]
+LastStandText = 
 LoseText = Compris. Je retourne travailler...
 Pokemon = DRILBUR,27
 Pokemon = ARON,27
 #-------------------------------
 [ROUGHNECK,Marco,1]
+LastStandText = 
 LoseText = Ouais, non. Oublie ça.
 Pokemon = KROKOROK,29
 #-------------------------------
 [ROUGHNECK,Marco,2]
+LastStandText = 
 LoseText = Ouais, non. Oublie ça.
 Pokemon = KROKOROK,48
 Pokemon = KROOKODILE,54
 #-------------------------------
 [ENGINEER,Kenzy]
+LastStandText = 
 LoseText = Ah, alors tu ne fais pas partie de l'entreprise...
 Pokemon = HELIOPTILE,25
 Pokemon = HELIOPTILE,25
 Pokemon = CUFANT,25
 #-------------------------------
 [ACETRAINERWF,Johanna]
+LastStandText = 
 LoseText = Non, c'est trop dur pour moi !
 Pokemon = SANDSLASH,26
 Pokemon = DRIFBLIM,28
 #-------------------------------
 [BATTLEGIRL,Leila]
+LastStandText = 
 LoseText = La tâche est au-delà de mes moyens...
 Pokemon = CLOBBOPUS,25
 Pokemon = CRABRAWLER,26
 Pokemon = PRIMEAPE,26
 #-------------------------------
 [SURFER,Giulio]
+LastStandText = 
 LoseText = Argh ! Je perds l'équilibre !
 Pokemon = CRABRAWLER,27
 Pokemon = FINIZEN,27
 #-------------------------------
 [SWIMMERM,Edward]
+LastStandText = 
 LoseText = Coline, je suis désolé...
 Pokemon = FRILLISH,28
     Gender = male
 Pokemon = REMORAID,27
 #-------------------------------
 [SWIMMERF,Coline]
+LastStandText = 
 LoseText = Edward, je t'aime quand même !
 Pokemon = FRILLISH,28
     Gender = female
 Pokemon = REMORAID,27
 #-------------------------------
 [SWIMMERM,Cyril]
+LastStandText = 
 LoseText = Il ne me semble pas avoir parlé de combat Pokémon, en revanche...
 Pokemon = PELIPPER,28
 #-------------------------------
 [BEAUTYROUGHNECK,Sidney et Dean]
+LastStandText = 
 LoseText = J'y crois pas !
 Pokemon = TOXEL,27
 Pokemon = TINKATUFF,27
@@ -1143,139 +1319,166 @@ Pokemon = KROKOROK,29
 Pokemon = COMFEY,29
 #-------------------------------
 [SHUTTERBUG,Hans,1]
+LastStandText = 
 LoseText = OK, tu pourrais essayer d'avoir l'air un peu moins fort, maintenant ?
 Pokemon = HELIOPTILE,25
 Pokemon = CHARJABUG,28
 #-------------------------------
 [SHUTTERBUG,Hans,2]
+LastStandText = 
 LoseText = OK, tu pourrais essayer d'avoir l'air un peu moins fort, maintenant ?
 Pokemon = HELIOLISK,50
 Pokemon = GRAFAIAI,50
 Pokemon = VIKAVOLT,53
 #-------------------------------
 [PICNICKER,Lucie]
+LastStandText = 
 LoseText = Quoi ? C'étaient des Pokémons depuis le début ?
 Pokemon = CAPSAKID,27
 Pokemon = MARILL,27
 Pokemon = APPLIN,27
 #-------------------------------
 [TUBERF,Sofia]
+LastStandText = 
 LoseText = Ici, ce sera le pont-levis… Hein, le combat est terminé ?
 Pokemon = PSYDUCK,26
 Pokemon = DEWPIDER,27
 #-------------------------------
 [BIRDWATCHER,Samy]
+LastStandText = 
 LoseText = Le prédateur est devenu la proie...
 Pokemon = PELIPPER,28
 Pokemon = FLETCHINDER,28
 #-------------------------------
 [PSYCHICF,Piama,1]
+LastStandText = 
 LoseText = Désormais, c'est mon cœur qui est chargé de ces sentiments...
 Pokemon = FLITTLE,29
 Pokemon = MUNNA,29
 #-------------------------------
 [PSYCHICF,Piama,2]
+LastStandText = 
 LoseText = Désormais, c'est mon cœur qui est chargé de ces sentiments...
 Pokemon = ESPATHRA,51
 Pokemon = MUSHARNA,51
 Pokemon = MEDICHAM,51
 #-------------------------------
 [HIKER,Léandre]
+LastStandText = 
 LoseText = J'ai besoin de souffler un moment.
 Pokemon = URSARING,30
 #-------------------------------
 [GENTLEMAN,Valéry]
+LastStandText = 
 LoseText = Voici donc ce qui fait fureur, auprès des jeunes gens ?
 Pokemon = HONEDGE,27
 Pokemon = DACHSBUN,29
 #-------------------------------
 [SOCIALITE,Isabel]
+LastStandText = 
 LoseText = Holala… Mes aïeux, quelles sensations fortes !
 Pokemon = FIDOUGH,28
 Pokemon = MARILL,28
 #-------------------------------
 [AROMALADY,Joséphine]
+LastStandText = 
 LoseText = Dame Nature n'était pas de mon côté, aujourd'hui...
 Pokemon = COMFEY,30
 #-------------------------------
 [BUGMANIACM,Tex]
+LastStandText = 
 LoseText = Tel est pris qui croyait prendre...
 Pokemon = DWEBBLE,27
 Pokemon = ARAQUANID,27
 #-------------------------------
 [BUGMANIACF,Jade]
+LastStandText = 
 LoseText = F...Fuyez !
 Pokemon = WIMPOD,27
 Pokemon = WIMPOD,28
 Pokemon = WIMPOD,29
 #-------------------------------
 [DRAGONTAMER,Lisbeth]
+LastStandText = 
 LoseText = Nous avons encore besoin d'entraînement...
 Pokemon = SALANDIT,29
 Pokemon = JANGMOO,29
 #-------------------------------
 [LADY,Ludvina]
+LastStandText = 
 LoseText = Peut-être fera-t-il attention à moi si je deviens plus forte ?
 Pokemon = TINKATINK,26
 Pokemon = EMOLGA,26
 Pokemon = LILLIGANT,27
 #-------------------------------
 [SCIENTISTF,Marie]
+LastStandText = 
 LoseText = Cette défaite restera entre nous, OK ?
 Pokemon = LITWICK,27
 Pokemon = TYNAMO,27
 #-------------------------------
 [WELDER,Pacôme]
+LastStandText = 
 LoseText = Bzzt argh ! J'ai pris un coup de jus !
 Pokemon = ARON,25
 Pokemon = ARON,25
 Pokemon = SALANDIT,27
 #-------------------------------
 [SCIENTISTM,Franck]
+LastStandText = 
 LoseText = Je te remercie pour ce service.
 Pokemon = TRUBBISH,28
 Pokemon = TRUBBISH,28
 #-------------------------------
 [ROUGHNECK,Ben]
+LastStandText = 
 LoseText = M...Mais...
 Pokemon = SCRAGGY,27
 Pokemon = TRUBBISH,29
 #-------------------------------
 [WELDER,Aubin]
+LastStandText = 
 LoseText = Je n'ai jamais vu un débit pareil !
 Pokemon = CARKOL,29
 #-------------------------------
 [SCIENTISTF,Monique]
+LastStandText = 
 LoseText = Quel formidable potentiel...
 Pokemon = TRUBBISH,26
 Pokemon = SKRELP,28
 #-------------------------------
 [ISAAC,Isaac,2]
+LastStandText = 
 LoseText = ...
 Pokemon = STOUTLAND,32
 Pokemon = LITWICK,32
 Pokemon = LARVESTA,33
 #-------------------------------
 [REGALIAF,Régalia,22]
+LastStandText = 
 LoseText = Fichez le camp, les mômes !
 Pokemon = SKRELP,30
 #-------------------------------
 [REGALIAM,Régalia,23]
+LastStandText = 
 LoseText = Voilà qui est inhabituel...
 Pokemon = SALANDIT,30
 #-------------------------------
 [REGALIAM,Régalia,24]
+LastStandText = 
 LoseText = Quel échec...
 Pokemon = PAWNIARD,28
     AbilityIndex = 1
 Pokemon = LOKIX,30
 #-------------------------------
 [REGALIAM,Régalia,25]
+LastStandText = 
 LoseText = Quel fiasco !
 Pokemon = GOLETT,29
 Pokemon = PRIMEAPE,29
 #-------------------------------
 [REGALIAM,Régalia,26]
+LastStandText = 
 LoseText = Vous savez précisément où vous allez, hein ?
 Pokemon = INKAY,27
     AbilityIndex = 1
@@ -1283,20 +1486,24 @@ Pokemon = SKRELP,27
 Pokemon = GOLETT,29
 #-------------------------------
 [REGALIAF,Régalia,27]
+LastStandText = 
 LoseText = Comment avez-vous eu connaissance de ce chemin secret ?
 Pokemon = MALAMAR,30
 #-------------------------------
 [REGALIAF,Régalia,28]
+LastStandText = 
 LoseText = On dirait que vous avez bien choisi votre moment...
 Pokemon = SNORUNT,29
 Pokemon = PANCHAM,29
 #-------------------------------
 [REGALIAF,Régalia,29]
+LastStandText = 
 LoseText = Je n'ai aucun regret. J'ai fait de mon mieux.
 Pokemon = PAWNIARD,29
 Pokemon = KROKOROK,29
 #-------------------------------
 [REGALIAM,Régalia,30]
+LastStandText = 
 LoseText = En tout cas, vous m'avez fait ma fête...
 Pokemon = HONEDGE,29
 Pokemon = PAWNIARD,30
@@ -1305,12 +1512,14 @@ Pokemon = PAWNIARD,30
     AbilityIndex = 0
 #-------------------------------
 [REGALIAF,Régalia,31]
+LastStandText = 
 LoseText = Mais… Vous n'êtes pas sur la liste des invités !
 Pokemon = SILICOBRA,30
     AbilityIndex = 1
 Pokemon = LOKIX,30
 #-------------------------------
 [REGALIAF,Régalia,32]
+LastStandText = 
 LoseText = En tout cas, vous ne manquez pas de classe quand il s'agit de combattre...
 Pokemon = SALANDIT,28
 Pokemon = INKAY,28
@@ -1318,63 +1527,76 @@ Pokemon = INKAY,28
 Pokemon = YAMASK,31
 #-------------------------------
 [REGALIAM,Régalia,33]
+LastStandText = 
 LoseText = Non !
 Pokemon = PRIMEAPE,32
 #-------------------------------
 [REGALIAF,Régalia,34]
+LastStandText = 
 LoseText = Tu ne passeras pas inaperçu bien longtemps...
 Pokemon = SCRAGGY,27
 Pokemon = GOLETT,28
 #-------------------------------
 [REGALIAM,Régalia,35]
+LastStandText = 
 LoseText = Tu ne m'as pas ménagé...
 Pokemon = HONEDGE,28
 Pokemon = MURKROW,28
 #-------------------------------
 [REGALIAM,Régalia,36]
+LastStandText = 
 LoseText = Qui sait ce que tu ferais des secrets que nous gardons ici...
 Pokemon = GOLETT,27
 Pokemon = LARVITAR,29
 #-------------------------------
 [REGALIAF,Régalia,37]
+LastStandText = 
 LoseText = Il ne faut pas sous-estimer les plus petits que soi, hein ?
 Pokemon = SANDILE,28
 Pokemon = SALANDIT,28
 Pokemon = KROKOROK,29
 #-------------------------------
 [REGALIAM,Régalia,38]
+LastStandText = 
 LoseText = Quel fiasco...
 Pokemon = YAMASK,31
 #-------------------------------
 [REGALIAF,Régalia,39]
+LastStandText = 
 LoseText = Je le prends personnellement...
 Pokemon = PANCHAM,29
 Pokemon = SCRAGGY,30
 #-------------------------------
 [REGALIAM,Régalia,40]
+LastStandText = 
 LoseText = Je me rends ! Je me rends !
 Pokemon = SKRELP,29
 Pokemon = LARVITAR,29
 #-------------------------------
 [REGALIAM,Régalia,41]
+LastStandText = 
 LoseText = Là ! Une fissure !
 Pokemon = MURKROW,31
 #-------------------------------
 [REGALIAF,Régalia,42]
+LastStandText = 
 LoseText = Merci pour le divertissement…
 Pokemon = GOLETT,28
 Pokemon = HONEDGE,31
 #-------------------------------
 [REGALIAM,Régalia,43]
+LastStandText = 
 LoseText = Si j'y ai goûté, moi ? Ah, ah… Ne sois pas grotesque…
 Pokemon = PAWNIARD,29
 Pokemon = SNORUNT,29
 #-------------------------------
 [REGALIAF,Régalia,44]
+LastStandText = 
 LoseText = Quelle journée misérable…
 Pokemon = PUPITAR,30
 #-------------------------------
 [SOULEYMAN,Souleyman,1]
+LastStandText = 
 LoseText = ...
 Pokemon = LAIRON,32
     Moves = IRONHEAD,DOUBLEEDGE,SHADOWCLAW,STEALTHROCK
@@ -1393,36 +1615,43 @@ Pokemon = PANGORO,33
     IV = 31,31,31,31,31,31
 #-------------------------------
 [SCIENTISTM,Nikola]
+LastStandText = 
 LoseText = Tu as l'air qualifié en combat Pokémons.
 Pokemon = TRUBBISH,30
 Pokemon = CHINCHOU,29
 #-------------------------------
 [REGALIAM,Régalia,44]
+LastStandText = 
 LoseText = Oh, et puis zut…
 Pokemon = LARVITAR,28
 Pokemon = LOKIX,30
 #-------------------------------
 [SCIENTISTF,Luce]
+LastStandText = 
 LoseText = On ne peut rien interpréter de l'issue de ce combat.
 Pokemon = SALANDIT,31
 #-------------------------------
 [REGALIAF,Régalia,45]
+LastStandText = 
 LoseText = Mes espoirs de promotion s'envolent.
 Pokemon = SNORUNT,29
 Pokemon = GOLETT,31
 #-------------------------------
 [REGALIAM,Régalia,46]
+LastStandText = 
 LoseText = Espèce de… Gnnn…
 Pokemon = PANCHAM,28
 Pokemon = PRIMEAPE,31
 #-------------------------------
 [SCIENTISTM,Boris]
+LastStandText = 
 LoseText = Laisse donc le futur entre des mains plus savantes.
 Pokemon = TYNAMO,29
 Pokemon = TRUBBISH,29
 Pokemon = DRACOZOLT,30
 #-------------------------------
 [REGALIAM,Régalia,47]
+LastStandText = 
 LoseText = J'étais le dernier garde sur ta route…
 Pokemon = SKRELP,30
 Pokemon = SILICOBRA,30
@@ -1481,48 +1710,57 @@ Pokemon = LARVESTA,34
     IV = 31,31,31,31,31,31
 #-------------------------------
 [ROCKER,Elias]
+LastStandText = 
 LoseText = Quoi ? C'est un truc de fou !
 Pokemon = NOIBAT,27
 #-------------------------------
 [BIRDWATCHER,Lino,1]
+LastStandText = 
 LoseText = Peut-être devrais-je les nourrir...
 Pokemon = FLETCHINDER,27
 Pokemon = WINGULL,27
 Pokemon = MURKROW,27
 #-------------------------------
 [BIRDWATCHER,Lino,2]
+LastStandText = 
 LoseText = Peut-être devrais-je les nourrir...
 Pokemon = TALONFLAME,49
 Pokemon = PELIPPER,52
 Pokemon = HONCHKROW,53
 #-------------------------------
 [CYCLISTM,Steven]
+LastStandText = 
 LoseText = Compris, c'est moi qui vais m'écarter...
 Pokemon = SKIDDO,26
 Pokemon = HELIOLISK,28
 #-------------------------------
 [MEDIUM,Désirée]
+LastStandText = 
 LoseText = Œuvrez-vous pour les forces du mal ?
 Pokemon = FRILLISH,29
     Gender = female
 #-------------------------------
 [MERCHANTM,Youssouf]
+LastStandText = 
 LoseText = Bonté divine...
 Pokemon = YAMASK,27
 Pokemon = STARYU,28
 #-------------------------------
 [KINDLER,Ayem]
+LastStandText = 
 LoseText = Ça a fini en feu de paille...
 Pokemon = CAPSAKID,26
 Pokemon = VULPIX,26
 Pokemon = HEATMOR,28
 #-------------------------------
 [SKYTRAINERF,Ava]
+LastStandText = 
 LoseText = Je me suis pris un coup de vent...
 Pokemon = GLIGAR,30
     Moves = THUNDERFANG,ICEFANG,SLASH,FURYCUTTER
 #-------------------------------
 [BREEDERM,Ange,1]
+LastStandText = 
 LoseText = Il faut bien que jeunesse se fasse...
 Pokemon = TOXEL,25
 Pokemon = PSYDUCK,25
@@ -1530,6 +1768,7 @@ Pokemon = EXEGGCUTE,25
 Pokemon = FLITTLE,25
 #-------------------------------
 [BREEDERM,Ange,2]
+LastStandText = 
 LoseText = Il faut bien que jeunesse se fasse...
 Pokemon = TOXTRICITY,47
 Pokemon = GOLDUCK,47
@@ -1538,11 +1777,13 @@ Pokemon = ESPATHRA,48
 Pokemon = RHYDON,51
 #-------------------------------
 [FISHERMANW,Tobias]
+LastStandText = 
 LoseText = C'est vraiment pas mon jour...
 Pokemon = ARROKUDA,27
 Pokemon = BARRASKEWDA,28
 #-------------------------------
 [SKYTRAINERM,Mason]
+LastStandText = 
 LoseText = Allez, prenons un peu de recul… Et de hauteur…
 Pokemon = GLIGAR,27
     Moves = SLASH,THUNDERFANG,QUICKATTACK
@@ -1552,24 +1793,29 @@ Pokemon = GLISCOR,27
     Moves = SLASH,SCARYFACE,ROCKTOMB,METALCLAW
 #-------------------------------
 [BACKPACKERF,Shanon]
+LastStandText = 
 LoseText = C'est… à cause des briques, sigh…
 Pokemon = SCRAGGY,29
 Pokemon = SKIDDO,29
 #-------------------------------
 [FISHERMANW,Vasco]
+LastStandText = 
 LoseText = C'étaient pourtant les meilleurs !
 Pokemon = BASCULIN,28
 Pokemon = BASCULIN,28
 #-------------------------------
 [HIKER,Rodrigue]
+LastStandText = 
 LoseText = J'abandonne. Je retourne à Hardia dès ce soir.
 Pokemon = CRUSTLE,34
 #-------------------------------
 [SKYTRAINERM,Zéphyr]
+LastStandText = 
 LoseText = Ce sommet était trop petit pour nous deux...
 Pokemon = TALONFLAME,35
 #-------------------------------
 [ACETRAINERWM,Mikhail]
+LastStandText = 
 LoseText = On dirait que nous t'avons sous-estimé.
 Pokemon = OCTILLERY,28
 Pokemon = STANTLER,28
@@ -1577,54 +1823,63 @@ Pokemon = STANTLER,28
 Pokemon = EXCADRILL,31
 #-------------------------------
 [ACETRAINERWF,Prudence]
+LastStandText = 
 LoseText = C'est dingue ! Tu es très doué !
 Pokemon = BRELOOM,29
 Pokemon = DURANT,29
 Pokemon = GOLISOPOD,30
 #-------------------------------
 [ROCKER,Tanguy]
+LastStandText = 
 LoseText = Yaaa ! Ça, c'est ce que j'appelle un combat !
 Pokemon = TOXEL,35
 Pokemon = TOXEL,36
 Pokemon = TYNAMO,36
 #-------------------------------
 [GUITARIST,Dionne]
+LastStandText = 
 LoseText = Hmm… Je crois qu'il y a de l'électricité dans l'air…
 Pokemon = EELEKTRIK,37
 #-------------------------------
 [ROCKER,Julien]
+LastStandText = 
 LoseText = Pas mal…
 Pokemon = EMOLGA,37
 Pokemon = CHINCHOU,38
 #-------------------------------
 [ROCKER,Florent]
+LastStandText = 
 LoseText = Je… n'ai pas les mots.
 Pokemon = DRACOZOLT,37
 #-------------------------------
 [GUITARIST,Amy]
+LastStandText = 
 LoseText = Tu as peut-être le niveau…
 Pokemon = VIKAVOLT,36
 Pokemon = TOXEL,34
 #-------------------------------
 [ROCKER,Charly]
+LastStandText = 
 LoseText = Mes accords sont en désaccords…
 Pokemon = TOXTRICITY,38
     Form = 0
 #-------------------------------
 [GUITARIST,Billie]
+LastStandText = 
 LoseText = J'ai donné tout ce que j'avais dans ma voix !
 Pokemon = TOXTRICITY,38
     Form = 1
 #-------------------------------
 [GUITARIST,Gladys]
+LastStandText = 
 LoseText = … Ou bien est-ce simplement mon ventre qui gargouille ?
 Pokemon = TYNAMO,36
 Pokemon = EELEKTRIK,37
 #-------------------------------
 [GYMLEADER6,Ohmère,1]
 Items = MAXPOTION,MAXPOTION,FULLHEAL
-LastStandText = C'est maintenant que le véritable combat commence !
-LoseText = Je comprends mieux, à présent…
+LastStandText = 
+LoseText = ...
 Pokemon = HELIOLISK,38
     Moves = SOLARBEAM,AGILITY,ELECTROBALL,SUNNYDAY
     AbilityIndex = 2
@@ -1649,13 +1904,16 @@ Pokemon = EELEKTROSS,42
     Item = SITRUSBERRY
     Gender = female
     IV = 31,31,31,31,31,31
+    Ball = PREMIERBALL
 #-------------------------------
 [GUITARIST,Roxanne,1]
+LastStandText = 
 LoseText = Ça ne rime à rien…
 Pokemon = TOXEL,27
 Pokemon = TOXEL,27
 #-------------------------------
 [GUITARIST,Roxanne,2]
+LastStandText = 
 LoseText = Ça ne rime à rien…
 Pokemon = EELEKTRIK,49
 Pokemon = TOXTRICITY,52
@@ -1663,45 +1921,54 @@ Pokemon = TOXTRICITY,52
     Form = 1
 #-------------------------------
 [PIRATEF,Soumaya]
+LastStandText = 
 LoseText = Mille sabords…
 Pokemon = MANKEY,26
 Pokemon = CHATOT,27
 #-------------------------------
 [CYCLISTM,Geoffrey]
+LastStandText = 
 LoseText = J'ai été complètement dépassé…
 Pokemon = TOXEL,31
 Pokemon = FLETCHINDER,31
 #-------------------------------
 [CYCLISTF,Cindy]
+LastStandText = 
 LoseText = C'est peut-être moi, qui suis en danger !
 Pokemon = EMOLGA,32
 Pokemon = EMOLGA,32
 #-------------------------------
 [CYCLISTM,Aurélien]
+LastStandText = 
 LoseText = C'est bien ! Continue comme ça !
 Pokemon = SKIDDO,28
 Pokemon = HELIOLISK,30
 Pokemon = GOGOAT,32
 #-------------------------------
 [BIKER,Hervé]
+LastStandText = 
 LoseText = Qu'est-ce qui se passe ? Ma moto ne démarre plus !
 Pokemon = SCRAGGY,29
 Pokemon = WHIRLIPEDE,33
 #-------------------------------
 [CYCLISTF,Margot]
+LastStandText = 
 LoseText = J'ai perdu, mais ça ne m'empêche pas de rêver…
 Pokemon = TYNAMO,31
 Pokemon = SANDSLASH,32
 #-------------------------------
 [CYCLISTM,Fabrice]
+LastStandText = 
 LoseText = C'est mon Pokémon qui est à court de batterie, maintenant.
 Pokemon = EELEKTRIK,33
 #-------------------------------
 [BIKER,Gad]
+LastStandText = 
 LoseText = Bon sang de bonsoir !
 Pokemon = SCOLIPEDE,33
 #-------------------------------
 [BIKER,Balthazar]
+LastStandText = 
 LoseText = Désolé, je vous ai confondu avec quelqu'un d'autre.
 Pokemon = LARVITAR,28
 Pokemon = BARRASKEWDA,29
@@ -1768,26 +2035,31 @@ Pokemon = SERPERIOR,36
     Gender = male
 #-------------------------------
 [AROMALADY,Alice]
+LastStandText = 
 LoseText = D'accord ! Je vais t'aiguiller…
 Pokemon = COTTONEE,33
 Pokemon = SHROOMISH,33
 #-------------------------------
 [AROMALADY,Narcissa]
+LastStandText = 
 LoseText = Tsss…
 Pokemon = FLOETTE,32
 Pokemon = CAPSAKID,33
 Pokemon = COTTONEE,33
 #-------------------------------
 [RANCHER,Aurélie]
+LastStandText = 
 LoseText = Les fleurs sont intactes, mais je ne peux pas en dire autant de mon équipe.
 Pokemon = EXEGGCUTE,32
 Pokemon = GOGOAT,34
 #-------------------------------
 [AROMALADY,Anémone]
+LastStandText = 
 LoseText = Le langage des fleurs n'est pas assez riche pour exprimer ma surprise.
 Pokemon = LILLIGANT,35
 #-------------------------------
 [LADY,Rose]
+LastStandText = 
 LoseText = Il me faudra un énorme bouquet, cette fois-ci…
 Pokemon = COTTONEE,30
 Pokemon = SERVINE,32
@@ -1795,6 +2067,7 @@ Pokemon = FLOETTE,34
     Form = 4
 #-------------------------------
 [RANCHER,Armance]
+LastStandText = 
 LoseText = Désolée, je suis un peu à fleur de peau…
 Pokemon = CAPSAKID,31
 Pokemon = EXEGGCUTE,33
@@ -1802,8 +2075,8 @@ Pokemon = EXEGGCUTE,33
 #-------------------------------
 [GYMLEADER5,Pacha,1]
 Items = HYPERPOTION,HYPERPOTION
-LastStandText = Je compte sur toi, mon ange… Donne à ce dresseur du fil à retordre.
-LoseText = Même les plus belles fleurs sont vouées à faner…
+LastStandText = 
+LoseText = ...
 Pokemon = COMFEY,36
     Moves = SOLARBEAM,DRAININGKISS,SYNTHESIS,SUNNYDAY
     AbilityIndex = 0
@@ -1828,43 +2101,52 @@ Pokemon = SCOVILLAIN,39
     Item = SITRUSBERRY
     Gender = female
     IV = 31,31,31,31,31,31
+    Ball = PREMIERBALL
 #-------------------------------
 [COLLECTOR,Léon]
+LastStandText = 
 LoseText = Pauvre de moi…
 Pokemon = ABSOL,33
 #-------------------------------
 [BACKPACKERF,Sabrina]
+LastStandText = 
 LoseText = De toute façon, je n'avais plus de place dans mon sac pour y ranger quoi que ce soit…
 Pokemon = BOLDORE,31
 Pokemon = GOGOAT,32
 #-------------------------------
 [CLOWN,Charlie]
+LastStandText = 
 LoseText = Quelle ironie !
 Pokemon = CUFANT,31
 Pokemon = DRIFLOON,31
 Pokemon = SEALEO,32
 #-------------------------------
 [LADY,Béatrice]
+LastStandText = 
 LoseText = On dirait bien que j'ai perdu…
 Pokemon = SNOM,30
 Pokemon = TINKATUFF,33
 #-------------------------------
 [MERCHANTM,Salim]
+LastStandText = 
 LoseText = Je vais devoir me résigner, cette fois-ci.
 Pokemon = STARYU,33
 Pokemon = HONEDGE,33
 Pokemon = COFAGRIGUS,34
 #-------------------------------
 [LUMBERJACK,Dave]
+LastStandText = 
 LoseText = Il y a des sommets que je n'atteindrai jamais…
 Pokemon = BRELOOM,34
 Pokemon = PHANTUMP,35
 #-------------------------------
 [SHUTTERBUG,Hubert]
+LastStandText = 
 LoseText = Si jamais tu le trouves, laisse-moi au moins le photographier !
 Pokemon = VIKAVOLT,36
 #-------------------------------
 [AROMALADY,Marjorie]
+LastStandText = 
 LoseText = Tout ceci a un parfum de défaite…
 Pokemon = FLOETTE,35
     Form = 2
@@ -1872,145 +2154,174 @@ Pokemon = FLOETTE,35
     Form = 4
 #-------------------------------
 [SKIIER,Lisandro]
+LastStandText = 
 LoseText = Mon équipe semble défectueuse…
 Pokemon = CETODDLE,37
 Pokemon = CETODDLE,37
 Pokemon = PILOSWINE,38
 #-------------------------------
 [HIKER,Grégory]
+LastStandText = 
 LoseText = J'ai fait mon temps, on dirait.
 Pokemon = COALOSSAL,40
 #-------------------------------
 [ACETRAINERCM,Nelson]
+LastStandText = 
 LoseText = Alors, je ne suis pas le meilleur…
 Pokemon = GOLDUCK,40
 Pokemon = HELIOLISK,40
 Pokemon = BLAZIKEN,40
 #-------------------------------
 [SCHOOLKIDF,Misty]
+LastStandText = 
 LoseText = J'ai faim !
 Pokemon = MARILL,36
 Pokemon = VANILLISH,39
 #-------------------------------
 [ACETRAINERWF,Bianca]
+LastStandText = 
 LoseText = Misère de misère.
 Pokemon = LARVESTA,48
 #-------------------------------
 [DRAGONTAMER,Séverine]
+LastStandText = 
 LoseText = Je devrais leur enseigner comment éviter les dresseurs dans ton genre.
 Pokemon = HAKAMOO,44
 Pokemon = DRACOVISH,44
 Pokemon = DEINO,43
 #-------------------------------
 [ESKIMO,Amaruk]
+LastStandText = 
 LoseText = Rien qu'à penser au retour, j'ai le mal de mer.
 Pokemon = STANTLER,43
 Pokemon = MAMOSWINE,46
 #-------------------------------
 [PIRATEM,Radoslav]
+LastStandText = 
 LoseText = Battu par un môme…
 Pokemon = EXEGGUTOR,45
 Pokemon = CHATOT,45
 #-------------------------------
 [SURFER,Lorenzo]
+LastStandText = 
 LoseText = C'est la dégringolade !
 Pokemon = FINIZEN,32
 Pokemon = GOLDUCK,33
 #-------------------------------
 [PIRATEM,Kelyan,1]
+LastStandText = 
 LoseText = Mes plus plates excuses.
 Pokemon = OCTILLERY,34
 #-------------------------------
 [PIRATEM,Kelyan,2]
+LastStandText = 
 LoseText = Mes plus plates excuses.
 Pokemon = OCTILLERY,50
 Pokemon = ANNIHILAPE,52
 Pokemon = DHELMISE,50
 #-------------------------------
 [SWIMMERM,Germain]
+LastStandText = 
 LoseText = Me voilà plongé en plein désespoir…
 Pokemon = STARYU,31
 Pokemon = CLAUNCHER,31
 Pokemon = PELIPPER,32
 #-------------------------------
 [SWIMMERF,Dorine]
+LastStandText = 
 LoseText = Hmmm… Les dresseurs sont un peu trop féroces, dans le coin…
 Pokemon = MAREANIE,32
 Pokemon = MAREANIE,32
 #-------------------------------
 [SURFER,César]
+LastStandText = 
 LoseText = Quoi ? Qu'est-ce qui s'est passé ?
 Pokemon = GYARADOS,35
 #-------------------------------
 [BEAUTY,Jolène]
+LastStandText = 
 LoseText = Satané garnement !
 Pokemon = ESPATHRA,35
 #-------------------------------
 [SWIMMERM,Brice]
+LastStandText = 
 LoseText = Pas la peine d'être aussi primitif...
 Pokemon = SHELLDER,31
 Pokemon = LANTURN,33
 #-------------------------------
 [SWIMMERF,Gisèle]
+LastStandText = 
 LoseText = Mes Pokémons !
 Pokemon = STARYU,34
 Pokemon = STARMIE,36
 #-------------------------------
 [MONKM,Vivien]
+LastStandText = 
 LoseText = Une partie de moi s'y attendait...
 Pokemon = MEDITITE,34
 Pokemon = EXEGGUTOR,35
 #-------------------------------
 [PIRATEF,Jenny]
+LastStandText = 
 LoseText = Cette défaite est un peu trop amère à mon goût...
 Pokemon = DHELMISE,36
 #-------------------------------
 [SURFER,Gomez]
+LastStandText = 
 LoseText = C'est bien ça ! Tu prends les problèmes à bras le corps !
 Pokemon = CLOBBOPUS,35
 Pokemon = CLOBBOPUS,35
 Pokemon = GRAPPLOCT,35
 #-------------------------------
 [MERCHANTM,Issam]
+LastStandText = 
 LoseText = Me voilà ruiné.
 Pokemon = YAMASK,31
 #-------------------------------
 [ACETRAINERWM,Matisse]
+LastStandText = 
 LoseText = Mais… Et mon diplôme…
 Pokemon = SOLROCK,31
 Pokemon = LAIRON,32
 #-------------------------------
 [TOREADOR,Eloi]
+LastStandText = 
 LoseText = Maintenant que mes Pokémons se sont dépensés, je peux faire une pause.
 Pokemon = RHYHORN,28
 Pokemon = RHYHORN,29
 #-------------------------------
 [MERCHANTM,Malik]
+LastStandText = 
 LoseText = J'ai perdu… A moins que tu ne sois un mirage, toi aussi ?
 Pokemon = HONEDGE,31
 #-------------------------------
 [TREASUREHUNTER,Riyad]
+LastStandText = 
 LoseText = Ça ne te dirait pas qu'on s'associe, toi et moi ?
 Pokemon = CARBINK,27
 Pokemon = MURKROW,30
 #-------------------------------
 [COLLECTOR,Modibo]
+LastStandText = 
 LoseText = Alors ? Un avis ?
 Pokemon = SNIVY,28
 Pokemon = TORCHIC,28
 Pokemon = PIPLUP,28
 #-------------------------------
 [TREASUREHUNTER,Blaise]
+LastStandText = 
 LoseText = Quoi ? Tu n'étais pas à ma poursuite, alors ?
 Pokemon = GOLETT,32
 #-------------------------------
 [ISAAC,Isaac,4]
+LastStandText = 
 LoseText = ...
 Pokemon = STOUTLAND,36
 Pokemon = LITWICK,36
 Pokemon = LARVESTA,37
 #-------------------------------
 [REGALIADUO,Régalia,48]
+LastStandText = 
 LoseText = Nous avons failli à notre devoir…
 Pokemon = COFAGRIGUS,35
 Pokemon = PRIMEAPE,34
@@ -2018,11 +2329,13 @@ Pokemon = KROKOROK,34
 Pokemon = DOUBLADE,35
 #-------------------------------
 [REGALIAM,Régalia,49]
+LastStandText = 
 LoseText = J'aurais mieux fait d'avoir peur.
 Pokemon = SCRAGGY,33
 Pokemon = PANGORO,36
 #-------------------------------
 [REGALIAF,Régalia,50]
+LastStandText = 
 LoseText = Des désastres comme celui-ci.
 Pokemon = LOKIX,34
 Pokemon = MURKROW,33
@@ -2062,128 +2375,153 @@ Pokemon = TINGLU,40
     IV = 31,31,31,31,31,31
 #-------------------------------
 [TUBERM,Stan]
+LastStandText = 
 LoseText = J'ai la tête qui tourne…
 Pokemon = INKAY,20
 #-------------------------------
 [PIRATEM,Marlon]
+LastStandText = 
 LoseText = Hum… Oublie ça.
 Pokemon = MANKEY,20
 Pokemon = REMORAID,21
 #-------------------------------
 [SWIMMERF,Orlane]
+LastStandText = 
 LoseText = Je vais devoir me contenter de mes bras, pour le moment.
 Pokemon = MAGIKARP,19
 Pokemon = PSYDUCK,21
 #-------------------------------
 [BIRDWATCHER,Scott]
+LastStandText = 
 LoseText = Merci. Ça me fera des vacances.
 Pokemon = CHATOT,22
 #-------------------------------
 [SWIMMERM,Jarod]
+LastStandText = 
 LoseText = Ces eaux sont un peu trop troubles.
 Pokemon = FINIZEN,33
 Pokemon = GYARADOS,36
 #-------------------------------
 [ACETRAINERWM,Curtis]
+LastStandText = 
 LoseText = Merci du coup de main !
 Pokemon = GLIGAR,36
 Pokemon = APPLETUN,37
 Pokemon = EELEKTRIK,37
 #-------------------------------
 [SWIMMERF,Barbara]
+LastStandText = 
 LoseText = Je ferais peut-être mieux d'écouter ma raison plutôt que mon cœur…
 Pokemon = GOLDUCK,36
 #-------------------------------
 [SWIMMERM,Lazare]
+LastStandText = 
 LoseText = Impressionnant, pas vrai ?
 Pokemon = CLAWITZER,37
 #-------------------------------
 [SURFER,Éliott]
+LastStandText = 
 LoseText = Je sais que vous avez fait de votre mieux.
 Pokemon = CRABRAWLER,32
 Pokemon = CRABRAWLER,34
 Pokemon = CRABRAWLER,36
 #-------------------------------
 [DRAGONTAMER,Maxine]
+LastStandText = 
 LoseText = Tu es digne de mon respect.
 Pokemon = DRACOVISH,37
 #-------------------------------
 [SWIMMERM,Baptiste]
+LastStandText = 
 LoseText = A l'échelle de l'univers, cette défaite n'est vraiment pas grand-chose.
 Pokemon = FRILLISH,35
     Gender = male
 Pokemon = CLAUNCHER,35
 #-------------------------------
 [SWIMMERF,Thalia]
+LastStandText = 
 LoseText = Quelle insolence !
 Pokemon = PELIPPER,34
 Pokemon = LANTURN,34
 #-------------------------------
 [SWIMMERM,Romain]
+LastStandText = 
 LoseText = La tempête est passée…
 Pokemon = PRINPLUP,32
 Pokemon = CHINCHOU,32
 Pokemon = CLOYSTER,36
 #-------------------------------
 [SWIMMERM,Stéphane]
+LastStandText = 
 LoseText = La défaite est plus belle au soleil !
 Pokemon = CLAUNCHER,34
 Pokemon = GOLDUCK,36
 #-------------------------------
 [SWIMMERF,Babeth]
+LastStandText = 
 LoseText = Chéri ! Va repêcher nos valises !
 Pokemon = SKRELP,34
 Pokemon = FRILLISH,36
     Gender = female
 #-------------------------------
 [SURFER,Sébastien,1]
+LastStandText = 
 LoseText = Je n'ai plus aucun doute.
 Pokemon = PELIPPER,33
 Pokemon = CRABRAWLER,37
 #-------------------------------
 [SURFER,Sébastien,2]
+LastStandText = 
 LoseText = Je n'ai plus aucun doute.
 Pokemon = PELIPPER,50
 Pokemon = CRABOMINABLE,53
 Pokemon = GRAPPLOCT,53
 #-------------------------------
 [PIRATEM,Marwane]
+LastStandText = 
 LoseText = Abandonnez le navire !
 Pokemon = OCTILLERY,33
 Pokemon = CHATOT,33
 Pokemon = PRIMEAPE,36
 #-------------------------------
 [SHUTTERBUG,Arthur]
+LastStandText = 
 LoseText = Incroyable !
 Pokemon = GRAFAIAI,36
 Pokemon = TOXTRICITY,36
     Form = 0
 #-------------------------------
 [BUGMANIACM,Jonas]
+LastStandText = 
 LoseText = Perdre ensemble, ça rapproche, pas vrai ?
 Pokemon = DURANT,38
 #-------------------------------
 [KINDLER,Vital]
+LastStandText = 
 LoseText = Seul, on va plus vite, mais ensemble, on va plus loin !
 Pokemon = HEATMOR,38
 #-------------------------------
 [HIKER,Anselme]
+LastStandText = 
 LoseText = Il n'y a peut-être pas besoin de s'échauffer pour explorer un volcan…
 Pokemon = BOLDORE,35
 Pokemon = RHYHORN,35
 Pokemon = URSARING,35
 #-------------------------------
 [SWIMMERM,Valentin]
+LastStandText = 
 LoseText = Quelle bévue…
 Pokemon = MAGIKARP,25
 Pokemon = MAGIKARP,30
 Pokemon = GYARADOS,35
 #-------------------------------
 [SWIMMERM,Rami]
+LastStandText = 
 LoseText = Visiblement, ton équipe n'était pas à son goût.
 Pokemon = DONDOZO,36
 #-------------------------------
 [SWIMMERF,Hélène]
+LastStandText = 
 LoseText = On ne peut pas performer dans tous les domaines !
 Pokemon = FRILLISH,34
     Gender = female
@@ -2191,6 +2529,7 @@ Pokemon = FRILLISH,34
     Gender = female
 #-------------------------------
 [DRAGONTAMER,Magdalena,1]
+LastStandText = 
 LoseText = J'espère que tu as apprécié leur combativité.
 Pokemon = NOIBAT,34
 Pokemon = TATSUGIRI,36
@@ -2198,6 +2537,7 @@ Pokemon = TATSUGIRI,36
 Pokemon = SILICOBRA,36
 #-------------------------------
 [DRAGONTAMER,Magdalena,2]
+LastStandText = 
 LoseText = J'espère que tu as apprécié leur combativité.
 Pokemon = NOIVERN,54
 Pokemon = TATSUGIRI,51
@@ -2205,10 +2545,12 @@ Pokemon = TATSUGIRI,51
 Pokemon = SANDACONDA,51
 #-------------------------------
 [PSYCHICM,Yuri]
+LastStandText = 
 LoseText = Quoi ? Ça a commencé ?
 Pokemon = MUSHARNA,37
 #-------------------------------
 [MEDIUM,Eurydice]
+LastStandText = 
 LoseText = Mais oui, bien sûr…
 Pokemon = LITWICK,33
 Pokemon = GOLETT,35
@@ -2217,16 +2559,19 @@ Pokemon = BASCULEGION,36
     Gender = female
 #-------------------------------
 [BUGMANIACF,Frida]
+LastStandText = 
 LoseText = Tu n'es pas sensible à leur charme, alors ?
 Pokemon = DURANT,36
 Pokemon = DURANT,36
 #-------------------------------
 [BLACKBELT,Kassim]
+LastStandText = 
 LoseText = Ma détermination a vacillé.
 Pokemon = COMBUSKEN,34
 Pokemon = MEDITITE,37
 #-------------------------------
 [SWIMMERM,Django]
+LastStandText = 
 LoseText = Les combats ne sont pas ma tasse de thé.
 Pokemon = GOLDUCK,34
 Pokemon = FRILLISH,35
@@ -2235,11 +2580,13 @@ Pokemon = FRILLISH,35
     Gender = female
 #-------------------------------
 [MEDIUM,Monica]
+LastStandText = 
 LoseText = Tout se passe comme prévu.
 Pokemon = PHANTUMP,35
 Pokemon = DRIFBLIM,36
 #-------------------------------
 [MILOY,Milo,16]
+LastStandText = 
 LoseText = ***
 Pokemon = SANDSLASH,38
     Moves = STOMPINGTANTRUM,SUPERFANG,STEALTHROCK,SWORDSDANCE
@@ -2255,6 +2602,7 @@ Pokemon = COMBUSKEN,40
     Gender = male
 #-------------------------------
 [MILOY,Milo,17]
+LastStandText = 
 LoseText = ***
 Pokemon = SANDSLASH,38
     Moves = STOMPINGTANTRUM,SUPERFANG,STEALTHROCK,SWORDSDANCE
@@ -2270,6 +2618,7 @@ Pokemon = EMPOLEON,40
     Gender = male
 #-------------------------------
 [MILOY,Milo,18]
+LastStandText = 
 LoseText = ***
 Pokemon = SANDSLASH,38
     Moves = STOMPINGTANTRUM,SUPERFANG,STEALTHROCK,SWORDSDANCE
@@ -2285,6 +2634,7 @@ Pokemon = SERPERIOR,40
     Gender = male
 #-------------------------------
 [REGALIADUO,Régalia,51]
+LastStandText = 
 LoseText = De la résistance ?
 Pokemon = SKRELP,37
 Pokemon = PAWNIARD,37
@@ -2292,22 +2642,26 @@ Pokemon = SCRAFTY,39
 Pokemon = GARBODOR,39
 #-------------------------------
 [REGALIAM,Régalia,52]
+LastStandText = 
 LoseText = Vous ne reculez vraiment devant rien…
 Pokemon = LOKIX,36
 Pokemon = PRIMEAPE,37
 Pokemon = SKRELP,37
 #-------------------------------
 [REGALIAF,Régalia,53]
+LastStandText = 
 LoseText = Vous le regretterez !
 Pokemon = GOLETT,36
 Pokemon = SALAZZLE,39
 #-------------------------------
 [REGALIAF,Régalia,54]
+LastStandText = 
 LoseText = C'est écœurant…
 Pokemon = KROKOROK,38
 Pokemon = MALAMAR,38
 #-------------------------------
 [REGALIAM,Régalia,55]
+LastStandText = 
 LoseText = Vous oubliez votre place !
 Pokemon = MURKROW,37
 Pokemon = DOUBLADE,39
@@ -2347,43 +2701,51 @@ Pokemon = WOCHIEN,45
     IV = 31,31,31,31,31,31
 #-------------------------------
 [MONKM,Roméo]
+LastStandText = 
 LoseText = Tu m'as déstabilisé !
 Pokemon = MUNNA,35
 Pokemon = MEDITITE,35
 Pokemon = WYRDEER,36
 #-------------------------------
 [SCIENTISTM,Vincent]
+LastStandText = 
 LoseText = Nous appartenons à cet écosystème, et devons vivre selon ses règles…
 Pokemon = SKRELP,34
 Pokemon = DRACOVISH,37
 #-------------------------------
 [ACETRAINERWF,Cléophée]
+LastStandText = 
 LoseText = Tu as un sacré potentiel.
 Pokemon = CHARCADET,35
 Pokemon = CRUSTLE,38
 Pokemon = TINKATON,38
 #-------------------------------
 [DRAGONTAMER,Rejane]
+LastStandText = 
 LoseText = Il y avait une bête plus féroce dans l'ombre, on dirait.
 Pokemon = HAKAMOO,36
 Pokemon = TURTONATOR,37
 #-------------------------------
 [ACETRAINERWM,Alec]
+LastStandText = 
 LoseText = Il n'est jamais trop tard pour devenir humble, hein ?
 Pokemon = BARRASKEWDA,38
 Pokemon = COPPERAJAH,38
 #-------------------------------
 [MINERO,Malone]
+LastStandText = 
 LoseText = J'avais raison de m'inquiéter.
 Pokemon = COALOSSAL,37
 #-------------------------------
 [COLLECTOR,Teddy]
+LastStandText = 
 LoseText = Comment oses-tu abîmer d'aussi beaux spécimens ?!
 Pokemon = CARBINK,35
 Pokemon = CRABRAWLER,36
 Pokemon = LARVESTA,36
 #-------------------------------
 [SOULEYMAN,Souleyman,2]
+LastStandText = 
 LoseText = … Mes félicitations.
 Pokemon = AGGRON,43
     Moves = IRONHEAD,DOUBLEEDGE,ROCKSLIDE,STEALTHROCK
@@ -2407,31 +2769,37 @@ Pokemon = PANGORO,44
     IV = 31,31,31,31,31,31
 #-------------------------------
 [REGALIAF,Régalia,56]
+LastStandText = 
 LoseText = Vous finirez par apprendre à renoncer.
 Pokemon = PUPITAR,40
 Pokemon = LOKIX,40
 #-------------------------------
 [REGALIAM,Régalia,57]
+LastStandText = 
 LoseText = Argh…
 Pokemon = SKRELP,39
 Pokemon = COFAGRIGUS,41
 #-------------------------------
 [REGALIAM,Régalia,58]
+LastStandText = 
 LoseText = C'est à en devenir fou…
 Pokemon = PRIMEAPE,39
 Pokemon = PAWNIARD,39
 Pokemon = PUPITAR,39
 #-------------------------------
 [REGALIAF,Régalia,59]
+LastStandText = 
 LoseText = Pardonnez-moi, majesté…
 Pokemon = KROKOROK,39
 Pokemon = SCRAFTY,42
 #-------------------------------
 [REGALIAF,Régalia,60]
+LastStandText = 
 LoseText = J'en viens à te jalouser, à présent…
 Pokemon = GOLURK,43
 #-------------------------------
 [REGALIAM,Régalia,61]
+LastStandText = 
 LoseText = Vous paierez cher le prix de votre ingratitude.
 Pokemon = PAWNIARD,40
 Pokemon = SANDACONDA,41
@@ -2471,115 +2839,135 @@ Pokemon = CHIYU,50
     IV = 31,31,31,31,31,31
 #-------------------------------
 [COLLECTOR,Ron]
+LastStandText = 
 LoseText = Gagner ou perdre… Quelle importance, quand on aime ses Pokémons pour ce qu'ils sont ?
 Pokemon = APPLIN,13
 #-------------------------------
 [ESKIMO,Nashoba]
+LastStandText = 
 LoseText = Aurais-je visé trop haut ?
 Pokemon = STANTLER,32
 Pokemon = SWINUB,32
 Pokemon = WYRDEER,33
 #-------------------------------
 [ACETRAINERCM,Serge]
+LastStandText = 
 LoseText = Au final, on peut peut-être se partager l'espace ?
 Pokemon = PUPITAR,34
 Pokemon = ABSOL,35
 #-------------------------------
 [SKIIER,Preston,1]
+LastStandText = 
 LoseText = A mon tour de broyer du noir.
 Pokemon = SEALEO,39
 Pokemon = EISCUE,39
 #-------------------------------
 [SKIIER,Preston,2]
+LastStandText = 
 LoseText = A mon tour de broyer du noir.
 Pokemon = WALREIN,53
 Pokemon = EISCUE,48
 Pokemon = ARCTOVISH,53
 #-------------------------------
 [SAILOR,Thiago]
+LastStandText = 
 LoseText = Quel naufrage…
 Pokemon = CLOBBOPUS,39
 Pokemon = CLAWITZER,41
 Pokemon = GRAPPLOCT,41
 #-------------------------------
 [ESKIMO,Lenno]
+LastStandText = 
 LoseText = Tu es pour sûr un dresseur de haut niveau…
 Pokemon = SNORUNT,40
 Pokemon = GLALIE,42
 #-------------------------------
 [CLOWN,Binky,1]
+LastStandText = 
 LoseText = …?!
 Pokemon = GRAFAIAI,40
 Pokemon = SEALEO,41
 #-------------------------------
 [CLOWN,Binky,2]
+LastStandText = 
 LoseText = …?!
 Pokemon = GRAFAIAI,50
 Pokemon = WALREIN,50
 Pokemon = DRIFBLIM,51
 #-------------------------------
 [SAILOR,Barnabé]
+LastStandText = 
 LoseText = La défaite n'a pas d'importance, quand on est libre !
 Pokemon = PALAFIN,43
 Pokemon = CRABRAWLER,39
 #-------------------------------
 [PSYCHICM,Eugène,1]
+LastStandText = 
 LoseText = Je suis sûr que mes Pokémons ont apprécié ce duel.
 Pokemon = SOLROCK,40
 Pokemon = LUNATONE,40
 #-------------------------------
 [PSYCHICM,Eugène,2]
+LastStandText = 
 LoseText = Je suis sûr que mes Pokémons ont apprécié ce duel.
 Pokemon = SOLROCK,53
 Pokemon = LUNATONE,53
 #-------------------------------
 [SWIMMERM,Calixte]
+LastStandText = 
 LoseText = Voilà qui a jeté un froid.
 Pokemon = PELIPPER,44
 #-------------------------------
 [PKMNRANGERM,Albert,1]
+LastStandText = 
 LoseText = Tu peux passer, mais ne t'avise pas de déranger l'écosystème !
 Pokemon = CETODDLE,40
 Pokemon = VANILLISH,40
 Pokemon = GOGOAT,41
 #-------------------------------
 [PKMNRANGERM,Albert,2]
+LastStandText = 
 LoseText = Tu peux passer, mais ne t'avise pas de déranger l'écosystème !
 Pokemon = CETITAN,55
 Pokemon = VANILLUXE,50
 Pokemon = GOGOAT,48
 #-------------------------------
 [SWIMMERM,Elior]
+LastStandText = 
 LoseText = Pas aussi intimidant que nager à tes côtés…
 Pokemon = GYARADOS,41
 Pokemon = JELLICENT,43
     Gender = male
 #-------------------------------
 [FISHERMANC,Arkadi]
+LastStandText = 
 LoseText = En même temps, je dois reconnaître que ça ne mord pas beaucoup, dans le coin.
 Pokemon = STARMIE,41
 Pokemon = SHELLDER,41
 Pokemon = CLOYSTER,41
 #-------------------------------
 [PKMNRANGERF,Morgane]
+LastStandText = 
 LoseText = Pour moi, la victoire est en voie de disparition…
 Pokemon = EISCUE,41
 Pokemon = EMPOLEON,42
 #-------------------------------
 [SWIMMERM,Honoré]
+LastStandText = 
 LoseText = Un bon combat, c'est vrai que ça réveille aussi !
 Pokemon = OCTILLERY,40
 Pokemon = ARCTOVISH,41
 #-------------------------------
 [SWIMMERF,Jessica]
+LastStandText = 
 LoseText = Tu saurais me dire si nous sommes loin de la rive ?
 Pokemon = JELLICENT,44
     Gender = female
 #-------------------------------
 [GYMLEADER7,Émilie,1]
 Items = FULLRESTORE,FULLRESTORE
-LastStandText = Je suis sûre que tu peux me vaincre… Mais ne compte pas sur moi pour retenir mes coups !
-LoseText = Tu es vraiment devenu un prodige…
+LastStandText = 
+LoseText = ...
 Pokemon = VANILLUXE,47
     Moves = BLIZZARD,FLASHCANNON,HYPERBEAM,AURORAVEIL
     AbilityIndex = 1
@@ -2609,69 +2997,83 @@ Pokemon = CETITAN,51
     Item = SITRUSBERRY
     Gender = female
     IV = 31,31,31,31,31,31
+    Ball = PREMIERBALL
 #-------------------------------
 [CAMPER,Arnaud]
+LastStandText = 
 LoseText = Et si je dormais à la belle étoile, plutôt ?
 Pokemon = COTTONEE,33
 Pokemon = URSARING,34
 #-------------------------------
 [LASSW,Isis]
+LastStandText = 
 LoseText = Non… Je ne peux rien dire, désolée !
 Pokemon = EMOLGA,36
 #-------------------------------
 [LUMBERJACK,Loup]
+LastStandText = 
 LoseText = Je déteste que tu t'en prennes à mes Pokémons !
 Pokemon = PHANTUMP,32
 Pokemon = PHANTUMP,32
 Pokemon = GOGOAT,33
 #-------------------------------
 [PARASOL,Félicie]
+LastStandText = 
 LoseText = Oh, alors, c'est à cause de mes Pokémons…
 Pokemon = PELIPPER,34
     AbilityIndex = 1
 Pokemon = ARAQUANID,34
 #-------------------------------
 [REGALIAM,Régalia,62]
+LastStandText = 
 LoseText = Non… Pitié !
 Pokemon = DOUBLADE,45
 Pokemon = BISHARP,45
 Pokemon = MURKROW,45
 #-------------------------------
 [REGALIAF,Régalia,63]
+LastStandText = 
 LoseText = Je ne suis pas sûre d'être faite pour le poste…
 Pokemon = SCRAFTY,46
 Pokemon = GLALIE,47
 #-------------------------------
 [REGALIAM,Régalia,64]
+LastStandText = 
 LoseText = Oh non…
 Pokemon = PAWNIARD,43
 Pokemon = PUPITAR,44
 Pokemon = MALAMAR,46
 #-------------------------------
 [REGALIAM,Régalia,65]
+LastStandText = 
 LoseText = C'est affligeant.
 Pokemon = DRAGALGE,48
 #-------------------------------
 [REGALIAF,Régalia,66]
+LastStandText = 
 LoseText = Si madame s'en aperçoit…
 Pokemon = SALAZZLE,45
 Pokemon = SANDACONDA,47
 #-------------------------------
 [REGALIAF,Régalia,67]
+LastStandText = 
 LoseText = Nous sommes si prêts du but…
 Pokemon = GOLURK,46
 Pokemon = KROKOROK,45
 #-------------------------------
 [REGALIAM,Régalia,68]
+LastStandText = 
 LoseText = Tu ne pourras rien empêcher.
 Pokemon = BISHARP,45
 Pokemon = LOKIX,46
 #-------------------------------
 [REGALIAF,Régalia,69]
+LastStandText = 
 LoseText = Ta réputation n'est pas usurpée.
 Pokemon = PRIMEAPE,48
 #-------------------------------
 [REGALIAM,Régalia,70]
+LastStandText = 
 LoseText = J'ai intérêt à être payé en heures supplémentaires.
 Pokemon = SKRELP,43
 Pokemon = PAWNIARD,43
@@ -2679,26 +3081,31 @@ Pokemon = KROKOROK,44
 Pokemon = MURKROW,44
 #-------------------------------
 [REGALIAM,Régalia,71]
+LastStandText = 
 LoseText = On dirait que ton équipe est mieux entraînée que la mienne…
 Pokemon = COFAGRIGUS,46
 Pokemon = SALAZZLE,47
 #-------------------------------
 [REGALIAF,Régalia,72]
+LastStandText = 
 LoseText = Il faut bien un début à tout…
 Pokemon = PANGORO,48
 #-------------------------------
 [REGALIAM,Régalia,73]
+LastStandText = 
 LoseText = Ne dit-on pas que l'union fait la force ?
 Pokemon = GLALIE,44
 Pokemon = GOLURK,48
 #-------------------------------
 [REGALIAF,Régalia,74]
+LastStandText = 
 LoseText = Perdre dans ces conditions, c'est déshonorant.
 Pokemon = SCRAFTY,46
 Pokemon = KROOKODILE,46
 #-------------------------------
 [KEITH,Keith,2]
 Items = MAXPOTION,MAXPOTION
+LastStandText = 
 LoseText = Fichu gamin !
 Pokemon = HONCHKROW,50
     Moves = THIEF,DARKPULSE,AIRSLASH,NASTYPLOT
@@ -2725,71 +3132,84 @@ Pokemon = LOKIX,52
     IV = 31,31,31,31,31,31
 #-------------------------------
 [REGALIAM,Régalia,75]
+LastStandText = 
 LoseText = On ne sera jamais débarrassés de vous, hein ?...
 Pokemon = MURKROW,43
 Pokemon = LOKIX,44
 Pokemon = COFAGRIGUS,45
 #-------------------------------
 [ESKIMO,Aleksei]
+LastStandText = 
 LoseText = Après tout, tu n'es pas une montagne.
 Pokemon = GOGOAT,46
 Pokemon = PILOSWINE,46
 #-------------------------------
 [MEDIUM,Diana]
+LastStandText = 
 LoseText = Moi qui étais sûre de l'emporter !
 Pokemon = LITWICK,44
 Pokemon = LAMPENT,45
 Pokemon = GOLURK,47
 #-------------------------------
 [BLACKBELT,Charly]
+LastStandText = 
 LoseText = Nos partenaires existent pour compenser nos faiblesses…
 Pokemon = CRABOMINABLE,46
 Pokemon = PRIMEAPE,47
 #-------------------------------
 [PSYCHICF,Livia]
+LastStandText = 
 LoseText = Nous existons pour combattre lorsque nos partenaires ne le peuvent plus…
 Pokemon = WYRDEER,45
 Pokemon = MUSHARNA,47
 #-------------------------------
 [IDOLC,Déborah]
+LastStandText = 
 LoseText = Enfer et damnation !
 Pokemon = FROSMOTH,48
 #-------------------------------
 [HIKER,Harisson]
+LastStandText = 
 LoseText = Telle est la cruauté de ces montagnes…
 Pokemon = RHYDON,46
 Pokemon = GIGALITH,47
 #-------------------------------
 [BACKPACKERM,Ursule]
+LastStandText = 
 LoseText = Je pense que je vais vider mon sac.
 Pokemon = LAIRON,45
 Pokemon = CRUSTLE,45
 Pokemon = COPPERAJAH,46
 #-------------------------------
 [ACETRAINERCF,Maude]
+LastStandText = 
 LoseText = J'ai abusé de ma confiance.
 Pokemon = ARCTOZOLT,48
 Pokemon = WHIMSICOTT,48
 #-------------------------------
 [ACETRAINERCF,Sakina]
+LastStandText = 
 LoseText = Seuls les plus confiants s'aventurent hors des sentiers battus.
 Pokemon = DEINO,47
 Pokemon = DRAMPA,48
 Pokemon = HAKAMOO,48
 #-------------------------------
 [ACETRAINERCM,Silas]
+LastStandText = 
 LoseText = Je n'ai pas été à la hauteur, mes Pokémons…
 Pokemon = TATSUGIRI,48
     Form = 0
 Pokemon = NOIVERN,49
 #-------------------------------
 [ACETRAINERCM,Cyriaque]
+LastStandText = 
 LoseText = Ces ténèbres ne suffisent pas à fragiliser ta détermination.
 Pokemon = HAKAMOO,47
 Pokemon = TURTONATOR,47
 Pokemon = GYARADOS,49
 #-------------------------------
 [ACETRAINERCF,Marwen]
+LastStandText = 
 LoseText = Tu es un vrai monstre, ma parole !
 Pokemon = TATSUGIRI,48
     Form = 0
@@ -2799,32 +3219,37 @@ Pokemon = TATSUGIRI,48
     Form = 2
 #-------------------------------
 [ACETRAINERCM,Kamel]
+LastStandText = 
 LoseText = Moi qui croyais avoir l'avantage…
 Pokemon = APPLETUN,50
 #-------------------------------
 [ACETRAINERCF,Izia]
+LastStandText = 
 LoseText = Ta vraie force réside dans ton lien avec ton équipe.
 Pokemon = ZWEILOUS,50
 #-------------------------------
 [ACETRAINERCM,Lio]
+LastStandText = 
 LoseText = Courage… Tu y es presque !
 Pokemon = DEINO,48
 Pokemon = FLAPPLE,48
 #-------------------------------
 [ACETRAINERCF,Freya]
+LastStandText = 
 LoseText = Ça ne fait aucun doute, le combat vaudra le coup d'œil.
 Pokemon = DRAMPA,49
 Pokemon = GYARADOS,49
 #-------------------------------
 [ACETRAINERCM,Dov]
+LastStandText = 
 LoseText = J'ai rarement vu un dresseur dans ton genre…
 Pokemon = TURTONATOR,49
 Pokemon = SANDACONDA,49
 #-------------------------------
 [GYMLEADER8,Haakon]
 Items = FULLRESTORE,FULLRESTORE
-LastStandText = Allez-y ! Sortez vos griffes et crachez vos flammes !
-LoseText = Oh non… C'est déjà fini ?
+LastStandText = 
+LoseText = ...
 Pokemon = TATSUGIRI,51
     Form = 0
     Moves = MIRRORCOAT,MEMENTO,DRAGONPULSE,DRAGONDANCE
@@ -2861,6 +3286,7 @@ Pokemon = KOMMOO,53
     Item = SITRUSBERRY
     Gender = female
     IV = 31,31,31,31,31,31
+    Ball = PREMIERBALL
 #-------------------------------
 [MILOO,Milo,1]
 Items = FULLRESTORE,FULLRESTORE
@@ -3024,86 +3450,103 @@ Pokemon = KINGAMBIT,56
     IV = 31,31,31,31,31,31
 #-------------------------------
 [SWIMMERFF,Kim]
+LastStandText = 
 LoseText = Aïe ! Je crois que j'ai pris un coup de soleil !
 Pokemon = LANTURN,30
 #-------------------------------
 [SWIMMERM,Paul]
+LastStandText = 
 LoseText = Le combat n'est pas leur point fort.
 Pokemon = MARILL,27
 Pokemon = SHELLDER,27
 Pokemon = FINIZEN,28
 #-------------------------------
 [ACETRAINERWM,Ismaël,1]
+LastStandText = 
 LoseText = Moi, je ne suis pas de taille.
 Pokemon = GOLISOPOD,38
 Pokemon = GRAFAIAI,38
 #-------------------------------
 [ACETRAINERWM,Ismaël,2]
+LastStandText = 
 LoseText = Moi, je ne suis pas de taille.
 Pokemon = GOLISOPOD,54
 Pokemon = BISHARP,54
 Pokemon = GRAFAIAI,53
 #-------------------------------
 [BACKPACKERF,Ludivine]
+LastStandText = 
 LoseText = Ça alors ! Ces Pokémons ne plaisantent vraiment pas !
 Pokemon = CUFANT,34
 Pokemon = CRUSTLE,35
 #-------------------------------
 [OFFICER,Norman]
+LastStandText = 
 LoseText = Mais… Tu n'es pas l'homme que je recherche !
 Pokemon = STOUTLAND,37
 #-------------------------------
 [PSYCHICM,Hiro]
+LastStandText = 
 LoseText = M'aurais-tu trompé ?
 Pokemon = SOLROCK,35
 Pokemon = ESPATHRA,36
 #-------------------------------
 [BIRDKEEPER,Hatem,1]
+LastStandText = 
 LoseText = As-tu l'intention d'affronter la ligue Pokémon ?
 Pokemon = SKARMORY,36
 #-------------------------------
 [BIRDKEEPER,Hatem,2]
+LastStandText = 
 LoseText = As-tu l'intention d'affronter la ligue Pokémon ?
 Pokemon = SKARMORY,55
 #-------------------------------
 [ACETRAINERWF,Judith]
+LastStandText = 
 LoseText = Chaque défaite me rend plus forte. C'est ainsi qu'il faut raisonner.
 Pokemon = GOLDUCK,36
 Pokemon = EXEGGUTOR,37
 Pokemon = EMOLGA,37
 #-------------------------------
 [SHUTTERBUG,Marceau]
+LastStandText = 
 LoseText = Superbe !
 Pokemon = HELIOLISK,37
 #-------------------------------
 [BLACKBELT,Benoît]
+LastStandText = 
 LoseText = Je vois que ce n'est pas le hasard qui t'a mené ici.
 Pokemon = CRABRAWLER,47
 Pokemon = MEDICHAM,49
 #-------------------------------
 [ACETRAINERWM,Arthus]
+LastStandText = 
 LoseText = En tout cas, tu as l'art de me mettre dans l'embarras…
 Pokemon = DRACOZOLT,48
 Pokemon = PILOSWINE,49
 Pokemon = CLAWITZER,49
 #-------------------------------
 [ACETRAINERWF,Paola]
+LastStandText = 
 LoseText = Et je crois bien l'avoir trouvé…
 Pokemon = BRELOOM,50
 Pokemon = AZUMARILL,50
 #-------------------------------
 [ACETRAINERWF,Alix]
+LastStandText = 
 LoseText = Je m'incline…
 Pokemon = PUPITAR,52
 Pokemon = SCRAFTY,53
 Pokemon = AGGRON,53
 #-------------------------------
 [KINDLER,Blaze]
+LastStandText = 
 LoseText = A trop s'approcher du soleil, on risque de se brûler les ailes.
 Pokemon = SALAZZLE,51
 Pokemon = SCOVILLAIN,51
 #-------------------------------
 [GUITARIST,Maylis]
+LastStandText = 
 LoseText = Je me suis perdue dans ma réverbération…
 Pokemon = NOIBAT,49
 Pokemon = TOXTRICITY,50
@@ -3111,16 +3554,19 @@ Pokemon = TOXTRICITY,50
 Pokemon = EELEKTROSS,52
 #-------------------------------
 [ACETRAINERWM,Auguste]
+LastStandText = 
 LoseText = Tu es pour sûr un dresseur unique en son genre.
 Pokemon = GRAPPLOCT,53
 Pokemon = RHYPERIOR,54
 #-------------------------------
 [MONKM,Selim]
+LastStandText = 
 LoseText = Dans le futur, de nouveaux dresseurs sentiront l'intensité du combat que nous avons livré.
 Pokemon = LUNATONE,50
 Pokemon = WYRDEER,53
 #-------------------------------
 [MEDIUM,Sibylle]
+LastStandText = 
 LoseText = C'était un autre temps…
 Pokemon = ANNIHILAPE,50
 Pokemon = LAMPENT,50
@@ -3128,64 +3574,76 @@ Pokemon = BASCULEGION,51
     Form = 0
 #-------------------------------
 [SCIENTISTM,Isidore]
+LastStandText = 
 LoseText = Cette force… C'est un cas d'école !
 Pokemon = COPPERAJAH,51
 Pokemon = GARBODOR,52
 #-------------------------------
 [ACETRAINERWM,Aurélius]
+LastStandText = 
 LoseText = D'accord, j'avoue. Je me suis égaré.
 Pokemon = COALOSSAL,52
 Pokemon = OCTILLERY,52
 Pokemon = GYARADOS,54
 #-------------------------------
 [ACETRAINERWF,Agnès]
+LastStandText = 
 LoseText = Je l'ai bien cherché.
 Pokemon = ARMAROUGE,55
     Moves = FLAMETHROWER,LAVAPLUME,ALLYSWITCH,PSYSHOCK
 #-------------------------------
 [ACETRAINERWM,Salomon]
+LastStandText = 
 LoseText = Puisse l'humilité m'apporter satisfaction…
 Pokemon = CERULEDGE,55
     Moves = BITTERBLADE,SOLARBLADE,NIGHTSLASH,QUICKGUARD
 #-------------------------------
 [DRAGONTAMER,Priscille]
+LastStandText = 
 LoseText = Tu as fait peur à mes petits trésors !
 Pokemon = DEINO,49
 Pokemon = DRAMPA,51
 Pokemon = ZWEILOUS,53
 #-------------------------------
 [CLOWN,Ronald]
+LastStandText = 
 LoseText = … Et voici la chute.
 Pokemon = DACHSBUN,51
 Pokemon = DRIFBLIM,51
 Pokemon = VANILLUXE,51
 #-------------------------------
 [COLLECTOR,Prosper]
+LastStandText = 
 LoseText = Non, c'est impossible !
 Pokemon = AEGISLASH,53
 #-------------------------------
 [ACETRAINERWM,Raynal]
+LastStandText = 
 LoseText = C'est sympa de rencontrer ses pairs.
 Pokemon = BISHARP,54
 Pokemon = SKARMORY,54
 #-------------------------------
 [HIKER,Gulliver]
+LastStandText = 
 LoseText = Voilà ! C'est ça que je veux voir.
 Pokemon = GIGALITH,51
 Pokemon = URSARING,52
 #-------------------------------
 [BUGMANIACF,Emma]
+LastStandText = 
 LoseText = Ton équipe a l'air plus forte encore.
 Pokemon = GOLISOPOD,53
 Pokemon = DURANT,50
 #-------------------------------
 [LADY,Suzan]
+LastStandText = 
 LoseText = C'est une victoire en tout bien tout honneur.
 Pokemon = AZUMARILL,50
 Pokemon = FROSMOTH,52
 Pokemon = TINKATON,52
 #-------------------------------
 [SOCIALITE,Aphrodite]
+LastStandText = 
 LoseText = Je reconnais bien là la fougue de la jeunesse.
 Pokemon = JELLICENT,51
     Gender = female
@@ -3193,11 +3651,13 @@ Pokemon = CARBINK,51
 Pokemon = SERPERIOR,52
 #-------------------------------
 [ACETRAINERWF,Debra]
+LastStandText = 
 LoseText = Tu sembles en état de poursuivre.
 Pokemon = MAMOSWINE,54
 Pokemon = GLISCOR,54
 #-------------------------------
 [SWIMMERM,Charles]
+LastStandText = 
 LoseText = Je ne suis pas près d'y parvenir, pour dire vrai.
 Pokemon = ARCTOVISH,51
 Pokemon = CLAWITZER,53
@@ -3424,44 +3884,52 @@ Pokemon = URSALUNA,65
     IV = 31,31,31,31,31,31
 #-------------------------------
 [REGALIAM,Régalia,76]
+LastStandText = 
 LoseText = Très bien, je vais parler…
 Pokemon = BISHARP,52
 Pokemon = LOKIX,53
 Pokemon = PANGORO,53
 #-------------------------------
 [BIRDWATCHER,Guy]
+LastStandText = 
 LoseText = Mes Pokémons y ont laissé des plumes…
 Pokemon = SKARMORY,52
 Pokemon = RUFFLET,52
 Pokemon = ESPATHRA,54
 #-------------------------------
 [PKMNRANGERF,Mélodie]
+LastStandText = 
 LoseText = Je ne pense pas que tu sois cette personne.
 Pokemon = ZANGOOSE,53
 Pokemon = HEATMOR,53
 #-------------------------------
 [BUGMANIACM,Cédric]
+LastStandText = 
 LoseText = Je sens une vraie alchimie entre ton équipe et toi.
 Pokemon = ARAQUANID,52
 Pokemon = SCYTHER,55
 #-------------------------------
 [PKMNRANGERM,Chad]
+LastStandText = 
 LoseText = Chaque rencontre pose un pavé façonnant le chemin de notre avenir !
 Pokemon = DURANT,53
 Pokemon = SEVIPER,53
 #-------------------------------
 [ACETRAINERWM,Émeric]
+LastStandText = 
 LoseText = Mais oui… Tout est clair !
 Pokemon = ANNIHILAPE,56
 Pokemon = TYRANITAR,56
 #-------------------------------
 [BATTLEGIRL,Natacha]
+LastStandText = 
 LoseText = Mon équipe n'était pas assez bien découverte…
 Pokemon = MIENFOO,52
 Pokemon = MEDICHAM,53
 Pokemon = BRELOOM,53
 #-------------------------------
 [BREEDERM,Lazarre]
+LastStandText = 
 LoseText = Autant de choix… Ça donne le vertige !
 Pokemon = EEVEE,48
 Pokemon = VAPOREON,50
@@ -3469,11 +3937,13 @@ Pokemon = JOLTEON,50
 Pokemon = FLAREON,50
 #-------------------------------
 [ACETRAINERWF,Wendy]
+LastStandText = 
 LoseText = Même la défaite me rend heureuse aux côtés de mes Pokémons !
 Pokemon = MAGMAR,55
 Pokemon = EXEGGUTOR,57
 #-------------------------------
 [PKMNRANGERM,Germain]
+LastStandText = 
 LoseText = C'est un outrage !
 Pokemon = SANDACONDA,52
     AbilityIndex = 1
@@ -3481,36 +3951,43 @@ Pokemon = CLOYSTER,53
 Pokemon = PANGORO,54
 #-------------------------------
 [PSYCHICF,Grace]
+LastStandText = 
 LoseText = C'est la faute de mes ancêtres !
 Pokemon = WOOBAT,51
 Pokemon = MEDICHAM,53
 Pokemon = BRELOOM,53
 #-------------------------------
 [OFFICER,Milan]
+LastStandText = 
 LoseText = Tout est en règle !
 Pokemon = BRAVIARY,55
 #-------------------------------
 [PKMNRANGERF,Olga]
+LastStandText = 
 LoseText = Tu sembles savoir ce que cela signifie.
 Pokemon = ELECTABUZZ,54
 Pokemon = MAGMAR,54
 #-------------------------------
 [BUGMANIACF,Gaëlle]
+LastStandText = 
 LoseText = Il est temps de filer.
 Pokemon = SCYTHER,53
 Pokemon = KLEAVOR,55
 #-------------------------------
 [BACKPACKERM,Wilson]
+LastStandText = 
 LoseText = Il suffit d'être ouvert d'esprit !
 Pokemon = COPPERAJAH,52
 Pokemon = ONIX,55
 #-------------------------------
 [BACKPACKERF,Christelle]
+LastStandText = 
 LoseText = J'aurais dû viser plus haut.
 Pokemon = TROPIUS,53
 Pokemon = GOLURK,54
 #-------------------------------
 [ACETRAINERWM,Marius]
+LastStandText = 
 LoseText = Aïe… Si près du but…
 Pokemon = HONCHKROW,54
 Pokemon = NINETALES,54
@@ -3518,159 +3995,190 @@ Pokemon = FLORGES,55
     Form = 0
 #-------------------------------
 [COLLECTOR,Raphaël]
+LastStandText = 
 LoseText = Je veux dire, mon Pokémon peut en fait ressembler à n'importe quoi…
 Pokemon = DITTO,56
 #-------------------------------
 [KINDLER,Adame]
+LastStandText = 
 LoseText = On dirait que nous nous sommes surestimés.
 Pokemon = MAGBY,52
 Pokemon = TURTONATOR,53
 Pokemon = FLAREON,54
 #-------------------------------
 [MONKM,Melvyn]
+LastStandText = 
 LoseText = Je donnerai beaucoup pour me jeter dans un lit bien douillet…
 Pokemon = MIENSHAO,57
 #-------------------------------
 [PKMNRANGERM,Soba]
+LastStandText = 
 LoseText = Heureusement que nous combattons de façon civilisée !
 Pokemon = GRAFAIAI,54
 Pokemon = ELECTABUZZ,55
 #-------------------------------
 [SKYTRAINERM,Corto]
+LastStandText = 
 LoseText = Un courant descendant !
 Pokemon = VULLABY,53
 Pokemon = GLISCOR,55
 #-------------------------------
 [MERCHANTM,Barthélémy]
+LastStandText = 
 LoseText = Certains secrets doivent peut-être restés à jamais scellés…
 Pokemon = RELICANTH,56
 #-------------------------------
 [BUGMANIACM,Aviel]
+LastStandText = 
 LoseText = Battez en retraite !
 Pokemon = DURANT,52
 Pokemon = DURANT,52
 Pokemon = SCIZOR,55
 #-------------------------------
 [DRAGONTAMER,Domitille]
+LastStandText = 
 LoseText = L'angoisse de la page blanche…
 Pokemon = DREEPY,53
 Pokemon = DRUDDIGON,56
 #-------------------------------
 [CYCLISTM,Bafode]
+LastStandText = 
 LoseText = On dirait que je dois rebrousser chemin…
 Pokemon = ELEKID,51
 Pokemon = JOLTEON,54
 Pokemon = VIKAVOLT,54
 #-------------------------------
 [PSYCHICM,Casper]
+LastStandText = 
 LoseText = Ah… Oh, pardon ! Je flânais !
 Pokemon = WOOBAT,54
 Pokemon = SWOOBAT,55
 #-------------------------------
 [HIKER,Thomas]
+LastStandText = 
 LoseText = Le secret de ta puissance n'est pas à ma portée.
 Pokemon = ONIX,53
 Pokemon = PUPITAR,53
 Pokemon = RHYPERIOR,54
 #-------------------------------
 [SCIENTISTM,Patrick]
+LastStandText = 
 LoseText = Faites attention ! Ce dresseur est exagérément dangereux !
 Pokemon = KLINK,49
 Pokemon = ELECTABUZZ,52
 Pokemon = KLANG,55
 #-------------------------------
 [BIKER,Maurice]
+LastStandText = 
 LoseText = Finalement, c'est peut-être plus cool d'avoir un vélo…
 Pokemon = SCOLIPEDE,54
 Pokemon = KLANG,54
 #-------------------------------
 [CYCLISTF,Debby]
+LastStandText = 
 LoseText = Les combats Pokémon ? Bof, pas vraiment mon truc.
 Pokemon = JOLTEON,56
 #-------------------------------
 [ACETRAINERWM,Victor]
+LastStandText = 
 LoseText = Je n'en suis pas convaincu.
 Pokemon = AZUMARILL,57
 Pokemon = DRUDDIGON,57
 #-------------------------------
 [SWIMMERM,Justin]
+LastStandText = 
 LoseText = Cette défaite n'est pas grand chose, au regard de l'histoire.
 Pokemon = CORPHISH,52
 Pokemon = JELLICENT,55
     Gender = male
 #-------------------------------
 [PIRATEM,Mavis]
+LastStandText = 
 LoseText = Me voilà acculé…
 Pokemon = GOLISOPOD,54
 Pokemon = GYARADOS,54
 #-------------------------------
 [TREASUREHUNTER,Amaury]
+LastStandText = 
 LoseText = Maudit sois-tu !
 Pokemon = FEEBAS,54
 Pokemon = ZANGOOSE,54
 #-------------------------------
 [DRAGONTAMER,Pénélope]
+LastStandText = 
 LoseText = Qu'un brave dresseur vienne à mon secours !...
 Pokemon = DRAKLOAK,57
 #-------------------------------
 [ACETRAINERWF,Edmée]
+LastStandText = 
 LoseText = En fin de compte, c'est l'arrogance qui aura causé ma perte.
 Pokemon = STEELIX,56
 Pokemon = KINGAMBIT,58
 #-------------------------------
 [PKMNRANGERM,Adem]
+LastStandText = 
 LoseText = Pour moi, ce fut un raccourci vers le centre Pokémon…
 Pokemon = MANDIBUZZ,54
 Pokemon = UMBREON,55
 #-------------------------------
 [PKMNRANGERF,Hanae]
+LastStandText = 
 LoseText = Ton équipe est fabuleuse.
 Pokemon = BRAVIARY,54
 Pokemon = ESPEON,55
 #-------------------------------
 [SWIMMERM,Parker]
+LastStandText = 
 LoseText = C'est la douche froide !
 Pokemon = LANTURN,53
 Pokemon = SANDYGAST,54
 #-------------------------------
 [SURFER,Bradley]
+LastStandText = 
 LoseText = Je sens que tu es capable de te frayer ton chemin, là où tu le souhaites.
 Pokemon = PRIMEAPE,53
 Pokemon = CRAWDAUNT,56
 #-------------------------------
 [SWIMMERF,Carlotta]
+LastStandText = 
 LoseText = Moi qui les croyais insubmersibles…
 Pokemon = TOXAPEX,53
 Pokemon = CLOYSTER,53
 #-------------------------------
 [PKMNRANGERF,Junon]
+LastStandText = 
 LoseText = J'aime aussi les dresseurs dans ton genre, qui se ne laissent pas dominer.
 Pokemon = SEALEO,52
 Pokemon = GOGOAT,52
 Pokemon = URSALUNA,54
 #-------------------------------
 [PARASOL,Abigail]
+LastStandText = 
 LoseText = Une équipe comme la tienne est bâtie pour lutter contre vents et marées.
 Pokemon = GOLDUCK,55
 #-------------------------------
 [SWIMMERFF,Bénédicte]
+LastStandText = 
 LoseText = Je suis trempée ! Rentrons, maintenant !
 Pokemon = BASCULEGION,53
     Gender = female
 Pokemon = RELICANTH,54
 #-------------------------------
 [SURFER,Tristan]
+LastStandText = 
 LoseText = Tu sembles prêt à braver vents et marées.
 Pokemon = PRIMEAPE,53
 Pokemon = CRAWDAUNT,56
 #-------------------------------
 [BEAUTY,Aurore]
+LastStandText = 
 LoseText = J'espère que tu en as pris plein la vue.
 Pokemon = SWOOBAT,53
 Pokemon = SEVIPER,53
 Pokemon = COMFEY,53
 #-------------------------------
 [BREEDERF,Shirley]
+LastStandText = 
 LoseText = Ton talent raconte bien des histoires te concernant…
 Pokemon = EEVEE,48
 Pokemon = LEAFEON,50
@@ -3678,15 +4186,18 @@ Pokemon = GLACEON,50
 Pokemon = SYLVEON,50
 #-------------------------------
 [ACETRAINERWF,Colombe]
+LastStandText = 
 LoseText = Merci, j'en avais besoin…
 Pokemon = VOLCARONA,59
 #-------------------------------
 [PKMNRANGERM,Clovis]
+LastStandText = 
 LoseText = Tu es un spécimen rare !
 Pokemon = TROPIUS,55
 Pokemon = KOMMOO,55
 #-------------------------------
 [GENTLEMAN,Paul-Henri]
+LastStandText = 
 LoseText = La victoire vous revient de droit.
 Pokemon = CHATOT,54
 Pokemon = AZUMARILL,55
@@ -3732,13 +4243,15 @@ Pokemon = MIENSHAO,64
     IV = 31,31,31,31,31,31
 #-------------------------------
 [GYMLEADER1,Connor,2]
-LoseText = ***
+LastStandText = 
+LoseText = ...
 Pokemon = WYRDEER,63
     Moves = PSYSHIELDBASH,TAKEDOWN,HYPNOSIS,BULLDOZE
     AbilityIndex = 0
     Gender = male
     IV = 31,31,31,31,31,31
     EV = 0,0,252,0,0,252
+    Ball = PREMIERBALL
 Pokemon = STOUTLAND,61
     Moves = RETALIATE,LASTRESORT,SUPERPOWER,FIREFANG
     AbilityIndex = 0
@@ -3747,12 +4260,13 @@ Pokemon = STOUTLAND,61
     EV = 0,0,252,0,0,252
 Pokemon = URSARING,59
     Moves = FACADE,PLAYROUGH,HAMMERARM,AVALANCHE
-    AbilityIndex = 1    
+    AbilityIndex = 1
     Gender = male
     IV = 31,31,31,31,31,31
     EV = 252,252,0,0,0,0
 #-------------------------------
 [ILLUSION,???,1]
+LastStandText = 
 LoseText = ...
 Pokemon = NINETALES,59
     Moves = SOLARBEAM,WEATHERBALL,NASTYPLOT,FLAREBLITZ
@@ -3780,6 +4294,7 @@ Pokemon = CHANDELURE,62
     IV = 31,31,31,31,31,31
 #-------------------------------
 [ILLUSION,???,2]
+LastStandText = 
 LoseText = ...
 Pokemon = TYRANITAR,59
     Moves = STONEEDGE,CRUNCH,EARTHQUAKE,OUTRAGE
@@ -3807,6 +4322,7 @@ Pokemon = MANDIBUZZ,62
     IV = 31,31,31,31,31,31
 #-------------------------------
 [ILLUSION,???,3]
+LastStandText = 
 LoseText = ...
 Pokemon = PELIPPER,59
     Moves = UTURN,HURRICANE,HYDROPUMP,WEATHERBALL
@@ -3834,6 +4350,7 @@ Pokemon = NOIVERN,62
     IV = 31,31,31,31,31,31
 #-------------------------------
 [ILLUSION,???,4]
+LastStandText = 
 LoseText = ...
 Pokemon = VANILLUXE,59
     Moves = AVALANCHE,BLIZZARD,FLASHCANNON,AURORAVEIL
@@ -3860,86 +4377,41 @@ Pokemon = MAMOSWINE,62
     Gender = female
     IV = 31,31,31,31,31,31
 #-------------------------------
-[LEGACY1,ancien]
-LoseText = ...
-Pokemon = COFAGRIGUS,76
-    Moves = SHADOWBALL,BODYPRESS,TOXICSPIKES,HEALBLOCK
-    AbilityIndex = 0
-    Gender = male
-    IV = 31,31,31,31,31,31
-    EV = 252,0,0,0,0,252
-    Shiny = true
-    Ball = MASTERBALL
-Pokemon = SANDACONDA,76
-    Moves = COIL,EARTHQUAKE,REST,STONEEDGE
-    AbilityIndex = 0
-    Gender = male
-    IV = 31,31,31,31,31,31
-    EV = 0,252,252,0,0,0
-    Shiny = true
-    Ball = MASTERBALL
-Pokemon = DOUBLADE,77
-    Moves = SWORDSDANCE,GYROBALL,SACREDSWORD,SHADOWSNEAK
-    AbilityIndex = 0
-    Gender = male
-    IV = 31,31,31,31,31,31
-    EV = 252,0,0,0,0,252
-    Shiny = true
-    Ball = MASTERBALL
-Pokemon = GLALIE,78
-    Moves = BLIZZARD,ICICLECRASH,LIGHTSCREEN,CHILLINGWATER
-    AbilityIndex = 0
-    Gender = male
-    IV = 31,31,31,31,31,31
-    EV = 252,0,0,252,0,0
-    Shiny = true
-    Ball = MASTERBALL
-Pokemon = DHELMISE,79
-    Moves = POWERWHIP,HEAVYSLAM,SHADOWCLAW,LIQUIDATION
-    AbilityIndex = 0
-    Gender = male
-    IV = 31,31,31,31,31,31
-    EV = 0,252,252,0,0,0
-    Shiny = true
-    Ball = MASTERBALL
-Pokemon = TINGLU,80
-    Moves = HEAVYSLAM,REST,SLEEPTALK,EARTHQUAKE
-    AbilityIndex = 0
-    Gender = male
-    IV = 31,31,31,31,31,31
-    EV = 252,0,252,0,0,0
-    Shiny = true
-    Ball = MASTERBALL
-#-------------------------------
 [COLLECTOR,Kjell]
+LastStandText = 
 LoseText = Peu importe. De toute façon, c'est devenu ringard, par ici…
 Pokemon = DRUDDIGON,58
 Pokemon = ABSOL,58
 Pokemon = DHELMISE,58
 #-------------------------------
 [GUITARIST,Amalthée]
+LastStandText = 
 LoseText = Do Ré Mi Fa Sol Fa Mi Ré Do… Oh ! Ne fais pas attention à moi.
 Pokemon = VIKAVOLT,57
 Pokemon = ELECTIVIRE,59
 #-------------------------------
 [ACETRAINERWM,Clifford]
+LastStandText = 
 LoseText = C'est tombé dans l'oreille d'un sourd, je me trompe ?
 Pokemon = MAGMORTAR,59
 Pokemon = DRAKLOAK,59
 Pokemon = RELICANTH,60
 #-------------------------------
 [PARASOL,Albane]
+LastStandText = 
 LoseText = Tu es un vrai rayon de soleil…
 Pokemon = PALOSSAND,58
 Pokemon = ARAQUANID,59
 #-------------------------------
 [BACKPACKERM,Geoffroy]
+LastStandText = 
 LoseText = Tu peux te servir, si tu veux. Il y en a sûrement assez pour tout le monde…
 Pokemon = STEELIX,57
 Pokemon = AGGRON,58
 Pokemon = COALOSSAL,59
 #-------------------------------
 [MERCHANTM,Helios]
+LastStandText = 
 LoseText = Hé ! On ne touche qu'avec les yeux !
 Pokemon = MILOTIC,60
 #-------------------------------
@@ -4024,230 +4496,269 @@ Pokemon = STEELIX,70
     IV = 31,31,31,31,31,31
 #-------------------------------
 [GYMLEADER1,Connor,3]
-LastStandText = ***
-LoseText = ***
+LastStandText = 
+LoseText = ...
 Pokemon = URSARING,59
     Moves = FACADE,PLAYROUGH,HAMMERARM,AVALANCHE
     AbilityIndex = 0
     Item = FLAMEORB
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,252,0,0,0,252
 Pokemon = STOUTLAND,61
     Moves = RETALIATE,LASTRESORT,SUPERPOWER,FIREFANG
     AbilityIndex = 0
     Item = WHITEHERB
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 252,0,252,0,0,0
 Pokemon = GRAFAIAI,61
     Moves = SUPERFANG,VENOSHOCK,SWITCHEROO,PROTECT
     AbilityIndex = 0
     Item = TOXICORB
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,0,0
 Pokemon = BRAVIARY,62
     Moves = RETALIATE,BRAVEBIRD,SHADOWCLAW,DOUBLETEAM
     AbilityIndex = 1
     Item = LIFEORB
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,0,0
 Pokemon = DRAMPA,62
     Moves = DRAGONPULSE,TRIATTACK,ICEBEAM,CALMMIND
     AbilityIndex = 1
     Item = SILKSCARF
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,0,0,0,252,252
 Pokemon = WYRDEER,63
     Moves = PSYSHIELDBASH,MEGAHORN,STOREDPOWER,CALMMIND
     AbilityIndex = 0
     Item = SITRUSBERRY
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,252,0,0,0,252
+    Ball = PREMIERBALL
 #-------------------------------
 [GYMLEADER2,Orion,2]
-LastStandText = ***
-LoseText = ***
+LastStandText = 
+LoseText = ...
 Pokemon = DRIFBLIM,59
     Moves = SHADOWBALL,AIRSLASH,SWAGGER,STRENGTHSAP
     AbilityIndex = 2
     Item = FLAMEORB
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 252,0,0,0,252,0
 Pokemon = EMOLGA,60
     Moves = NUZZLE,THUNDER,UTURN,ROOST
     AbilityIndex = 0
     Item = ROCKYHELMET
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
 Pokemon = HONCHKROW,62
     Moves = SKYATTACK,ACROBATICS,STEELWING,DARKPULSE
     AbilityIndex = 2
     Item = POWERHERB
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,0,0
 Pokemon = SKARMORY,62
     Moves = DRILLPECK,DRILLRUN,BODYPRESS,SWORDSDANCE
     AbilityIndex = 0
     Item = LIFEORB
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,0,252,252,0,0
 Pokemon = NOIVERN,63
     Moves = LEECHLIFE,HURRICANE,BOOMBURST,FLAMETHROWER
     AbilityIndex = 1
     Item = BIGROOT
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
 Pokemon = GLISCOR,64
     Moves = EARTHQUAKE,STONEEDGE,FACADE,ROOST
     AbilityIndex = 2
     Item = TOXICORB
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
+    Ball = PREMIERBALL
 #-------------------------------
 [GYMLEADER3,Lagertha,2]
-LastStandText = ***
-LoseText = ***
+LastStandText = 
+LoseText = ...
 Pokemon = CLAWITZER,60
     Moves = WATERPULSE,DARKPULSE,AURASPHERE,RAINDANCE
     AbilityIndex = 0
     Item = DAMPROCK
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,0,0,0,252,252
 Pokemon = PELIPPER,60
     Moves = HURRICANE,ICEBEAM,RAINDANCE,AQUARING
     AbilityIndex = 1
     Item = LEFTOVERS
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 252,0,252,0,0,0
 Pokemon = ARAQUANID,61
     Moves = LIQUIDATION,LEECHLIFE,STICKYWEB,WIDEGUARD
     AbilityIndex = 0
     Item = MYSTICWATER
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
 Pokemon = DRACOVISH,62
     Moves = FISHIOUSREND,ICEFANG,CRUNCH,ROCKSLIDE
     AbilityIndex = 1
     Item = SHELLBELL
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
 Pokemon = OCTILLERY,63
     Moves = HYDROPUMP,FIREBLAST,ENERGYBALL,CHARGEBEAM
     AbilityIndex = 1
     Item = LIFEORB
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
 Pokemon = GYARADOS,65
     Moves = WATERFALL,EARTHQUAKE,POWERWHIP,DRAGONDANCE
     AbilityIndex = 0
     Item = SITRUSBERRY
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,0,0
+    Ball = PREMIERBALL
 #-------------------------------
 [GYMLEADER4,Rhode,2]
-LastStandText = ***
-LoseText = ***
+LastStandText = 
+LoseText = ...
 Pokemon = CARBINK,62
     Moves = MOONBLAST,STEALTHROCK,SANDSTORM,TRICKROOM
     AbilityIndex = 0
     Item = SMOOTHROCK
     IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
 Pokemon = RHYPERIOR,63
     Moves = EARTHQUAKE,DOUBLEEDGE,THUNDERPUNCH,FIREPUNCH
     AbilityIndex = 2
     Item = ASSAULTVEST
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
 Pokemon = COALOSSAL,63
     Moves = STONEEDGE,HEATCRASH,BODYPRESS,CURSE
     AbilityIndex = 1
     Item = IRONBALL
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
 Pokemon = CRUSTLE,64
     Moves = XSCISSOR,STONEEDGE,CRUNCH,ROCKSLIDE
     AbilityIndex = 1
     Item = TOXICORB
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
 Pokemon = TYRANITAR,65
     Moves = ROCKSLIDE,OUTRAGE,AVALANCHE,DOUBLETEAM
     AbilityIndex = 0
     Item = LUMBERRY
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,0,0
 Pokemon = GIGALITH,66
     Moves = STONEEDGE,HEAVYSLAM,BODYPRESS,IRONDEFENSE
     AbilityIndex = 2
     Item = SITRUSBERRY
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
+    Ball = PREMIERBALL
 #-------------------------------
 [GYMLEADER5,Pacha,2]
-LastStandText = ***
-LoseText = ***
+LastStandText = 
+LoseText = ...
 Pokemon = COMFEY,63
     Moves = DRAININGKISS,GIGADRAIN,FLORALHEALING,GRASSYTERRAIN
     AbilityIndex = 1
     Item = BIGROOT
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
 Pokemon = EXEGGUTOR,64
     Moves = GIGADRAIN,PSYCHIC,SLEEPPOWDER,LIGHTSCREEN
     AbilityIndex = 0
     Item = LIGHTCLAY
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 252,0,0,0,252,0
 Pokemon = FLAPPLE,65
     Moves = GRAVAPPLE,DRAGONRUSH,ACROBATICS,UTURN
     AbilityIndex = 1
     Item = LIECHIBERRY
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,0,0
 Pokemon = LILLIGANT,66
     Moves = GIGADRAIN,POLLENPUFF,QUIVERDANCE,HEALINGWISH
     AbilityIndex = 0
     Item = LIFEORB
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
 Pokemon = TROPIUS,66
     Moves = AIRSLASH,LEECHSEED,SUBSTITUTE,DOUBLETEAM
     AbilityIndex = 2
     Item = STARFBERRY
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,252,0
 Pokemon = SCOVILLAIN,68
     Moves = TEMPERFLARE,STOMPINGTANTRUM,SOLARBEAM,WILLOWISP
     AbilityIndex = 2
     Item = POWERHERB
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,252,0,0,252,0
+    Ball = PREMIERBALL
 #-------------------------------
 [GYMLEADER6,Ohmère,2]
-LastStandText = ***
-LoseText = ***
+LastStandText = 
+LoseText = ...
 Pokemon = HELIOLISK,64
     Moves = PARABOLICCHARGE,ELECTROWEB,ELECTRICTERRAIN,DRAGONPULSE
     AbilityIndex = 2
     Item = ELECTRICSEED
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
 Pokemon = LANTURN,64
     Moves = HYDROPUMP,RISINGVOLTAGE,AQUARING,CONFUSERAY
     AbilityIndex = 0
     Item = LEFTOVERS
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 252,0,0,0,0,252
 Pokemon = VIKAVOLT,65
     Moves = BUGBUZZ,THUNDERBOLT,FLASHCANNON,STICKYWEB
     AbilityIndex = 0
     Item = WISEGLASSES
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,252,0
 Pokemon = DRACOZOLT,67
     Moves = BOLTBEAK,DRAGONRUSH,EARTHQUAKE,PLUCK
     AbilityIndex = 1
     Item = ASSAULTVEST
     IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
 Pokemon = TOXTRICITY,67
     Form = 1
     Moves = SHOCKWAVE,ACIDSPRAY,SNARL,SHIFTGEAR
@@ -4255,95 +4766,105 @@ Pokemon = TOXTRICITY,67
     Item = MAGNET
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
 Pokemon = EELEKTROSS,68
     Moves = SUPERCELLSLAM,LIQUIDATION,SUPERFANG,COIL
     AbilityIndex = 0
     Item = SITRUSBERRY
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
+    Ball = PREMIERBALL
 #-------------------------------
 [GYMLEADER7,Émilie,2]
-LastStandText = ***
-LoseText = ***
+LastStandText = 
+LoseText = ...
 Pokemon = VANILLUXE,65
     Moves = BLIZZARD,MIRRORSHOT,MIRRORCOAT,AURORAVEIL
     AbilityIndex = 1
     Item = ICYROCK
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,0,0,0,252,252
 Pokemon = ARCTOZOLT,66
     Moves = BOLTBEAK,LOWKICK,BLIZZARD,SUBSTITUTE
     AbilityIndex = 2
     Item = LEFTOVERS
     IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
 Pokemon = WALREIN,67
     Moves = BLIZZARD,SUPERFANG,ROAR,TOXIC
     AbilityIndex = 1
     Item = NEVERMELTICE
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
 Pokemon = FROSLASS,67
     Moves = ICYWIND,POLTERGEIST,DRAININGKISS,HAIL
     AbilityIndex = 1
     Item = FOCUSSASH
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
 Pokemon = MAMOSWINE,68
     Moves = EARTHQUAKE,HEAVYSLAM,SUPERPOWER,KNOCKOFF
     AbilityIndex = 0
     Item = WHITEHERB
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
 Pokemon = CETITAN,69
     Moves = AVALANCHE,PLAYROUGH,REST,SLEEPTALK
     AbilityIndex = 0
     Item = SITRUSBERRY
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 252,252,0,0,0,0
+    Ball = PREMIERBALL
 #-------------------------------
 [GYMLEADER8,Haakon,2]
-LastStandText = ***
-LoseText = ***
+LastStandText = 
+LoseText = ...
 Pokemon = TATSUGIRI,66
     Form = 1
     Moves = COUNTER,DRACOMETEOR,SCALD,ICEBEAM
     AbilityIndex = 0
-    Item = WHITEHERB
+    Item = DRAGONFANG
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
 Pokemon = DONDOZO,66
     Moves = WAVECRASH,ORDERUP,BODYPRESS,CURSE
     AbilityIndex = 2
     Item = LEFTOVERS
     IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
 Pokemon = TURTONATOR,67
     Moves = FIREBLAST,BLOCK,SHELLSMASH,WIDEGUARD
     AbilityIndex = 1
     Item = PROTECTIVEPADS
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
 Pokemon = DRAMPA,67
     Moves = HURRICANE,THUNDER,FOCUSBLAST,DRAGONDANCE
     AbilityIndex = 0
     Item = ZOOMLENS
     Gender = male
     IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
 Pokemon = HYDREIGON,68
     Moves = DRAGONPULSE,DARKPULSE,FLASHCANNON,BELCH
     AbilityIndex = 0
     Item = ROSELIBERRY
     Gender = female
     IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
 Pokemon = KOMMOO,70
     Moves = CLANGINGSCALES,BODYPRESS,IRONHEAD,CLANGOROUSSOUL
     AbilityIndex = 0
     Item = SITRUSBERRY
     Gender = female
     IV = 31,31,31,31,31,31
-
-
-
-
-
-
-
+    EV = 0,252,252,0,0,0
+    Ball = PREMIERBALL
