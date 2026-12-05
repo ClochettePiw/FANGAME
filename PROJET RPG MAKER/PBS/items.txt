@@ -2970,7 +2970,7 @@ Name = Pilule Talent
 NamePlural = Pilules Talent
 Pocket = 2
 Price = 5600
-BPPrice = 50
+BPPrice = 24
 FieldUse = OnPokemon
 Description = Une capsule permettant à un Pokémon pouvant avoir deux talents de passer de l'un à l'autre.
 #-------------------------------
@@ -2979,7 +2979,7 @@ Name = Patch Talent
 NamePlural = Patches Talent
 Pocket = 2
 Price = 9800
-BPPrice = 200
+BPPrice = 48
 FieldUse = OnPokemon
 Description = Un objet qui permet de remplacer le talent ordinaire d'un Pokémon par un talent rare.
 #-------------------------------
