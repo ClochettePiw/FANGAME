@@ -1532,7 +1532,7 @@ MapPosition = 0,18,17
 [194]   # Aire de combat - bâtiments
 Name = Aire de combat
 #-------------------------------
-[195]   # Aire de comat - arène
+[195]   # Aire de combat - arène (champions)
 Name = Aire de combat
 BattleBack = BattleResort
 WildBattleBGM = Battle wild
@@ -1543,3 +1543,12 @@ WildCaptureME = Pkmn get
 #-------------------------------
 [196]   # Aire de combat - club de combat
 Name = Aire de combat
+#-------------------------------
+[198]   # Aire de combat - arène (parangons)
+Name = Aire de combat
+BattleBack = BattleResort
+WildBattleBGM = Battle wild
+TrainerBattleBGM = Battle trainers
+WildVictoryBGM = VIC-Wild
+TrainerVictoryBGM = VIC-Trainer
+WildCaptureME = Pkmn get

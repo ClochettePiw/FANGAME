@@ -241,7 +241,7 @@ BattleBGM = BT-NewGymLeader
 VictoryBGM = VIC-Gym
 #-------------------------------
 [GYMLEADER7]
-Name = Champion
+Name = Championne
 Gender = Male
 BaseMoney = 120
 SkillLevel = 60

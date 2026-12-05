@@ -4868,3 +4868,51 @@ Pokemon = KOMMOO,68
     IV = 31,31,31,31,31,31
     EV = 0,252,252,0,0,0
     Ball = PREMIERBALL
+#-------------------------------
+[SOCIALITE,Jouvence]
+LoseText = ...
+Pokemon = AZUMARILL,63
+Pokemon = GOGOAT,63
+Pokemon = MUSHARNA,63
+Pokemon = VAPOREON,63
+Pokemon = WALREIN,63
+#-------------------------------
+[BLACKBELT,Attila]
+LoseText = ...
+Pokemon = KROOKODILE,63
+Pokemon = ELECTIVIRE,63
+Pokemon = BLAZIKEN,63
+Pokemon = FLAREON,63
+Pokemon = MAMOSWINE,63
+#-------------------------------
+[HIKER,Tyrone]
+LoseText = ...
+Pokemon = GIGALITH,63
+Pokemon = KLINKLANG,63
+Pokemon = KOMMOO,63
+Pokemon = LEAFEON,63
+Pokemon = AGGRON,63
+#-------------------------------
+[PSYCHICF,Spiri]
+LoseText = ...
+Pokemon = VIKAVOLT,63
+Pokemon = MAGMORTAR,63
+Pokemon = EMPOLEON,63
+Pokemon = GLACEON,63
+Pokemon = CHANDELURE,63
+#-------------------------------
+[CLOWN,Augustin]
+LoseText = ...
+Pokemon = TINKATON,63
+Pokemon = ARAQUANID,63
+Pokemon = FLORGES,63
+Pokemon = UMBREON,63
+Pokemon = MILOTIC,63
+#-------------------------------
+[CYCLISTM,Hayato]
+LoseText = ...
+Pokemon = TINKATON,63
+Pokemon = ARAQUANID,63
+Pokemon = FLORGES,63
+Pokemon = UMBREON,63
+Pokemon = MILOTIC,63
