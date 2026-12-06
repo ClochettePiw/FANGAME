@@ -80,7 +80,7 @@ BaseStats = 75,80,70,130,65,50
 Pokedex = C'est son apparence lorsque la glace sur sa tête a fondu. Nombreux sont les gens qui sont captivés par son air tourmenté.
 #-------------------------------
 [TORNADUS,1]
-FormName = Therian Forme
+FormName = Forme totémique
 BaseStats = 79,100,80,121,110,90
 EVs = SPEED,3
 Abilities = REGENERATOR
