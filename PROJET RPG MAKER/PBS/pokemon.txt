@@ -537,7 +537,7 @@ Generation = 6
 WildItemUncommon = MENTALHERB
 #-------------------------------
 [PETILIL]
-Name = Chlorobulle
+Name = Chlorobule
 Types = GRASS
 BaseStats = 45,35,50,30,70,50
 GenderRatio = AlwaysFemale

@@ -97,25 +97,32 @@ ItemHandlers::UseOnPokemon.add(:REVEALGLASS, proc { |item, qty, pkmn, scene|
 # Adds the ability to switch from a Hidden Ability.
 #-------------------------------------------------------------------------------
 ItemHandlers::UseOnPokemon.add(:ABILITYPATCH, proc { |item, qty, pkmn, scene|
-  if scene.pbConfirm(_INTL("Do you want to change {1}'s Ability?", pkmn.name))
-    current_abi = pkmn.ability_index
-    abils = pkmn.getAbilityList
-    new_ability_id = nil
-    abils.each { |a| new_ability_id = a[0] if (current_abi < 2 && a[1] == 2) || (current_abi == 2 && a[1] == 0) }
-    if !new_ability_id || pkmn.isSpecies?(:ZYGARDE)
-      scene.pbDisplay(_INTL("It won't have any effect."))
-      next false
-    end
-    new_ability_name = GameData::Ability.get(new_ability_id).name
+  current_abi = pkmn.ability_index
+  abils = pkmn.getAbilityList
+  new_ability_id = nil
+
+  abils.each do |a|
+    new_ability_id = a[0] if (current_abi < 2 && a[1] == 2) || (current_abi == 2 && a[1] == 0)
+  end
+
+  if !new_ability_id || pkmn.isSpecies?(:ZYGARDE)
+    scene.pbDisplay(_INTL("Ça n'aura aucun effet."))
+    next false
+  end
+
+  new_ability_name = GameData::Ability.get(new_ability_id).name
+
+  if scene.pbConfirm(_INTL("Changer le talent de {1} ? Il deviendra {2}.", pkmn.name, new_ability_name))
     pkmn.ability_index = current_abi < 2 ? 2 : 0
     pkmn.ability = nil
     scene.pbRefresh
-    scene.pbDisplay(_INTL("{1}'s Ability changed! Its Ability is now {2}!",
-       pkmn.name, new_ability_name))
+    scene.pbDisplay(_INTL("Le talent de {1} a changé ! C'est désormais {2} !", pkmn.name, new_ability_name))
     next true
   end
+
   next false
 })
+
 
 
 ################################################################################
