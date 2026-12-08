@@ -60,7 +60,7 @@ TotalPP = 15
 Target = NearOther
 FunctionCode = HealAllyOrDamageFoe
 Flags = CanProtect,CanMirrorMove,Bomb
-Description = Utilisé sur l'ennemi, envoie une boule explosive qui fait des dégâts ; sur un allié, donne du bon pollen nutritif qui fait récupérer des PV.
+Description = Utilisé sur l'ennemi, envoie une boule de pollen qui fait des dégâts ; sur un allié, restaure ses PV.
 #-------------------------------
 [LEECHLIFE]
 Name = Vampirisme

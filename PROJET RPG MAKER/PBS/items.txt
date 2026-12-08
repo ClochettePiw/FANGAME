@@ -4263,6 +4263,116 @@ Flags = Fling_10
 Move = ACIDSPRAY
 Description = Projette un liquide acide qui fait fondre l'ennemi. Sa Défense Spéciale diminue beaucoup.
 #-------------------------------
+[TM91]
+Name = CT91
+NamePlural = CT91s
+Pocket = 4
+Price = 1500
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_10
+Move = FALSESWIPE
+Description = Le lanceur retient ses coups pour que l'ennemi garde au moins 1 PV et ne tombe pas K.O.
+#-------------------------------
+[TM92]
+Name = CT92
+NamePlural = CT92s
+Pocket = 4
+Price = 1500
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_10
+Move = AURASPHERE
+Description = Le lanceur dégage une aura et projette de l'énergie. N'échoue jamais.
+#-------------------------------
+[TM93]
+Name = CT93
+NamePlural = CT93s
+Pocket = 4
+Price = 1500
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_10
+Move = AMNESIA
+Description = Le lanceur fait le vide dans son esprit pour oublier ses soucis. Augmente beaucoup sa Défense Spéciale.
+#-------------------------------
+[TM94]
+Name = CT94
+NamePlural = CT94s
+Pocket = 4
+Price = 1500
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_10
+Move = POLLENPUFF
+Description = Utilisé sur l'ennemi, envoie une boule de pollen qui fait des dégâts ; sur un allié, restaure ses PV.
+#-------------------------------
+[TM95]
+Name = CT95
+NamePlural = CT95s
+Pocket = 4
+Price = 1500
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_10
+Move = METEORBEAM
+Description = Le lanceur concentre l'énergie cosmique au premier tour, ce qui augmente son Attaque Spéciale, et frappe au second.
+#-------------------------------
+[TM96]
+Name = CT96
+NamePlural = CT96s
+Pocket = 4
+Price = 1500
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_10
+Move = SCORCHINGSANDS
+Description = Le lanceur projette du sable chauffé à blanc sur l'ennemi. Peut aussi brûler la cible.
+#-------------------------------
+[TM97]
+Name = CT97
+NamePlural = CT97s
+Pocket = 4
+Price = 1500
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_10
+Move = ICESPINNER
+Description = Le lanceur heurte la cible en tournant sur lui-même, ce qui détruit le champ actif sur le terrain.
+#-------------------------------
+[TM98]
+Name = CT98
+NamePlural = CT98s
+Pocket = 4
+Price = 1500
+BPPrice = 48
+FieldUse = TM
+Flags = Fling_10
+Move = SUPERCELLSLAM
+Description = Le lanceur se charge en électricité et fond sur la cible. S'il échoue, le lanceur se blesse.
+#-------------------------------
+[TM99]
+Name = CT99
+NamePlural = CT99s
+Pocket = 4
+Price = 1500
+BPPrice = 48
+FieldUse = TM
+Flags = Fling_10
+Move = OVERHEAT
+Description = Attaque l'ennemi à pleine puissance. Le contrecoup baisse beaucoup l'Attaque Spéciale du lanceur.
+#-------------------------------
+[TM100]
+Name = CT100
+NamePlural = CT100s
+Pocket = 4
+Price = 1500
+BPPrice = 48
+FieldUse = TM
+Flags = Fling_10
+Move = SUBSTITUTE
+Description = Le lanceur crée un clone en sacrifiant quelques PV. Ce clone sert de leurre.
+#-------------------------------
 [HM01]
 Name = CS01
 NamePlural = CS01s
