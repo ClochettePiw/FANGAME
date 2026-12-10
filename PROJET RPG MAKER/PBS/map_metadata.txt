@@ -1561,3 +1561,14 @@ TrainerBattleBGM = Battle trainers
 WildVictoryBGM = VIC-Wild
 TrainerVictoryBGM = VIC-Trainer
 WildCaptureME = Pkmn get
+#-------------------------------
+[200]   # Îles Mirages
+Name = Îles Mirages
+ShowArea = true
+Weather = Fog,100
+BattleBack = field
+WildBattleBGM = Battle wild
+TrainerBattleBGM = Battle trainers
+WildVictoryBGM = VIC-Wild
+TrainerVictoryBGM = VIC-Trainer
+WildCaptureME = Pkmn get

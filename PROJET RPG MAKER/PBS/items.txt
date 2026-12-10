@@ -3042,7 +3042,8 @@ Description = Un bonbon plein d'énergie. Il permet à un Pokémon de monter d'u
 Name = Master Ball
 NamePlural = Master Balls
 Pocket = 3
-Price = 0
+Price = 50000
+BPRICE = 48
 BattleUse = OnFoe
 Flags = PokeBall
 Description = Assurément la Poké Ball la plus performante. Elle permet de capturer à coup sûr un Pokémon sauvage.
@@ -5781,3 +5782,11 @@ Price = 0
 Flags = KeyItem
 FieldUse = Direct
 Description = Un appareil permettant de proposer une revanche contre certains dresseurs.
+#-------------------------------
+[SHINYTICKET]
+Name = Ticket brillant
+NamePlural = Tickets brillants
+Pocket = 1
+Price = 50000
+BPrice = 48
+Description = Un ticket brillant permettant d'embarquer en direction d'une île mirage.
