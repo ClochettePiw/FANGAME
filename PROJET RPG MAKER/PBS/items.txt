@@ -1293,6 +1293,8 @@ Description = Une griffe particulièrement tranchante et pointue qui semble capa
 [AUSPICIOUSARMOR]
 Name = Armure de la Fortune
 NamePlural = Armures de la Fortune
+PortionName = pièce d'Armure de la Fortune
+PortionNamePlural = pièces d'Armure de la Fortune
 Pocket = 1
 Price = 3000
 SellPrice = 2500
@@ -1303,6 +1305,8 @@ Description = Une armure mystérieuse pouvant faire évoluer un certain Pokémon
 [MALICIOUSARMOR]
 Name = Armure de la Rancune
 NamePlural = Armures de la Rancune
+PortionName = pièce d'Armure de la Rancune
+PortionNamePlural = pièces d'Armure de la Rancune
 Pocket = 1
 Price = 3000
 SellPrice = 2500
@@ -1753,6 +1757,15 @@ Price = 3000
 SellPrice = 500
 Flags = Fling_70
 Description = Objet à tenir. Un croc dur et pointu qui augmente la puissance des capacités de type Dragon.
+#-------------------------------
+[FAIRYFEATHER]
+Name = Plume Enchantée
+NamePlural = Plumes Enchantées
+Pocket = 1
+Price = 3000
+SellPrice = 500
+Flags = Fling_20
+Description = An item to be held by a Pokémon. It boosts the power of the holder's Fairy-type moves.
 #-------------------------------
 [BLACKGLASSES]
 Name = Lunettes Noires
@@ -5790,3 +5803,11 @@ Pocket = 1
 Price = 50000
 BPrice = 48
 Description = Un ticket brillant permettant d'embarquer en direction d'une île mirage.
+#-------------------------------
+[LOADEDDICE]
+Name = Dé Pipé
+NamePlural = Dés Pipés
+Pocket = 1
+Price = 20000
+Flags = Fling_30
+Description = Objet à tenir. Ce dé ne tire que des bons numéros maximise les capacités à plusieurs coups.
