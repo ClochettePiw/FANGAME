@@ -1058,7 +1058,7 @@ ShadowSize = 1
 #-------------------------------
 [GARBODOR]
 BackSprite = 0,16
-FrontSprite = -4,13
+FrontSprite = 0,15
 ShadowX = 0
 ShadowSize = 3
 #-------------------------------
