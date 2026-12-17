@@ -1,0 +1,1991 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[REGALIAM,Régalia,75]
+LastStandText = 
+LoseText = On ne sera jamais débarrassés de vous, hein ?...
+Pokemon = MURKROW,43
+Pokemon = LOKIX,44
+Pokemon = COFAGRIGUS,45
+#-------------------------------
+[ESKIMO,Aleksei]
+LastStandText = 
+LoseText = Après tout, tu n'es pas une montagne.
+Pokemon = GOGOAT,46
+Pokemon = PILOSWINE,46
+#-------------------------------
+[MEDIUM,Diana]
+LastStandText = 
+LoseText = Moi qui étais sûre de l'emporter !
+Pokemon = LITWICK,44
+Pokemon = LAMPENT,45
+Pokemon = GOLURK,47
+#-------------------------------
+[BLACKBELT,Charly]
+LastStandText = 
+LoseText = Nos partenaires existent pour compenser nos faiblesses…
+Pokemon = CRABOMINABLE,46
+Pokemon = PRIMEAPE,47
+#-------------------------------
+[PSYCHICF,Livia]
+LastStandText = 
+LoseText = Nous existons pour combattre lorsque nos partenaires ne le peuvent plus…
+Pokemon = WYRDEER,45
+Pokemon = MUSHARNA,47
+#-------------------------------
+[IDOLC,Déborah]
+LastStandText = 
+LoseText = Enfer et damnation !
+Pokemon = FROSMOTH,48
+#-------------------------------
+[HIKER,Harisson]
+LastStandText = 
+LoseText = Telle est la cruauté de ces montagnes…
+Pokemon = RHYDON,46
+Pokemon = GIGALITH,47
+#-------------------------------
+[BACKPACKERM,Ursule]
+LastStandText = 
+LoseText = Je pense que je vais vider mon sac.
+Pokemon = LAIRON,45
+Pokemon = CRUSTLE,45
+Pokemon = COPPERAJAH,46
+#-------------------------------
+[ACETRAINERCF,Maude]
+LastStandText = 
+LoseText = J'ai abusé de ma confiance.
+Pokemon = ARCTOZOLT,48
+Pokemon = WHIMSICOTT,48
+#-------------------------------
+[ACETRAINERCF,Sakina]
+LastStandText = 
+LoseText = Seuls les plus confiants s'aventurent hors des sentiers battus.
+Pokemon = DEINO,47
+Pokemon = DRAMPA,48
+Pokemon = HAKAMOO,48
+#-------------------------------
+[ACETRAINERCM,Silas]
+LastStandText = 
+LoseText = Je n'ai pas été à la hauteur, mes Pokémons…
+Pokemon = TATSUGIRI,48
+    Form = 0
+Pokemon = NOIVERN,49
+#-------------------------------
+[ACETRAINERCM,Cyriaque]
+LastStandText = 
+LoseText = Ces ténèbres ne suffisent pas à fragiliser ta détermination.
+Pokemon = HAKAMOO,47
+Pokemon = TURTONATOR,47
+Pokemon = GYARADOS,49
+#-------------------------------
+[ACETRAINERCF,Marwen]
+LastStandText = 
+LoseText = Tu es un vrai monstre, ma parole !
+Pokemon = TATSUGIRI,48
+    Form = 0
+Pokemon = TATSUGIRI,48
+    Form = 1
+Pokemon = TATSUGIRI,48
+    Form = 2
+#-------------------------------
+[ACETRAINERCM,Kamel]
+LastStandText = 
+LoseText = Moi qui croyais avoir l'avantage…
+Pokemon = APPLETUN,50
+#-------------------------------
+[ACETRAINERCF,Izia]
+LastStandText = 
+LoseText = Ta vraie force réside dans ton lien avec ton équipe.
+Pokemon = ZWEILOUS,50
+#-------------------------------
+[ACETRAINERCM,Lio]
+LastStandText = 
+LoseText = Courage… Tu y es presque !
+Pokemon = DEINO,48
+Pokemon = FLAPPLE,48
+#-------------------------------
+[ACETRAINERCF,Freya]
+LastStandText = 
+LoseText = Ça ne fait aucun doute, le combat vaudra le coup d'œil.
+Pokemon = DRAMPA,49
+Pokemon = GYARADOS,49
+#-------------------------------
+[ACETRAINERCM,Dov]
+LastStandText = 
+LoseText = J'ai rarement vu un dresseur dans ton genre…
+Pokemon = TURTONATOR,49
+Pokemon = SANDACONDA,49
+#-------------------------------
+[GYMLEADER8,Haakon]
+Items = FULLRESTORE,FULLRESTORE
+LastStandText = Allez-y ! Sortez vos griffes et crachez vos flammes !
+LoseText = Oh non… C'est déjà fini ?
+Pokemon = TATSUGIRI,51
+    Form = 0
+    Moves = MIRRORCOAT,MEMENTO,DRAGONPULSE,DRAGONDANCE
+    AbilityIndex = 0
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = DONDOZO,51
+    Moves = ORDERUP,AQUATAIL,REST,BODYPRESS
+    AbilityIndex = 1
+    Item = CHESTOBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = TURTONATOR,52
+    Moves = SHELLTRAP,SHELLSMASH,EARTHQUAKE,DRAGONCLAW
+    AbilityIndex = 0
+    Item = CHARCOAL
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = DRAMPA,52
+    Moves = HURRICANE,FOCUSBLAST,DRAGONDANCE,THUNDER
+    AbilityIndex = 0
+    Item = ZOOMLENS
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = ZWEILOUS,52
+    Moves = CRUNCH,DRAGONTAIL,ZENHEADBUTT,DRAGONBREATH
+    AbilityIndex = 0
+    Item = EVIOLITE
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = KOMMOO,53
+    Moves = CLANGINGSCALES,DRAGONDANCE,BREAKINGSWIPE,COACHING
+    AbilityIndex = 0
+    Item = SITRUSBERRY
+    Gender = female
+    IV = 31,31,31,31,31,31
+    Ball = PREMIERBALL
+#-------------------------------
+[MILOO,Milo,1]
+Items = FULLRESTORE,FULLRESTORE
+LastStandText = Je ne peux pas perdre maintenant… Je ne te laisserai pas l'emporter, cette fois !
+LoseText = Non ! Pas encore !...
+Pokemon = SANDSLASH,53
+    Moves = EARTHQUAKE,STEALTHROCK,FLING,SWORDSDANCE
+    AbilityIndex = 0
+    Item = IRONBALL
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = BRELOOM,53
+    Moves = DRAINPUNCH,STONEEDGE,BULKUP,SEEDBOMB
+    AbilityIndex = 1
+    Item = TOXICORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = ANNIHILAPE,53
+    Moves = DYNAMICPUNCH,RAGEFIST,SMACKDOWN,PHANTOMFORCE
+    AbilityIndex = 0
+    Item = WIDELENS
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = NOIVERN,53
+    Moves = OUTRAGE,HYPERVOICE,FLAMETHROWER,TAILWIND
+    AbilityIndex = 1
+    Item = LIFEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = BLAZIKEN,54
+    Moves = BLAZEKICK,CLOSECOMBAT,AURASPHERE,BRAVEBIRD
+    AbilityIndex = 1
+    Item = ASSAULTVEST
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = CHIENPAO,55
+    Moves = RUINATION,ICICLECRASH,NIGHTSLASH,SWORDSDANCE
+    AbilityIndex = 0
+    Item = LIECHIBERRY
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[MILOO,Milo,2]
+Items = FULLRESTORE,FULLRESTORE
+LastStandText = Je ne peux pas perdre maintenant… Je ne te laisserai pas l'emporter, cette fois !
+LoseText = Non ! Pas encore !...
+Pokemon = SANDSLASH,53
+    Moves = EARTHQUAKE,STEALTHROCK,FLING,SWORDSDANCE
+    AbilityIndex = 0
+    Item = IRONBALL
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = NINETALES,53
+    Moves = NASTYPLOT,SOLARBEAM,FIREBLAST,SHADOWBALL
+    AbilityIndex = 1
+    Item = POWERHERB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = ANNIHILAPE,53
+    Moves = DYNAMICPUNCH,RAGEFIST,SMACKDOWN,PHANTOMFORCE
+    AbilityIndex = 0
+    Item = WIDELENS
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = NOIVERN,53
+    Moves = OUTRAGE,HYPERVOICE,FLAMETHROWER,TAILWIND
+    AbilityIndex = 1
+    Item = LIFEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = EMPOLEON,54
+    Moves = FLASHCANNON,SCALD,ROOST,ICEBEAM
+    AbilityIndex = 1
+    Item = LEFTOVERS
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = CHIENPAO,55
+    Moves = RUINATION,ICICLECRASH,NIGHTSLASH,SWORDSDANCE
+    AbilityIndex = 0
+    Item = LIECHIBERRY
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[MILOO,Milo,3]
+Items = FULLRESTORE,FULLRESTORE
+LastStandText = Je ne peux pas perdre maintenant… Je ne te laisserai pas l'emporter, cette fois !
+LoseText = Non ! Pas encore !...
+Pokemon = SANDSLASH,53
+    Moves = EARTHQUAKE,STEALTHROCK,FLING,SWORDSDANCE
+    AbilityIndex = 0
+    Item = IRONBALL
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = OCTILLERY,53
+    Moves = HYDROPUMP,FIREBLAST,GUNKSHOT,PROTECT
+    AbilityIndex = 2
+    Item = ZOOMLENS
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = ANNIHILAPE,53
+    Moves = DYNAMICPUNCH,RAGEFIST,SMACKDOWN,PHANTOMFORCE
+    AbilityIndex = 0
+    Item = WIDELENS
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = NOIVERN,53
+    Moves = OUTRAGE,HYPERVOICE,FLAMETHROWER,TAILWIND
+    AbilityIndex = 1
+    Item = LIFEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = SERPERIOR,54
+    Moves = COIL,LEAFSTORM,OUTRAGE,LIGHTSCREEN
+    AbilityIndex = 1
+    Item = LIGHTCLAY
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = CHIENPAO,55
+    Moves = RUINATION,ICICLECRASH,NIGHTSLASH,SWORDSDANCE
+    AbilityIndex = 0
+    Item = LIECHIBERRY
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[REGALIAKING,Faust]
+Items = FULLRESTORE,FULLRESTORE
+LastStandText = Je ne laisserai pas un gamin ruiner mes plans !
+LoseText = Mes projets… Mon nouveau monde… Non !
+Pokemon = SKARMORY,54
+    Moves = BRAVEBIRD,STEALTHROCK,BODYPRESS,ROOST
+    AbilityIndex = 1
+    Item = ROCKYHELMET
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = ARMAROUGE,54
+    Moves = FLAMETHROWER,PSYSHOCK,SOLARBEAM,CALMMIND
+    AbilityIndex = 1
+    Item = POWERHERB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = WALREIN,55
+    Moves = LIQUIDATION,HYPERBEAM,REST,TOXIC
+    AbilityIndex = 2
+    Item = CHESTOBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = COPPERAJAH,55
+    Moves = HEAVYSLAM,HEATCRASH,POWERWHIP,STONEEDGE
+    AbilityIndex = 0
+    Item = LIFEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = TYRANITAR,56
+    Moves = CRUNCH,EARTHQUAKE,FIREPUNCH,ICEPUNCH
+    AbilityIndex = 2
+    Item = ASSAULTVEST
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = KINGAMBIT,56
+    Moves = KOWTOWCLEAVE,IRONHEAD,MEANLOOK,SWORDSDANCE
+    AbilityIndex = 0
+    Item = LEFTOVERS
+    Gender = male
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[SWIMMERFF,Kim]
+LastStandText = 
+LoseText = Aïe ! Je crois que j'ai pris un coup de soleil !
+Pokemon = LANTURN,30
+#-------------------------------
+[SWIMMERM,Paul]
+LastStandText = 
+LoseText = Le combat n'est pas leur point fort.
+Pokemon = MARILL,27
+Pokemon = SHELLDER,27
+Pokemon = FINIZEN,28
+#-------------------------------
+[ACETRAINERWM,Ismaël,1]
+LastStandText = 
+LoseText = Moi, je ne suis pas de taille.
+Pokemon = GOLISOPOD,38
+Pokemon = GRAFAIAI,38
+#-------------------------------
+[ACETRAINERWM,Ismaël,2]
+LastStandText = 
+LoseText = Moi, je ne suis pas de taille.
+Pokemon = GOLISOPOD,54
+Pokemon = BISHARP,54
+Pokemon = GRAFAIAI,53
+#-------------------------------
+[BACKPACKERF,Ludivine]
+LastStandText = 
+LoseText = Ça alors ! Ces Pokémons ne plaisantent vraiment pas !
+Pokemon = CUFANT,34
+Pokemon = CRUSTLE,35
+#-------------------------------
+[OFFICER,Norman]
+LastStandText = 
+LoseText = Mais… Tu n'es pas l'homme que je recherche !
+Pokemon = STOUTLAND,37
+#-------------------------------
+[PSYCHICM,Hiro]
+LastStandText = 
+LoseText = M'aurais-tu trompé ?
+Pokemon = SOLROCK,35
+Pokemon = ESPATHRA,36
+#-------------------------------
+[BIRDKEEPER,Hatem,1]
+LastStandText = 
+LoseText = As-tu l'intention d'affronter la ligue Pokémon ?
+Pokemon = SKARMORY,36
+#-------------------------------
+[BIRDKEEPER,Hatem,2]
+LastStandText = 
+LoseText = As-tu l'intention d'affronter la ligue Pokémon ?
+Pokemon = SKARMORY,55
+#-------------------------------
+[ACETRAINERWF,Judith]
+LastStandText = 
+LoseText = Chaque défaite me rend plus forte. C'est ainsi qu'il faut raisonner.
+Pokemon = GOLDUCK,36
+Pokemon = EXEGGUTOR,37
+Pokemon = EMOLGA,37
+#-------------------------------
+[SHUTTERBUG,Marceau]
+LastStandText = 
+LoseText = Superbe !
+Pokemon = HELIOLISK,37
+#-------------------------------
+[BLACKBELT,Benoît]
+LastStandText = 
+LoseText = Je vois que ce n'est pas le hasard qui t'a mené ici.
+Pokemon = CRABRAWLER,47
+Pokemon = MEDICHAM,49
+#-------------------------------
+[ACETRAINERWM,Arthus]
+LastStandText = 
+LoseText = En tout cas, tu as l'art de me mettre dans l'embarras…
+Pokemon = DRACOZOLT,48
+Pokemon = PILOSWINE,49
+Pokemon = CLAWITZER,49
+#-------------------------------
+[ACETRAINERWF,Paola]
+LastStandText = 
+LoseText = Et je crois bien l'avoir trouvé…
+Pokemon = BRELOOM,50
+Pokemon = AZUMARILL,50
+#-------------------------------
+[ACETRAINERWF,Alix]
+LastStandText = 
+LoseText = Je m'incline…
+Pokemon = PUPITAR,52
+Pokemon = SCRAFTY,53
+Pokemon = AGGRON,53
+#-------------------------------
+[KINDLER,Blaze]
+LastStandText = 
+LoseText = A trop s'approcher du soleil, on risque de se brûler les ailes.
+Pokemon = SALAZZLE,51
+Pokemon = SCOVILLAIN,51
+#-------------------------------
+[GUITARIST,Maylis]
+LastStandText = 
+LoseText = Je me suis perdue dans ma réverbération…
+Pokemon = NOIBAT,49
+Pokemon = TOXTRICITY,50
+    Form = 1
+Pokemon = EELEKTROSS,52
+#-------------------------------
+[ACETRAINERWM,Auguste]
+LastStandText = 
+LoseText = Tu es pour sûr un dresseur unique en son genre.
+Pokemon = GRAPPLOCT,53
+Pokemon = RHYPERIOR,54
+#-------------------------------
+[MONKM,Selim]
+LastStandText = 
+LoseText = Dans le futur, de nouveaux dresseurs sentiront l'intensité du combat que nous avons livré.
+Pokemon = LUNATONE,50
+Pokemon = WYRDEER,53
+#-------------------------------
+[MEDIUM,Sibylle]
+LastStandText = 
+LoseText = C'était un autre temps…
+Pokemon = ANNIHILAPE,50
+Pokemon = LAMPENT,50
+Pokemon = BASCULEGION,51
+    Form = 0
+#-------------------------------
+[SCIENTISTM,Isidore]
+LastStandText = 
+LoseText = Cette force… C'est un cas d'école !
+Pokemon = COPPERAJAH,51
+Pokemon = GARBODOR,52
+#-------------------------------
+[ACETRAINERWM,Aurélius]
+LastStandText = 
+LoseText = D'accord, j'avoue. Je me suis égaré.
+Pokemon = COALOSSAL,52
+Pokemon = OCTILLERY,52
+Pokemon = GYARADOS,54
+#-------------------------------
+[ACETRAINERWF,Agnès]
+LastStandText = 
+LoseText = Je l'ai bien cherché.
+Pokemon = ARMAROUGE,55
+    Moves = FLAMETHROWER,LAVAPLUME,ALLYSWITCH,PSYSHOCK
+#-------------------------------
+[ACETRAINERWM,Salomon]
+LastStandText = 
+LoseText = Puisse l'humilité m'apporter satisfaction…
+Pokemon = CERULEDGE,55
+    Moves = BITTERBLADE,SOLARBLADE,NIGHTSLASH,QUICKGUARD
+#-------------------------------
+[DRAGONTAMER,Priscille]
+LastStandText = 
+LoseText = Tu as fait peur à mes petits trésors !
+Pokemon = DEINO,49
+Pokemon = DRAMPA,51
+Pokemon = ZWEILOUS,53
+#-------------------------------
+[CLOWN,Ronald]
+LastStandText = 
+LoseText = … Et voici la chute.
+Pokemon = DACHSBUN,51
+Pokemon = DRIFBLIM,51
+Pokemon = VANILLUXE,51
+#-------------------------------
+[COLLECTOR,Prosper]
+LastStandText = 
+LoseText = Non, c'est impossible !
+Pokemon = AEGISLASH,53
+#-------------------------------
+[ACETRAINERWM,Raynal]
+LastStandText = 
+LoseText = C'est sympa de rencontrer ses pairs.
+Pokemon = BISHARP,54
+Pokemon = SKARMORY,54
+#-------------------------------
+[HIKER,Gulliver]
+LastStandText = 
+LoseText = Voilà ! C'est ça que je veux voir.
+Pokemon = GIGALITH,51
+Pokemon = URSARING,52
+#-------------------------------
+[BUGMANIACF,Emma]
+LastStandText = 
+LoseText = Ton équipe a l'air plus forte encore.
+Pokemon = GOLISOPOD,53
+Pokemon = DURANT,50
+#-------------------------------
+[LADY,Suzan]
+LastStandText = 
+LoseText = C'est une victoire en tout bien tout honneur.
+Pokemon = AZUMARILL,50
+Pokemon = FROSMOTH,52
+Pokemon = TINKATON,52
+#-------------------------------
+[SOCIALITE,Aphrodite]
+LastStandText = 
+LoseText = Je reconnais bien là la fougue de la jeunesse.
+Pokemon = JELLICENT,51
+    Gender = female
+Pokemon = CARBINK,51
+Pokemon = SERPERIOR,52
+#-------------------------------
+[ACETRAINERWF,Debra]
+LastStandText = 
+LoseText = Tu sembles en état de poursuivre.
+Pokemon = MAMOSWINE,54
+Pokemon = GLISCOR,54
+#-------------------------------
+[SWIMMERM,Charles]
+LastStandText = 
+LoseText = Je ne suis pas près d'y parvenir, pour dire vrai.
+Pokemon = ARCTOVISH,51
+Pokemon = CLAWITZER,53
+#-------------------------------
+[ISAAC2,Isaac,1]
+Items = FULLRESTORE,FULLRESTORE
+LastStandText = Ce n'est pas encore fini !
+LoseText = Wouah, tu es vraiment devenu super fort…
+Pokemon = CHANDELURE,55
+    Moves = OVERHEAT,CONFUSERAY,SHADOWBALL,SAFEGUARD
+    AbilityIndex = 1
+    Item = WHITEHERB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = KOMMOO,55
+    Moves = SHADOWCLAW,IRONDEFENSE,CLANGINGSCALES,DRAINPUNCH
+    AbilityIndex = 0
+    Item = MUSCLEBAND
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = GOGOAT,55
+    Moves = BULKUP,HORNLEECH,MEGAHORN,EARTHQUAKE
+    AbilityIndex = 1
+    Item = BIGROOT
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = GOLISOPOD,56
+    Moves = LIQUIDATION,SUCKERPUNCH,SWORDSDANCE,CLOSECOMBAT
+    AbilityIndex = 1
+    Item = LIFEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = STOUTLAND,57
+    Moves = RETALIATE,PLAYROUGH,DIG,REVERSAL
+    AbilityIndex = 0
+    Item = ASSAULTVEST
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = VOLCARONA,59
+    Moves = QUIVERDANCE,BUGBUZZ,HEATWAVE,SOLARBEAM
+    AbilityIndex = 0
+    Item = SITRUSBERRY
+    Gender = female
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[ELITE4POISON,Arsène,1]
+Items = FULLRESTORE,FULLRESTORE
+LastStandText = Finissons avec une note épicée, veux-tu ?
+LoseText = C'était un véritable chef-d'œuvre !
+Pokemon = GRAFAIAI,58
+    Moves = POISONFANG,TOXIC,NASTYPLOT,BATONPASS
+    AbilityIndex = 2
+    Item = AIRBALLOON
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = SCOLIPEDE,58
+    Moves = MEGAHORN,POISONJAB,SMARTSTRIKE,DIG
+    AbilityIndex = 2
+    Item = ASSAULTVEST
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = TOXAPEX,59
+    Moves = ACIDSPRAY,VENOSHOCK,BANEFULBUNKER,LIGHTSCREEN
+    AbilityIndex = 0
+    Item = BLACKSLUDGE
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = SALAZZLE,59
+    Moves = VENOSHOCK,FLAMETHROWER,DRAGONPULSE,NASTYPLOT
+    AbilityIndex = 0
+    Item = SHUCABERRY
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = DRAGALGE,60
+    Moves = SLUDGEBOMB,DRACOMETEOR,FOCUSBLAST,HAZE
+    AbilityIndex = 2
+    Item = WHITEHERB
+    Gender = female
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[ELITE4FIGHTING,Floyd,1]
+Items = FULLRESTORE,FULLRESTORE
+LastStandText = C'est le dernier atout dans ma manche…
+LoseText = C'est une issue à laquelle je ne m'attendais pas.
+Pokemon = PALAFIN,61
+    Moves = FLIPTURN,WAVECRASH,DRAINPUNCH,HYPERVOICE
+    AbilityIndex = 0
+    Item = BIGROOT
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = MEDICHAM,59
+    Moves = DRAINPUNCH,HIGHJUMPKICK,BULLETPUNCH,ICEPUNCH
+    AbilityIndex = 0
+    Item = ASSAULTVEST
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = BRELOOM,59
+    Moves = BULLETSEED,POWERUPPUNCH,ROCKTOMB,SWORDSDANCE
+    AbilityIndex = 2
+    Item = COBABERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = GRAPPLOCT,60
+    Moves = REVENGE,PAYBACK,OCTOLOCK,BULKUP
+    AbilityIndex = 2
+    Item = LIFEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = BLAZIKEN,60
+    Moves = FLAMETHROWER,FOCUSBLAST,SOLARBEAM,FEATHERDANCE
+    AbilityIndex = 0
+    Item = POWERHERB
+    Gender = male
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[ELITE4GHOST,Alma,1]
+Items = FULLRESTORE,FULLRESTORE
+LastStandText = Ça me peine, mais celui-là sera sans merci.
+LoseText = Snif… Ne t'en fais pas, ce sont des larmes de joie…
+Pokemon = GOLURK,60
+    Moves = EARTHQUAKE,SHADOWPUNCH,HEAVYSLAM,STEALTHROCK
+    AbilityIndex = 0
+    Item = IRONBALL
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = CERULEDGE,62
+    Moves = POLTERGEIST,SOLARBLADE,SHADOWSNEAK,BULKUP
+    AbilityIndex = 1
+    Item = POWERHERB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = FROSLASS,61
+    Moves = ICEBEAM,SHADOWBALL,DRAININGKISS,LIGHTSCREEN
+    AbilityIndex = 1
+    Item = LIGHTCLAY
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = TREVENANT,60
+    Moves = SHADOWCLAW,WOODHAMMER,HORNLEECH,TRICK
+    AbilityIndex = 0
+    Item = FLAMEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = BASCULEGION,61
+    Moves = WAVECRASH,CRUNCH,HEADSMASH,HYDROPUMP
+    AbilityIndex = 2
+    Item = ROCKYHELMET
+    Gender = female
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[ELITE4FAIRY,Kimiko,1]
+Items = FULLRESTORE,FULLRESTORE
+LastStandText = Ne nous arrêtons pas en si bon chemin. Que nos Pokémons continuent de danser !
+LoseText = Et voici que s'achève le premier acte…
+Pokemon = WHIMSICOTT,61
+    Moves = THIEF,ENERGYBALL,MOONBLAST,TAILWIND
+    AbilityIndex = 0
+    IV = 31,31,31,31,31,31
+Pokemon = DACHSBUN,61
+    Moves = PLAYROUGH,THUNDERFANG,BODYPRESS,MISTYTERRAIN
+    AbilityIndex = 0
+    Item = MISTYSEED
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = TINKATON,62
+    Moves = GIGATONHAMMER,ICEHAMMER,KNOCKOFF,ENCORE
+    AbilityIndex = 1
+    Item = LIFEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = AZUMARILL,62
+    Moves = AQUATAIL,PLAYROUGH,SUPERPOWER,BELLYDRUM
+    AbilityIndex = 1
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = FLORGES,63
+    Form = 4
+    Moves = PSYCHIC,MOONBLAST,GIGADRAIN,SYNTHESIS
+    AbilityIndex = 0
+    Item = LEFTOVERS
+    Gender = female
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[CHAMPION,Aurèle,1]
+Items = FULLRESTORE,FULLRESTORE,FULLRESTORE
+LastStandText = Es-tu prêt à porter les responsabilités qui incombent à un maître ?
+LoseText = Tu es le dresseur que j'attendais toutes ces années durant.
+Pokemon = TALONFLAME,62
+    Moves = STEELWING,FIREBLAST,TAILWIND,FEATHERDANCE
+    AbilityIndex = 2
+    Item = FOCUSSASH
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = CETITAN,62
+    Moves = ICESPINNER,EARTHQUAKE,PLAYROUGH,CURSE
+    AbilityIndex = 2
+    Item = LIFEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = AGGRON,63
+    Moves = HEAVYSLAM,THUNDERPUNCH,GIGAIMPACT,SWAGGER
+    AbilityIndex = 2
+    Item = LEFTOVERS
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = JELLICENT,63
+    Moves = HEX,HYDROPUMP,GIGADRAIN,TRICK
+    AbilityIndex = 1
+    Item = FLAMEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = HYDREIGON,64
+    Moves = DRAGONRUSH,FIREFANG,DARKPULSE,DRAGONDANCE
+    AbilityIndex = 0
+    Item = WIDELENS
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = URSALUNA,65
+    Moves = HEADLONGRUSH,THRASH,STONEEDGE,HAMMERARM
+    AbilityIndex = 0
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[REGALIAM,Régalia,76]
+LastStandText = 
+LoseText = Très bien, je vais parler…
+Pokemon = BISHARP,52
+Pokemon = LOKIX,53
+Pokemon = PANGORO,53
+#-------------------------------
+[BIRDWATCHER,Guy]
+LastStandText = 
+LoseText = Mes Pokémons y ont laissé des plumes…
+Pokemon = SKARMORY,52
+Pokemon = RUFFLET,52
+Pokemon = ESPATHRA,54
+#-------------------------------
+[PKMNRANGERF,Mélodie]
+LastStandText = 
+LoseText = Je ne pense pas que tu sois cette personne.
+Pokemon = ZANGOOSE,53
+Pokemon = HEATMOR,53
+#-------------------------------
+[BUGMANIACM,Cédric]
+LastStandText = 
+LoseText = Je sens une vraie alchimie entre ton équipe et toi.
+Pokemon = ARAQUANID,52
+Pokemon = SCYTHER,55
+#-------------------------------
+[PKMNRANGERM,Chad]
+LastStandText = 
+LoseText = Chaque rencontre pose un pavé façonnant le chemin de notre avenir !
+Pokemon = DURANT,53
+Pokemon = SEVIPER,53
+#-------------------------------
+[ACETRAINERWM,Émeric]
+LastStandText = 
+LoseText = Mais oui… Tout est clair !
+Pokemon = ANNIHILAPE,56
+Pokemon = TYRANITAR,56
+#-------------------------------
+[BATTLEGIRL,Natacha]
+LastStandText = 
+LoseText = Mon équipe n'était pas assez bien découverte…
+Pokemon = MIENFOO,52
+Pokemon = MEDICHAM,53
+Pokemon = BRELOOM,53
+#-------------------------------
+[BREEDERM,Lazarre]
+LastStandText = 
+LoseText = Autant de choix… Ça donne le vertige !
+Pokemon = EEVEE,48
+Pokemon = VAPOREON,50
+Pokemon = JOLTEON,50
+Pokemon = FLAREON,50
+#-------------------------------
+[ACETRAINERWF,Wendy]
+LastStandText = 
+LoseText = Même la défaite me rend heureuse aux côtés de mes Pokémons !
+Pokemon = MAGMAR,55
+Pokemon = EXEGGUTOR,57
+#-------------------------------
+[PKMNRANGERM,Germain]
+LastStandText = 
+LoseText = C'est un outrage !
+Pokemon = SANDACONDA,52
+    AbilityIndex = 1
+Pokemon = CLOYSTER,53
+Pokemon = PANGORO,54
+#-------------------------------
+[PSYCHICF,Grace]
+LastStandText = 
+LoseText = C'est la faute de mes ancêtres !
+Pokemon = WOOBAT,51
+Pokemon = MEDICHAM,53
+Pokemon = BRELOOM,53
+#-------------------------------
+[OFFICER,Milan]
+LastStandText = 
+LoseText = Tout est en règle !
+Pokemon = BRAVIARY,55
+#-------------------------------
+[PKMNRANGERF,Olga]
+LastStandText = 
+LoseText = Tu sembles savoir ce que cela signifie.
+Pokemon = ELECTABUZZ,54
+Pokemon = MAGMAR,54
+#-------------------------------
+[BUGMANIACF,Gaëlle]
+LastStandText = 
+LoseText = Il est temps de filer.
+Pokemon = SCYTHER,53
+Pokemon = KLEAVOR,55
+#-------------------------------
+[BACKPACKERM,Wilson]
+LastStandText = 
+LoseText = Il suffit d'être ouvert d'esprit !
+Pokemon = COPPERAJAH,52
+Pokemon = ONIX,55
+#-------------------------------
+[BACKPACKERF,Christelle]
+LastStandText = 
+LoseText = J'aurais dû viser plus haut.
+Pokemon = TROPIUS,53
+Pokemon = GOLURK,54
+#-------------------------------
+[ACETRAINERWM,Marius]
+LastStandText = 
+LoseText = Aïe… Si près du but…
+Pokemon = HONCHKROW,54
+Pokemon = NINETALES,54
+Pokemon = FLORGES,55
+    Form = 0
+#-------------------------------
+[COLLECTOR,Raphaël]
+LastStandText = 
+LoseText = Je veux dire, mon Pokémon peut en fait ressembler à n'importe quoi…
+Pokemon = DITTO,56
+#-------------------------------
+[KINDLER,Adame]
+LastStandText = 
+LoseText = On dirait que nous nous sommes surestimés.
+Pokemon = MAGBY,52
+Pokemon = TURTONATOR,53
+Pokemon = FLAREON,54
+#-------------------------------
+[MONKM,Melvyn]
+LastStandText = 
+LoseText = Je donnerai beaucoup pour me jeter dans un lit bien douillet…
+Pokemon = MIENSHAO,57
+#-------------------------------
+[PKMNRANGERM,Soba]
+LastStandText = 
+LoseText = Heureusement que nous combattons de façon civilisée !
+Pokemon = GRAFAIAI,54
+Pokemon = ELECTABUZZ,55
+#-------------------------------
+[SKYTRAINERM,Corto]
+LastStandText = 
+LoseText = Un courant descendant !
+Pokemon = VULLABY,53
+Pokemon = GLISCOR,55
+#-------------------------------
+[MERCHANTM,Barthélémy]
+LastStandText = 
+LoseText = Certains secrets doivent peut-être restés à jamais scellés…
+Pokemon = RELICANTH,56
+#-------------------------------
+[BUGMANIACM,Aviel]
+LastStandText = 
+LoseText = Battez en retraite !
+Pokemon = DURANT,52
+Pokemon = DURANT,52
+Pokemon = SCIZOR,55
+#-------------------------------
+[DRAGONTAMER,Domitille]
+LastStandText = 
+LoseText = L'angoisse de la page blanche…
+Pokemon = DREEPY,53
+Pokemon = DRUDDIGON,56
+#-------------------------------
+[CYCLISTM,Bafode]
+LastStandText = 
+LoseText = On dirait que je dois rebrousser chemin…
+Pokemon = ELEKID,51
+Pokemon = JOLTEON,54
+Pokemon = VIKAVOLT,54
+#-------------------------------
+[PSYCHICM,Casper]
+LastStandText = 
+LoseText = Ah… Oh, pardon ! Je flânais !
+Pokemon = WOOBAT,54
+Pokemon = SWOOBAT,55
+#-------------------------------
+[HIKER,Thomas]
+LastStandText = 
+LoseText = Le secret de ta puissance n'est pas à ma portée.
+Pokemon = ONIX,53
+Pokemon = PUPITAR,53
+Pokemon = RHYPERIOR,54
+#-------------------------------
+[SCIENTISTM,Patrick]
+LastStandText = 
+LoseText = Faites attention ! Ce dresseur est exagérément dangereux !
+Pokemon = KLINK,49
+Pokemon = ELECTABUZZ,52
+Pokemon = KLANG,55
+#-------------------------------
+[BIKER,Maurice]
+LastStandText = 
+LoseText = Finalement, c'est peut-être plus cool d'avoir un vélo…
+Pokemon = SCOLIPEDE,54
+Pokemon = KLANG,54
+#-------------------------------
+[CYCLISTF,Debby]
+LastStandText = 
+LoseText = Les combats Pokémon ? Bof, pas vraiment mon truc.
+Pokemon = JOLTEON,56
+#-------------------------------
+[ACETRAINERWM,Victor]
+LastStandText = 
+LoseText = Je n'en suis pas convaincu.
+Pokemon = AZUMARILL,57
+Pokemon = DRUDDIGON,57
+#-------------------------------
+[SWIMMERM,Justin]
+LastStandText = 
+LoseText = Cette défaite n'est pas grand chose, au regard de l'histoire.
+Pokemon = CORPHISH,52
+Pokemon = JELLICENT,55
+    Gender = male
+#-------------------------------
+[PIRATEM,Mavis]
+LastStandText = 
+LoseText = Me voilà acculé…
+Pokemon = GOLISOPOD,54
+Pokemon = GYARADOS,54
+#-------------------------------
+[TREASUREHUNTER,Amaury]
+LastStandText = 
+LoseText = Maudit sois-tu !
+Pokemon = FEEBAS,54
+Pokemon = ZANGOOSE,54
+#-------------------------------
+[DRAGONTAMER,Pénélope]
+LastStandText = 
+LoseText = Qu'un brave dresseur vienne à mon secours !...
+Pokemon = DRAKLOAK,57
+#-------------------------------
+[ACETRAINERWF,Edmée]
+LastStandText = 
+LoseText = En fin de compte, c'est l'arrogance qui aura causé ma perte.
+Pokemon = STEELIX,56
+Pokemon = KINGAMBIT,58
+#-------------------------------
+[PKMNRANGERM,Adem]
+LastStandText = 
+LoseText = Pour moi, ce fut un raccourci vers le centre Pokémon…
+Pokemon = MANDIBUZZ,54
+Pokemon = UMBREON,55
+#-------------------------------
+[PKMNRANGERF,Hanae]
+LastStandText = 
+LoseText = Ton équipe est fabuleuse.
+Pokemon = BRAVIARY,54
+Pokemon = ESPEON,55
+#-------------------------------
+[SWIMMERM,Parker]
+LastStandText = 
+LoseText = C'est la douche froide !
+Pokemon = LANTURN,53
+Pokemon = SANDYGAST,54
+#-------------------------------
+[SURFER,Bradley]
+LastStandText = 
+LoseText = Je sens que tu es capable de te frayer ton chemin, là où tu le souhaites.
+Pokemon = PRIMEAPE,53
+Pokemon = CRAWDAUNT,56
+#-------------------------------
+[SWIMMERF,Carlotta]
+LastStandText = 
+LoseText = Moi qui les croyais insubmersibles…
+Pokemon = TOXAPEX,53
+Pokemon = CLOYSTER,53
+#-------------------------------
+[PKMNRANGERF,Junon]
+LastStandText = 
+LoseText = J'aime aussi les dresseurs dans ton genre, qui se ne laissent pas dominer.
+Pokemon = SEALEO,52
+Pokemon = GOGOAT,52
+Pokemon = URSALUNA,54
+#-------------------------------
+[PARASOL,Abigail]
+LastStandText = 
+LoseText = Une équipe comme la tienne est bâtie pour lutter contre vents et marées.
+Pokemon = GOLDUCK,55
+#-------------------------------
+[SWIMMERFF,Bénédicte]
+LastStandText = 
+LoseText = Je suis trempée ! Rentrons, maintenant !
+Pokemon = BASCULEGION,53
+    Gender = female
+Pokemon = RELICANTH,54
+#-------------------------------
+[SURFER,Tristan]
+LastStandText = 
+LoseText = Tu sembles prêt à braver vents et marées.
+Pokemon = PRIMEAPE,53
+Pokemon = CRAWDAUNT,56
+#-------------------------------
+[BEAUTY,Aurore]
+LastStandText = 
+LoseText = J'espère que tu en as pris plein la vue.
+Pokemon = SWOOBAT,53
+Pokemon = SEVIPER,53
+Pokemon = COMFEY,53
+#-------------------------------
+[BREEDERF,Shirley]
+LastStandText = 
+LoseText = Ton talent raconte bien des histoires te concernant…
+Pokemon = EEVEE,48
+Pokemon = LEAFEON,50
+Pokemon = GLACEON,50
+Pokemon = SYLVEON,50
+#-------------------------------
+[ACETRAINERWF,Colombe]
+LastStandText = 
+LoseText = Merci, j'en avais besoin…
+Pokemon = VOLCARONA,59
+#-------------------------------
+[PKMNRANGERM,Clovis]
+LastStandText = 
+LoseText = Tu es un spécimen rare !
+Pokemon = TROPIUS,55
+Pokemon = KOMMOO,55
+#-------------------------------
+[GENTLEMAN,Paul-Henri]
+LastStandText = 
+LoseText = La victoire vous revient de droit.
+Pokemon = CHATOT,54
+Pokemon = AZUMARILL,55
+#-------------------------------
+[ADVISOR,Kain,1]
+Items = FULLRESTORE,FULLRESTORE,FULLRESTORE
+LastStandText = Pauvres fous ! Savez-vous qui je suis ?
+LoseText = Non ! Je ne peux pas échouer si près du but !
+Pokemon = ZOROARK,66
+    Moves = UTURN,NIGHTDAZE,PSYCHIC,NASTYPLOT
+    AbilityIndex = 0
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = KLINKLANG,65
+    Moves = GEARGRIND,WILDCHARGE,POWERGEM,SHIFTGEAR
+    AbilityIndex = 2
+    Item = LEFTOVERS
+    IV = 31,31,31,31,31,31
+Pokemon = DRAGAPULT,65
+    Moves = DRAGONRUSH,PHANTOMFORCE,FIREBLAST,THUNDER
+    AbilityIndex = 2
+    Item = WIDELENS
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = CRAWDAUNT,64
+    Moves = CRABHAMMER,AQUAJET,CRUNCH,SWORDSDANCE
+    AbilityIndex = 2
+    Item = LIFEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = KLEAVOR,64
+    Moves = XSCISSOR,STONEAXE,NIGHTSLASH,AIRSLASH
+    AbilityIndex = 2
+    Item = ASSAULTVEST
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = MIENSHAO,64
+    Moves = HIGHJUMPKICK,ICESPINNER,STONEEDGE,FLING
+    AbilityIndex = 0
+    Item = FLAMEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[GYMLEADER1,Connor,2]
+LastStandText = 
+LoseText = ...
+Pokemon = WYRDEER,63
+    Moves = PSYSHIELDBASH,TAKEDOWN,HYPNOSIS,BULLDOZE
+    AbilityIndex = 0
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
+    Ball = PREMIERBALL
+Pokemon = STOUTLAND,61
+    Moves = RETALIATE,LASTRESORT,SUPERPOWER,FIREFANG
+    AbilityIndex = 0
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
+Pokemon = URSARING,59
+    Moves = FACADE,PLAYROUGH,HAMMERARM,AVALANCHE
+    AbilityIndex = 1
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 252,252,0,0,0,0
+#-------------------------------
+[ILLUSION,???,1]
+LastStandText = 
+LoseText = ...
+Pokemon = NINETALES,59
+    Moves = SOLARBEAM,WEATHERBALL,NASTYPLOT,FLAREBLITZ
+    AbilityIndex = 2
+    Item = HEATROCK
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = TROPIUS,60
+    Moves = SOLARBLADE,AIRSLASH,DRAGONHAMMER,SYNTHESIS
+    AbilityIndex = 2
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = EXEGGUTOR,61
+    Moves = LEAFSTORM,PSYCHIC,REFLECT,SUNNYDAY
+    AbilityIndex = 0
+    Item = LIGHTCLAY
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = CHANDELURE,62
+    Moves = SHADOWBALL,OVERHEAT,SOLARBEAM,HAZE
+    AbilityIndex = 1
+    Item = WHITEHERB
+    Gender = male
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[ILLUSION,???,2]
+LastStandText = 
+LoseText = ...
+Pokemon = TYRANITAR,59
+    Moves = STONEEDGE,CRUNCH,EARTHQUAKE,OUTRAGE
+    AbilityIndex = 0
+    Item = SMOOTHROCK
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = PALOSSAND,60
+    Moves = SCORCHINGSANDS,GIGADRAIN,SHOREUP,SUBSTITUTE
+    AbilityIndex = 2
+    Item = BIGROOT
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = EXCADRILL,61
+    Moves = EARTHQUAKE,IRONHEAD,SANDSTORM,SWORDSDANCE
+    AbilityIndex = 0
+    Item = LIFEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = MANDIBUZZ,62
+    Moves = BRAVEBIRD,UTURN,ROOST,TOXIC
+    AbilityIndex = 1
+    Item = ROCKYHELMET
+    Gender = male
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[ILLUSION,???,3]
+LastStandText = 
+LoseText = ...
+Pokemon = PELIPPER,59
+    Moves = UTURN,HURRICANE,HYDROPUMP,WEATHERBALL
+    AbilityIndex = 2
+    Item = DAMPROCK
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = HELIOLISK,60
+    Moves = THUNDER,SURF,DRAGONPULSE,AGILITY
+    AbilityIndex = 0
+    Item = LIFEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = RELICANTH,61
+    Moves = LIQUIDATION,HEADSMASH,RAINDANCE,REST
+    AbilityIndex = 0
+    Item = SHELLBELL
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = NOIVERN,62
+    Moves = HURRICANE,DRACOMETEOR,FOCUSBLAST,HEATWAVE
+    AbilityIndex = 0
+    Item = ASSAULTVEST
+    Gender = male
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[ILLUSION,???,4]
+LastStandText = 
+LoseText = ...
+Pokemon = VANILLUXE,59
+    Moves = AVALANCHE,BLIZZARD,FLASHCANNON,AURORAVEIL
+    AbilityIndex = 1
+    Item = ICYROCK
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = CLOYSTER,60
+    Moves = ICICLESPEAR,ROCKBLAST,PINMISSILE,SHELLSMASH
+    AbilityIndex = 1
+    Item = LEFTOVERS
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = KOMMOO,61
+    Moves = CLANGINGSCALES,CLOSECOMBAT,IRONHEAD,THROATCHOP
+    AbilityIndex = 2
+    Item = SHELLBELL
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = MAMOSWINE,62
+    Moves = AVALANCHE,BODYPRESS,CURSE,SUBSTITUTE
+    AbilityIndex = 1
+    Item = ASSAULTVEST
+    Gender = female
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[COLLECTOR,Kjell]
+LastStandText = 
+LoseText = Peu importe. De toute façon, c'est devenu ringard, par ici…
+Pokemon = DRUDDIGON,58
+Pokemon = ABSOL,58
+Pokemon = DHELMISE,58
+#-------------------------------
+[GUITARIST,Amalthée]
+LastStandText = 
+LoseText = Do Ré Mi Fa Sol Fa Mi Ré Do… Oh ! Ne fais pas attention à moi.
+Pokemon = VIKAVOLT,57
+Pokemon = ELECTIVIRE,59
+#-------------------------------
+[ACETRAINERWM,Clifford]
+LastStandText = 
+LoseText = C'est tombé dans l'oreille d'un sourd, je me trompe ?
+Pokemon = MAGMORTAR,59
+Pokemon = DRAKLOAK,59
+Pokemon = RELICANTH,60
+#-------------------------------
+[PARASOL,Albane]
+LastStandText = 
+LoseText = Tu es un vrai rayon de soleil…
+Pokemon = PALOSSAND,58
+Pokemon = ARAQUANID,59
+#-------------------------------
+[BACKPACKERM,Geoffroy]
+LastStandText = 
+LoseText = Tu peux te servir, si tu veux. Il y en a sûrement assez pour tout le monde…
+Pokemon = STEELIX,57
+Pokemon = AGGRON,58
+Pokemon = COALOSSAL,59
+#-------------------------------
+[MERCHANTM,Helios]
+LastStandText = 
+LoseText = Hé ! On ne touche qu'avec les yeux !
+Pokemon = MILOTIC,60
+#-------------------------------
+[ADVISOR,Kain,2]
+Items = FULLRESTORE,FULLRESTORE,FULLRESTORE
+LastStandText = Tu n'as pas le droit de me priver de ma destinée !
+LoseText = Non… Ça devait être le grand jour !
+Pokemon = MIENSHAO,68
+    Moves = DRAINPUNCH,FLING,CALMMIND,BATONPASS
+    AbilityIndex = 0
+    Item = FLAMEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = ZOROARK,70
+    Moves = FLAMETHROWER,NIGHTDAZE,PSYCHIC,NASTYPLOT
+    AbilityIndex = 0
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = KLINKLANG,69
+    Moves = GEARGRIND,WILDCHARGE,STEELROLLER,SHIFTGEAR
+    AbilityIndex = 2
+    Item = LEFTOVERS
+    IV = 31,31,31,31,31,31
+Pokemon = DRAGAPULT,69
+    Moves = DRAGONDARTS,PHANTOMFORCE,STEELWING,DRAGONDANCE
+    AbilityIndex = 2
+    Item = POWERHERB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = CRAWDAUNT,68
+    Moves = CRABHAMMER,AQUAJET,PAYBACK,AVALANCHE
+    AbilityIndex = 2
+    Item = LIFEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = KLEAVOR,68
+    Moves = XSCISSOR,STONEAXE,NIGHTSLASH,AERIALACE
+    AbilityIndex = 2
+    Item = ASSAULTVEST
+    Gender = male
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[CONJURER,Yselda]
+LastStandText = Faites disparaître cette vermine de ma vue !
+LoseText = Assez ! Assez !!!
+Pokemon = MILOTIC,72
+    Moves = SCALD,ICEBEAM,HAZE,TOXIC
+    AbilityIndex = 0
+    Item = FLAMEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = GYARADOS,72
+    Moves = AQUATAIL,TEMPERFLARE,EARTHQUAKE,TORMENT
+    AbilityIndex = 0
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = SERPERIOR,71
+    Moves = PETALBLIZZARD,LEAFSTORM,DRAGONPULSE,GLARE
+    AbilityIndex = 2
+    Item = LIFEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = SANDACONDA,71
+    Moves = EARTHQUAKE,BODYPRESS,REST,SLEEPTALK
+    AbilityIndex = 1
+    Item = ROCKYHELMET
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = SEVIPER,70
+    Moves = ACIDSPRAY,SLUDGEBOMB,GIGADRAIN,DARKPULSE
+    AbilityIndex = 1
+    Item = BIGROOT
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = STEELIX,70
+    Moves = HEAVYSLAM,BODYPRESS,HEADSMASH,DRAGONTAIL
+    AbilityIndex = 2
+    Item = ASSAULTVEST
+    Gender = male
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[GYMLEADER1,Connor,3]
+LastStandText = 
+LoseText = ...
+Pokemon = URSARING,65
+    Moves = FACADE,PLAYROUGH,HAMMERARM,AVALANCHE
+    AbilityIndex = 0
+    Item = FLAMEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,0,0,252
+Pokemon = STOUTLAND,66
+    Moves = RETALIATE,LASTRESORT,SUPERPOWER,FIREFANG
+    AbilityIndex = 0
+    Item = WHITEHERB
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 252,0,252,0,0,0
+Pokemon = GRAFAIAI,66
+    Moves = SUPERFANG,VENOSHOCK,SWITCHEROO,PROTECT
+    AbilityIndex = 0
+    Item = TOXICORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,0,0
+Pokemon = BRAVIARY,67
+    Moves = RETALIATE,BRAVEBIRD,SHADOWCLAW,DOUBLETEAM
+    AbilityIndex = 1
+    Item = LIFEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,0,0
+Pokemon = DRAMPA,67
+    Moves = DRAGONPULSE,TRIATTACK,ICEBEAM,CALMMIND
+    AbilityIndex = 1
+    Item = SILKSCARF
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,0,0,0,252,252
+Pokemon = WYRDEER,68
+    Moves = PSYSHIELDBASH,MEGAHORN,STOREDPOWER,CALMMIND
+    AbilityIndex = 0
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,0,0,252
+    Ball = PREMIERBALL
+#-------------------------------
+[GYMLEADER2,Orion,2]
+LastStandText = 
+LoseText = ...
+Pokemon = DRIFBLIM,65
+    Moves = SHADOWBALL,AIRSLASH,SWAGGER,STRENGTHSAP
+    AbilityIndex = 2
+    Item = FLAMEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 252,0,0,0,252,0
+Pokemon = EMOLGA,66
+    Moves = NUZZLE,THUNDER,UTURN,ROOST
+    AbilityIndex = 0
+    Item = ROCKYHELMET
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
+Pokemon = HONCHKROW,66
+    Moves = SKYATTACK,ACROBATICS,STEELWING,DARKPULSE
+    AbilityIndex = 2
+    Item = POWERHERB
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,0,0
+Pokemon = SKARMORY,67
+    Moves = DRILLPECK,DRILLRUN,BODYPRESS,SWORDSDANCE
+    AbilityIndex = 0
+    Item = LIFEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,0,252,252,0,0
+Pokemon = NOIVERN,67
+    Moves = LEECHLIFE,HURRICANE,BOOMBURST,FLAMETHROWER
+    AbilityIndex = 1
+    Item = BIGROOT
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
+Pokemon = GLISCOR,68
+    Moves = EARTHQUAKE,STONEEDGE,FACADE,ROOST
+    AbilityIndex = 2
+    Item = TOXICORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
+    Ball = PREMIERBALL
+#-------------------------------
+[GYMLEADER3,Lagertha,2]
+LastStandText = 
+LoseText = ...
+Pokemon = CLAWITZER,65
+    Moves = WATERPULSE,DARKPULSE,AURASPHERE,RAINDANCE
+    AbilityIndex = 0
+    Item = DAMPROCK
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,0,0,0,252,252
+Pokemon = PELIPPER,66
+    Moves = HURRICANE,ICEBEAM,RAINDANCE,AQUARING
+    AbilityIndex = 1
+    Item = LEFTOVERS
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 252,0,252,0,0,0
+Pokemon = ARAQUANID,66
+    Moves = LIQUIDATION,LEECHLIFE,STICKYWEB,WIDEGUARD
+    AbilityIndex = 0
+    Item = MYSTICWATER
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
+Pokemon = DRACOVISH,67
+    Moves = FISHIOUSREND,ICEFANG,CRUNCH,ROCKSLIDE
+    AbilityIndex = 1
+    Item = SHELLBELL
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
+Pokemon = OCTILLERY,67
+    Moves = HYDROPUMP,FIREBLAST,ENERGYBALL,CHARGEBEAM
+    AbilityIndex = 1
+    Item = LIFEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
+Pokemon = GYARADOS,68
+    Moves = WATERFALL,EARTHQUAKE,POWERWHIP,DRAGONDANCE
+    AbilityIndex = 0
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,0,0
+    Ball = PREMIERBALL
+#-------------------------------
+[GYMLEADER4,Rhode,2]
+LastStandText = 
+LoseText = ...
+Pokemon = CARBINK,65
+    Moves = MOONBLAST,STEALTHROCK,SANDSTORM,TRICKROOM
+    AbilityIndex = 0
+    Item = SMOOTHROCK
+    IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
+Pokemon = RHYPERIOR,66
+    Moves = EARTHQUAKE,DOUBLEEDGE,THUNDERPUNCH,FIREPUNCH
+    AbilityIndex = 2
+    Item = ASSAULTVEST
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
+Pokemon = COALOSSAL,66
+    Moves = STONEEDGE,HEATCRASH,BODYPRESS,CURSE
+    AbilityIndex = 1
+    Item = IRONBALL
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
+Pokemon = CRUSTLE,67
+    Moves = XSCISSOR,STONEEDGE,CRUNCH,ROCKSLIDE
+    AbilityIndex = 1
+    Item = TOXICORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
+Pokemon = TYRANITAR,67
+    Moves = ROCKSLIDE,OUTRAGE,AVALANCHE,DOUBLETEAM
+    AbilityIndex = 0
+    Item = LUMBERRY
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,0,0
+Pokemon = GIGALITH,68
+    Moves = STONEEDGE,HEAVYSLAM,BODYPRESS,IRONDEFENSE
+    AbilityIndex = 2
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
+    Ball = PREMIERBALL
+#-------------------------------
+[GYMLEADER5,Pacha,2]
+LastStandText = 
+LoseText = ...
+Pokemon = COMFEY,65
+    Moves = DRAININGKISS,GIGADRAIN,FLORALHEALING,GRASSYTERRAIN
+    AbilityIndex = 1
+    Item = BIGROOT
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
+Pokemon = EXEGGUTOR,66
+    Moves = GIGADRAIN,PSYCHIC,SLEEPPOWDER,LIGHTSCREEN
+    AbilityIndex = 0
+    Item = LIGHTCLAY
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 252,0,0,0,252,0
+Pokemon = FLAPPLE,66
+    Moves = GRAVAPPLE,DRAGONRUSH,ACROBATICS,UTURN
+    AbilityIndex = 1
+    Item = LIECHIBERRY
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,252,0,0
+Pokemon = LILLIGANT,67
+    Moves = GIGADRAIN,POLLENPUFF,QUIVERDANCE,HEALINGWISH
+    AbilityIndex = 0
+    Item = LIFEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
+Pokemon = TROPIUS,67
+    Moves = AIRSLASH,LEECHSEED,SUBSTITUTE,DOUBLETEAM
+    AbilityIndex = 2
+    Item = STARFBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,252,0
+Pokemon = SCOVILLAIN,68
+    Moves = TEMPERFLARE,STOMPINGTANTRUM,SOLARBEAM,WILLOWISP
+    AbilityIndex = 2
+    Item = POWERHERB
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,252,0,0,252,0
+    Ball = PREMIERBALL
+#-------------------------------
+[GYMLEADER6,Ohmère,2]
+LastStandText = 
+LoseText = ...
+Pokemon = HELIOLISK,65
+    Moves = PARABOLICCHARGE,ELECTROWEB,ELECTRICTERRAIN,DRAGONPULSE
+    AbilityIndex = 2
+    Item = ELECTRICSEED
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
+Pokemon = LANTURN,66
+    Moves = HYDROPUMP,RISINGVOLTAGE,AQUARING,CONFUSERAY
+    AbilityIndex = 0
+    Item = LEFTOVERS
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 252,0,0,0,0,252
+Pokemon = VIKAVOLT,66
+    Moves = BUGBUZZ,THUNDERBOLT,FLASHCANNON,STICKYWEB
+    AbilityIndex = 0
+    Item = WISEGLASSES
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,252,0
+Pokemon = DRACOZOLT,67
+    Moves = BOLTBEAK,DRAGONRUSH,EARTHQUAKE,PLUCK
+    AbilityIndex = 1
+    Item = ASSAULTVEST
+    IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
+Pokemon = TOXTRICITY,67
+    Form = 1
+    Moves = SHOCKWAVE,ACIDSPRAY,SNARL,SHIFTGEAR
+    AbilityIndex = 2
+    Item = MAGNET
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
+Pokemon = EELEKTROSS,68
+    Moves = SUPERCELLSLAM,LIQUIDATION,SUPERFANG,COIL
+    AbilityIndex = 0
+    Item = SITRUSBERRY
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
+    Ball = PREMIERBALL
+#-------------------------------
+[GYMLEADER7,Émilie,2]
+LastStandText = 
+LoseText = ...
+Pokemon = VANILLUXE,65
+    Moves = BLIZZARD,MIRRORSHOT,MIRRORCOAT,AURORAVEIL
+    AbilityIndex = 1
+    Item = ICYROCK
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,0,0,0,252,252
+Pokemon = ARCTOZOLT,66
+    Moves = BOLTBEAK,LOWKICK,BLIZZARD,SUBSTITUTE
+    AbilityIndex = 2
+    Item = LEFTOVERS
+    IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
+Pokemon = WALREIN,66
+    Moves = BLIZZARD,SUPERFANG,ROAR,TOXIC
+    AbilityIndex = 1
+    Item = NEVERMELTICE
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
+Pokemon = FROSLASS,67
+    Moves = ICYWIND,POLTERGEIST,DRAININGKISS,HAIL
+    AbilityIndex = 1
+    Item = FOCUSSASH
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
+Pokemon = MAMOSWINE,67
+    Moves = EARTHQUAKE,HEAVYSLAM,SUPERPOWER,KNOCKOFF
+    AbilityIndex = 0
+    Item = WHITEHERB
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
+Pokemon = CETITAN,68
+    Moves = AVALANCHE,PLAYROUGH,REST,SLEEPTALK
+    AbilityIndex = 0
+    Item = SITRUSBERRY
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 252,252,0,0,0,0
+    Ball = PREMIERBALL
+#-------------------------------
+[GYMLEADER8,Haakon,2]
+LastStandText = 
+LoseText = ...
+Pokemon = TATSUGIRI,65
+    Form = 1
+    Moves = COUNTER,DRACOMETEOR,SCALD,ICEBEAM
+    AbilityIndex = 0
+    Item = DRAGONFANG
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
+Pokemon = DONDOZO,66
+    Moves = WAVECRASH,ORDERUP,BODYPRESS,CURSE
+    AbilityIndex = 2
+    Item = LEFTOVERS
+    IV = 31,31,31,31,31,31
+    EV = 0,0,252,0,0,252
+Pokemon = TURTONATOR,66
+    Moves = FIREBLAST,BLOCK,SHELLSMASH,WIDEGUARD
+    AbilityIndex = 1
+    Item = PROTECTIVEPADS
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
+Pokemon = DRAMPA,67
+    Moves = HURRICANE,THUNDER,FOCUSBLAST,DRAGONDANCE
+    AbilityIndex = 0
+    Item = ZOOMLENS
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
+Pokemon = HYDREIGON,67
+    Moves = DRAGONPULSE,DARKPULSE,FLASHCANNON,BELCH
+    AbilityIndex = 0
+    Item = ROSELIBERRY
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,0,0,252,252,0
+Pokemon = KOMMOO,68
+    Moves = CLANGINGSCALES,BODYPRESS,IRONHEAD,CLANGOROUSSOUL
+    AbilityIndex = 0
+    Item = SITRUSBERRY
+    Gender = female
+    IV = 31,31,31,31,31,31
+    EV = 0,252,252,0,0,0
+    Ball = PREMIERBALL
+#-------------------------------
+[SOCIALITE,Jouvence]
+LoseText = ...
+Pokemon = AZUMARILL,63
+Pokemon = GOGOAT,63
+Pokemon = MUSHARNA,63
+Pokemon = VAPOREON,63
+Pokemon = WALREIN,63
+#-------------------------------
+[BLACKBELT,Attila]
+LoseText = ...
+Pokemon = KROOKODILE,63
+Pokemon = ELECTIVIRE,63
+Pokemon = BLAZIKEN,63
+Pokemon = FLAREON,63
+Pokemon = MAMOSWINE,63
+#-------------------------------
+[HIKER,Tyrone]
+LoseText = ...
+Pokemon = GIGALITH,63
+Pokemon = KLINKLANG,63
+Pokemon = KOMMOO,63
+Pokemon = LEAFEON,63
+Pokemon = AGGRON,63
+#-------------------------------
+[PSYCHICF,Spiri]
+LoseText = ...
+Pokemon = VIKAVOLT,63
+Pokemon = MAGMORTAR,63
+Pokemon = EMPOLEON,63
+Pokemon = GLACEON,63
+Pokemon = CHANDELURE,63
+#-------------------------------
+[CLOWN,Augustin]
+LoseText = ...
+Pokemon = TINKATON,63
+Pokemon = ARAQUANID,63
+Pokemon = FLORGES,63
+Pokemon = UMBREON,63
+Pokemon = MILOTIC,63
+#-------------------------------
+[CYCLISTM,Hayato]
+LoseText = ...
+Pokemon = TINKATON,63
+Pokemon = ARAQUANID,63
+Pokemon = FLORGES,63
+Pokemon = UMBREON,63
+Pokemon = MILOTIC,63
+#-------------------------------
+[ELITE4POISON,Arsène,2]
+Items = FULLRESTORE,FULLRESTORE
+LastStandText = Finissons avec une note épicée, veux-tu ?
+LoseText = C'était un véritable chef-d'œuvre !
+Pokemon = GRAFAIAI,72
+    Moves = POISONFANG,TOXIC,NASTYPLOT,BATONPASS
+    AbilityIndex = 2
+    Item = AIRBALLOON
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = SCOLIPEDE,72
+    Moves = MEGAHORN,POISONJAB,SMARTSTRIKE,DIG
+    AbilityIndex = 2
+    Item = ASSAULTVEST
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = TOXAPEX,73
+    Moves = ACIDSPRAY,VENOSHOCK,BANEFULBUNKER,LIGHTSCREEN
+    AbilityIndex = 0
+    Item = BLACKSLUDGE
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = SALAZZLE,73
+    Moves = VENOSHOCK,FLAMETHROWER,DRAGONPULSE,NASTYPLOT
+    AbilityIndex = 0
+    Item = SHUCABERRY
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = GARBODOR,73
+    Moves = GUNKSHOT,TOXIC,PAINSPLIT,SUBSTITUTE
+    AbilityIndex = 2
+    Item = LEFTOVERS
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = DRAGALGE,74
+    Moves = SLUDGEBOMB,DRACOMETEOR,FOCUSBLAST,HAZE
+    AbilityIndex = 2
+    Item = WHITEHERB
+    Gender = female
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[ELITE4FIGHTING,Floyd,2]
+Items = FULLRESTORE,FULLRESTORE
+LastStandText = C'est le dernier atout dans ma manche…
+LoseText = C'est une issue à laquelle je ne m'attendais pas.
+Pokemon = PALAFIN,75
+    Moves = FLIPTURN,WAVECRASH,DRAINPUNCH,HYPERVOICE
+    AbilityIndex = 0
+    Item = BIGROOT
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = MEDICHAM,73
+    Moves = DRAINPUNCH,HIGHJUMPKICK,BULLETPUNCH,ICEPUNCH
+    AbilityIndex = 0
+    Item = ASSAULTVEST
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = BRELOOM,73
+    Moves = BULLETSEED,POWERUPPUNCH,ROCKTOMB,SWORDSDANCE
+    AbilityIndex = 2
+    Item = COBABERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = GRAPPLOCT,74
+    Moves = REVENGE,PAYBACK,OCTOLOCK,BULKUP
+    AbilityIndex = 2
+    Item = LIFEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = BLAZIKEN,74
+    Moves = FLAMETHROWER,FOCUSBLAST,SOLARBEAM,FEATHERDANCE
+    AbilityIndex = 0
+    Item = POWERHERB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = CRABOMINABLE,74
+    Moves = MACHPUNCH,DYNAMICPUNCH,ICEHAMMER,THUNDERPUNCH
+    AbilityIndex = 1
+    Item = ZOOMLENS
+    Gender = male
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[ELITE4GHOST,Alma,2]
+Items = FULLRESTORE,FULLRESTORE
+LastStandText = Ça me peine, mais celui-là sera sans merci.
+LoseText = Snif… Ne t'en fais pas, ce sont des larmes de joie…
+Pokemon = GOLURK,74
+    Moves = EARTHQUAKE,SHADOWPUNCH,HEAVYSLAM,STEALTHROCK
+    AbilityIndex = 0
+    Item = IRONBALL
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = CERULEDGE,76
+    Moves = BITTERBLADE,SOLARBLADE,SHADOWSNEAK,BULKUP
+    AbilityIndex = 1
+    Item = POWERHERB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = FROSLASS,75
+    Moves = ICEBEAM,SHADOWBALL,DRAININGKISS,LIGHTSCREEN
+    AbilityIndex = 1
+    Item = LIGHTCLAY
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = TREVENANT,74
+    Moves = SHADOWCLAW,WOODHAMMER,HORNLEECH,TRICK
+    AbilityIndex = 0
+    Item = FLAMEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = BASCULEGION,75
+    Moves = WAVECRASH,CRUNCH,HEADSMASH,HYDROPUMP
+    AbilityIndex = 2
+    Item = ROCKYHELMET
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = PALOSSAND,75
+    Moves = SHADOWBALL,CHILLINGWATER,SHOREUP,AMNESIA
+    AbilityIndex = 0
+    Item = LEFTOVERS
+    Gender = female
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[ELITE4FAIRY,Kimiko,2]
+Items = FULLRESTORE,FULLRESTORE
+LastStandText = Ne nous arrêtons pas en si bon chemin. Que nos Pokémons continuent de danser !
+LoseText = Et voici que s'achève le premier acte…
+Pokemon = WHIMSICOTT,75
+    Moves = THIEF,ENERGYBALL,MOONBLAST,TAILWIND
+    AbilityIndex = 0
+    IV = 31,31,31,31,31,31
+Pokemon = DACHSBUN,75
+    Moves = PLAYROUGH,THUNDERFANG,BODYPRESS,MISTYTERRAIN
+    AbilityIndex = 0
+    Item = MISTYSEED
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = TINKATON,76
+    Moves = GIGATONHAMMER,ICEHAMMER,KNOCKOFF,ENCORE
+    AbilityIndex = 1
+    Item = LIFEORB
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = AZUMARILL,76
+    Moves = AQUATAIL,PLAYROUGH,SUPERPOWER,BELLYDRUM
+    AbilityIndex = 1
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = SYLVEON,76
+    Moves = HYPERVOICE,MYSTICALFIRE,STOREDPOWER,CALMMIND
+    AbilityIndex = 2
+    Item = FAIRYFEATHER
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = FLORGES,77
+    Form = 4
+    Moves = PSYCHIC,MOONBLAST,GIGADRAIN,SYNTHESIS
+    AbilityIndex = 0
+    Item = LEFTOVERS
+    Gender = female
+    IV = 31,31,31,31,31,31
+#-------------------------------
+[CHAMPION,Aurèle,2]
+Items = FULLRESTORE,FULLRESTORE,FULLRESTORE
+LastStandText = Es-tu prêt à porter les responsabilités qui incombent à un maître ?
+LoseText = Tu es le dresseur que j'attendais toutes ces années durant.
+Pokemon = TALONFLAME,77
+    Moves = STEELWING,FIREBLAST,TAILWIND,BRAVEBIRD
+    AbilityIndex = 2
+    Item = FOCUSSASH
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = CETITAN,77
+    Moves = ICESPINNER,EARTHQUAKE,PLAYROUGH,CURSE
+    AbilityIndex = 2
+    Item = LIFEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = AGGRON,78
+    Moves = HEAVYSLAM,THUNDERPUNCH,GIGAIMPACT,SWAGGER
+    AbilityIndex = 2
+    Item = LEFTOVERS
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = JELLICENT,78
+    Moves = HEX,HYDROPUMP,GIGADRAIN,TRICK
+    AbilityIndex = 1
+    Item = FLAMEORB
+    Gender = male
+    IV = 31,31,31,31,31,31
+Pokemon = HYDREIGON,79
+    Moves = DRAGONRUSH,FLASHCANNON,DARKPULSE,DRAGONDANCE
+    AbilityIndex = 0
+    Item = WIDELENS
+    Gender = female
+    IV = 31,31,31,31,31,31
+Pokemon = URSALUNA,80
+    Moves = HEADLONGRUSH,BODYSLAM,STONEEDGE,HAMMERARM
+    AbilityIndex = 0
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
