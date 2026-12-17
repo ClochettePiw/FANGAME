@@ -1365,8 +1365,8 @@ Pokemon = STEELIX,70
     IV = 31,31,31,31,31,31
 #-------------------------------
 [GYMLEADER1,Connor,3]
-LastStandText = 
-LoseText = ...
+LastStandText = Je n'ai pas l'intention de me rendre si facilement !
+LoseText = Tu t'es battu comme un véritable ranger.
 Pokemon = URSARING,65
     Moves = FACADE,PLAYROUGH,HAMMERARM,AVALANCHE
     AbilityIndex = 0
@@ -1739,7 +1739,7 @@ Pokemon = KOMMOO,68
     Ball = PREMIERBALL
 #-------------------------------
 [SOCIALITE,Jouvence]
-LoseText = ...
+LoseText = Quelle vitalité !
 Pokemon = AZUMARILL,63
 Pokemon = GOGOAT,63
 Pokemon = MUSHARNA,63
@@ -1747,7 +1747,7 @@ Pokemon = VAPOREON,63
 Pokemon = WALREIN,63
 #-------------------------------
 [BLACKBELT,Attila]
-LoseText = ...
+LoseText = Quelle force !
 Pokemon = KROOKODILE,63
 Pokemon = ELECTIVIRE,63
 Pokemon = BLAZIKEN,63
@@ -1755,7 +1755,7 @@ Pokemon = FLAREON,63
 Pokemon = MAMOSWINE,63
 #-------------------------------
 [HIKER,Tyrone]
-LoseText = ...
+LoseText = Quelle résistance !
 Pokemon = GIGALITH,63
 Pokemon = KLINKLANG,63
 Pokemon = KOMMOO,63
@@ -1763,7 +1763,7 @@ Pokemon = LEAFEON,63
 Pokemon = AGGRON,63
 #-------------------------------
 [PSYCHICF,Spiri]
-LoseText = ...
+LoseText = Quel mental d'acier !
 Pokemon = VIKAVOLT,63
 Pokemon = MAGMORTAR,63
 Pokemon = EMPOLEON,63
@@ -1771,7 +1771,7 @@ Pokemon = GLACEON,63
 Pokemon = CHANDELURE,63
 #-------------------------------
 [CLOWN,Augustin]
-LoseText = ...
+LoseText = Quelle ténacité !
 Pokemon = TINKATON,63
 Pokemon = ARAQUANID,63
 Pokemon = FLORGES,63
@@ -1779,7 +1779,7 @@ Pokemon = UMBREON,63
 Pokemon = MILOTIC,63
 #-------------------------------
 [CYCLISTM,Hayato]
-LoseText = ...
+LoseText = Quelle vitesse !
 Pokemon = TINKATON,63
 Pokemon = ARAQUANID,63
 Pokemon = FLORGES,63
