@@ -296,6 +296,13 @@ SkillLevel = 100
 BattleBGM = BT-Champion
 VictoryBGM = VIC-Gym
 #-------------------------------
+[STARCOMBAT]
+Name = Idole Combat
+Gender = Male
+BaseMoney = 16
+SkillLevel = 100
+BattleBGM = BT-Champion
+#-------------------------------
 [LASSC]
 Name = Fillette
 Gender = Female
