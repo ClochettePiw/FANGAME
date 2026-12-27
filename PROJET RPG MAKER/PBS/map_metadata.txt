@@ -1572,3 +1572,7 @@ TrainerBattleBGM = Battle trainers
 WildVictoryBGM = VIC-Wild
 TrainerVictoryBGM = VIC-Trainer
 WildCaptureME = Pkmn get
+#-------------------------------
+[203]   # Zeppelin - Escape
+Name = Zeppelin Régalia
+BattleBack = faust
