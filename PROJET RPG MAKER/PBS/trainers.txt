@@ -93,12 +93,19 @@ LastStandText =
 LoseText = Mais… Tu n'es pas un oiseau !
 Pokemon = FLETCHLING,6
 #-------------------------------
-[YOUNGSTERH,Cillian]
+[YOUNGSTERH,Cillian,1]
 LastStandText = 
 LoseText = Mon équipe est encore plus stylée, pas vrai ?
 Pokemon = LILLIPUP,4
 Pokemon = FLETCHLING,4
 Pokemon = PANCHAM,4
+#-------------------------------
+[YOUNGSTERH,Cillian,2]
+LastStandText = 
+LoseText = Mon équipe est encore plus stylée, pas vrai ?
+Pokemon = STOUTLAND,51
+Pokemon = TALONFLAME,51
+Pokemon = PANGORO,54
 #-------------------------------
 [PICNICKER,Nina]
 LastStandText = 
